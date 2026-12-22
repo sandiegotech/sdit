@@ -1,0 +1,29 @@
+id: k12-bridge
+name: K-12 bridge — Grade 11-12 first
+kind: k12-bridge
+status: unlisted background program
+unlisted: true
+zero_student_accounts: true
+grade_bands:
+  - k-2
+  - 3-5
+  - 6-8
+  - 9-12
+first_ship: "11-12"
+notes: >
+  The four-band K-12 framework is preserved: K-2, 3-5, 6-8, and 9-12.
+  Grade 11-12 ships first as the college bridge. The program stays unlisted
+  and uses zero student accounts. Course ids point at the same college
+  content tree; this file does not fork lessons. Live catalog codes for the
+  Semester 1 bridge are CS 110, MATH 110, PHYS 110, HUM 101, and WKSP 101.
+courses:
+  - id: phys-110
+    role: college-bridge
+  - id: math-110
+    role: college-bridge
+  - id: cs-110
+    role: college-bridge
+  - id: hum-101
+    role: college-bridge
+  - id: wksp-101
+    role: college-bridge

@@ -1,0 +1,15 @@
+locale: es
+dir: ltr
+labels:
+  week: Semana
+  daily_page: Página diaria
+  reading: Lectura
+  problem_set: Serie de problemas
+  lab_build: Laboratorio
+  defense_audit: Defensa y revisión
+  carry_question: Lleva la pregunta
+  hours: Horas
+  outcomes: Resultados
+  ai_mode: Modo de IA
+  notebook: Cuaderno de laboratorio
+  open_courseware: Material abierto. SDIT no otorga actualmente títulos ni créditos.

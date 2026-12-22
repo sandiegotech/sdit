@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PHYS 110 measurement bridge</title>
+<style>
+:root{--ink:#101C2C;--paper:#FCFBF8;--gold:#A8842C;--line:#d9d3c5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1rem}
+h1{font-size:1.25rem;margin:.2rem 0 1rem}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+button,input{font:inherit}
+button{border:1px solid var(--ink);background:#fff;color:var(--ink);padding:.25rem .6rem;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+label{display:block;margin:.6rem 0}
+input[type=number]{width:100%;padding:.3rem;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.out{border-inline-start:3px solid var(--gold);padding:.4rem .7rem;margin-top:1rem}
+.err{color:#8a1c1c}
+</style>
+</head>
+<body>
+<main>
+<div class="row" role="group" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" data-lang="es" aria-pressed="false">ES</button>
+<button type="button" data-lang="ar" aria-pressed="false">AR</button>
+</div>
+<h1 id="title"></h1>
+<p id="note"></p>
+<label><span id="ld"></span> <bdi dir="ltr">m</bdi>
+<input id="d" type="number" min="0" step="any" value="10"></label>
+<label><span id="lt"></span> <bdi dir="ltr">s</bdi>
+<input id="t" type="number" min="0" step="any" value="2"></label>
+<label><span id="lud"></span> <bdi dir="ltr">m</bdi>
+<input id="ud" type="number" min="0" step="any" value="0.1"></label>
+<label><span id="lut"></span> <bdi dir="ltr">s</bdi>
+<input id="ut" type="number" min="0" step="any" value="0.05"></label>
+<div class="out" id="out" role="status"></div>
+</main>
+<script>
+const I={
+en:{title:"Average speed and uncertainty",note:"Grade 11-12 bridge into Week 01. No account.",d:"Distance",t:"Time",ud:"Distance uncertainty",ut:"Time uncertainty",v:"Average speed",r:"Relative uncertainty",u:"Absolute uncertainty",bad:"Enter positive distance and time, and uncertainties that are zero or greater."},
+es:{title:"Rapidez media e incertidumbre",note:"Puente de 11.º-12.º hacia la semana 01. Sin cuenta.",d:"Distancia",t:"Tiempo",ud:"Incertidumbre de distancia",ut:"Incertidumbre de tiempo",v:"Rapidez media",r:"Incertidumbre relativa",u:"Incertidumbre absoluta",bad:"Introduce distancia y tiempo positivos, e incertidumbres mayores o iguales que cero."},
+ar:{title:"السرعة المتوسطة والارتياب",note:"جسر الصفين 11-12 إلى الأسبوع 01. بلا حساب.",d:"المسافة",t:"الزمن",ud:"ارتياب المسافة",ut:"ارتياب الزمن",v:"السرعة المتوسطة",r:"الارتياب النسبي",u:"الارتياب المطلق",bad:"أدخل مسافة وزمنًا موجبين، وارتيابًا أكبر من الصفر أو مساويًا له."}
+};
+const $=id=>document.getElementById(id);
+let lang="en";
+function n(id){return Number($(id).value)}
+function draw(){
+ const d=n("d"),t=n("t"),ud=n("ud"),ut=n("ut"), L=I[lang];
+ if(!(d>0&&t>0&&ud>=0&&ut>=0&&Number.isFinite(d+t+ud+ut))){
+  $("out").innerHTML='<span class="err">'+L.bad+"</span>";
+  return;
+ }
+ const v=d/t, r=Math.hypot(ud/d, ut/t), u=v*r;
+ $("out").innerHTML=L.v+': <bdi dir="ltr">'+v.toFixed(3)+' m/s</bdi><br>'+L.r+': <bdi dir="ltr">'+r.toFixed(3)+'</bdi><br>'+L.u+': <bdi dir="ltr">'+u.toFixed(3)+' m/s</bdi>';
+}
+function setLang(next){
+ lang=next;
+ const L=I[lang];
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $("title").textContent=L.title;
+ $("note").textContent=L.note;
+ $("ld").textContent=L.d; $("lt").textContent=L.t; $("lud").textContent=L.ud; $("lut").textContent=L.ut;
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===lang));
+ draw();
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+["d","t","ud","ut"].forEach(id=>$(id).addEventListener("input", draw));
+setLang("en");
+</script>
+</body>
+</html>

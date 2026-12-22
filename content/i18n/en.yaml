@@ -1,0 +1,15 @@
+locale: en
+dir: ltr
+labels:
+  week: Week
+  daily_page: Daily page
+  reading: Reading
+  problem_set: Problem set
+  lab_build: Lab or build
+  defense_audit: Defense and audit
+  carry_question: Carry the question
+  hours: Hours
+  outcomes: Outcomes
+  ai_mode: AI mode
+  notebook: Laboratory notebook
+  open_courseware: Open courseware. SDIT does not currently grant degrees or credit.

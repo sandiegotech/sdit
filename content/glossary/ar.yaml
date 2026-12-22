@@ -1,0 +1,107 @@
+locale: ar
+terms:
+  - id: physics
+    en: physics
+    ar: الفيزياء
+    si: ""
+    dir: ltr
+  - id: measurement
+    en: measurement
+    ar: القياس
+    si: ""
+    dir: ltr
+  - id: distance
+    en: distance
+    ar: المسافة
+    si: m
+    dir: ltr
+  - id: displacement
+    en: displacement
+    ar: الإزاحة
+    si: m
+    dir: ltr
+  - id: position
+    en: position
+    ar: الموضع
+    si: m
+    dir: ltr
+  - id: velocity
+    en: velocity
+    ar: السرعة المتجهة
+    si: m/s
+    dir: ltr
+  - id: acceleration
+    en: acceleration
+    ar: التسارع
+    si: m/s²
+    dir: ltr
+  - id: force
+    en: force
+    ar: القوة
+    si: N
+    dir: ltr
+  - id: mass
+    en: mass
+    ar: الكتلة
+    si: kg
+    dir: ltr
+  - id: inertia
+    en: inertia
+    ar: القصور الذاتي
+    si: kg
+    dir: ltr
+  - id: work
+    en: work
+    ar: الشغل
+    si: J
+    dir: ltr
+  - id: energy
+    en: energy
+    ar: الطاقة
+    si: J
+    dir: ltr
+  - id: momentum
+    en: momentum
+    ar: كمية الحركة
+    si: kg m/s
+    dir: ltr
+  - id: frequency
+    en: frequency
+    ar: التردد
+    si: Hz
+    dir: ltr
+  - id: wavelength
+    en: wavelength
+    ar: الطول الموجي
+    si: m
+    dir: ltr
+  - id: friction
+    en: friction
+    ar: احتكاك
+    si: N
+    dir: ltr
+  - id: gravity
+    en: gravity
+    ar: جاذبية
+    si: m/s²
+    dir: ltr
+  - id: period
+    en: period
+    ar: دور
+    si: s
+    dir: ltr
+  - id: torque
+    en: torque
+    ar: عزم
+    si: N m
+    dir: ltr
+  - id: uncertainty
+    en: uncertainty
+    ar: ارتياب
+    si: ""
+    dir: ltr
+  - id: vector
+    en: vector
+    ar: متجه
+    si: ""
+    dir: ltr

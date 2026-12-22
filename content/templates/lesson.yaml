@@ -1,0 +1,36 @@
+id: course-id.w01.lesson
+version: 1
+course: course-id
+week: 1
+title: Week title
+outcomes:
+  - judgment
+prerequisites: []
+hours:
+  daily_page: 0.25
+  reading: 2.5
+  problem_set: 3.0
+  lab_build: 5.5
+  defense_audit: 0.75
+assessment:
+  four_pillar:
+    oral_defense: What the learner must be able to say aloud.
+    dated_log: What dated notebook, photo, or Git record is required.
+    mode_0_checkpoint: The unaided check for this week.
+    ai_use_log: What AI use, if any, must be disclosed.
+  rubric: content/courses/course-id/rubric.md
+ai_mode: 0
+verification_tier: self_checked
+sources:
+  - title: Source title
+    author: Author
+    rights: public domain
+    url: https://example.org/source
+license:
+  content: CC BY-NC 4.0
+  code: MIT
+  trademark: The SDIT name, logo, and certificates are not licensed.
+translation:
+  source_sha256: "0000000000000000000000000000000000000000000000000000000000000000"
+  status: source
+  reviewer: institute

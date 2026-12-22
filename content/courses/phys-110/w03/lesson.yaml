@@ -1,0 +1,38 @@
+id: phys-110.w03.lesson
+version: 1
+course: phys-110
+week: 3
+title: Which Way Is the Push
+outcomes:
+  - judgment
+  - workmanship
+prerequisites:
+  - phys-110.w02.lesson
+hours:
+  daily_page: 0.25
+  reading: 2.5
+  problem_set: 3.5
+  lab_build: 5.0
+  defense_audit: 0.75
+assessment:
+  four_pillar:
+    oral_defense: Name two pushes that add to a third direction on a chosen motion.
+    dated_log: Notebook entry naming the maneuver, place, and available tools.
+    mode_0_checkpoint: Vector addition sketch and the incomplete-sentence item.
+    ai_use_log: Mode 0 declaration for sketches and problem set.
+  rubric: content/courses/phys-110/rubric.md
+ai_mode: 0
+verification_tier: self_checked
+sources:
+  - title: Mathematical Principles of Natural Philosophy (Principia), Definitions
+    author: Isaac Newton
+    rights: Motte translation (1729), public domain
+    url: https://archive.org/details/newtonspmathema00newtrich
+license:
+  content: CC BY-NC 4.0
+  code: MIT
+  trademark: The SDIT name, logo, and certificates are not licensed.
+translation:
+  source_sha256: 5f3a31ab0695a831c42b53882b0f2142d33fa78b4fcc062ad9ff42a00b7d2054
+  status: source
+  reviewer: institute

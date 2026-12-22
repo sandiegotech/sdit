@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" stroke="currentColor" direction="ltr">
+  <line x1="55" y1="195" x2="355" y2="195" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="80" y1="195" x2="315" y2="55" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <polyline points="80,195 315,195 315,55" stroke="currentColor" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>
+  <line x1="330" y1="195" x2="330" y2="55" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="324" y1="195" x2="336" y2="195" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="324" y1="55" x2="336" y2="55" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <rect x="-18" y="-10" width="36" height="20" transform="translate(197.5 125) rotate(-30)" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <text x="348" y="210" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">1</text>
+  <text x="300" y="48" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">2</text>
+  <text x="250" y="188" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">3</text>
+  <text x="338" y="128" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">4</text>
+  <text x="188" y="112" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">5</text>
+</svg>

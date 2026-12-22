@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" fill="none" stroke="currentColor" direction="ltr">
+  <line x1="35" y1="120" x2="365" y2="120" stroke="currentColor" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+  <polyline points="40.0,156.0 44.0,152.4 48.0,147.6 52.0,142.0 56.0,135.7 60.0,128.9 64.0,121.8 68.0,114.6 72.0,107.6 76.0,101.0 80.0,95.1 84.0,89.9 88.0,85.7 92.0,82.6 96.0,80.6 100.0,80.0 104.0,80.6 108.0,82.6 112.0,85.7 116.0,89.9 120.0,95.1 124.0,101.0 128.0,107.6 132.0,114.6 136.0,121.8 140.0,128.9 144.0,135.7 148.0,142.0 152.0,147.6 156.0,152.4 160.0,156.0 164.0,158.6 168.0,159.8 172.0,159.8 176.0,158.6 180.0,156.0 184.0,152.4 188.0,147.6 192.0,142.0 196.0,135.7 200.0,128.9 204.0,121.8 208.0,114.6 212.0,107.6 216.0,101.0 220.0,95.1 224.0,89.9 228.0,85.7 232.0,82.6 236.0,80.6 240.0,80.0 244.0,80.6 248.0,82.6 252.0,85.7 256.0,89.9 260.0,95.1 264.0,101.0 268.0,107.6 272.0,114.6 276.0,121.8 280.0,128.9 284.0,135.7 288.0,142.0 292.0,147.6 296.0,152.4 300.0,156.0 304.0,158.6 308.0,159.8 312.0,159.8 316.0,158.6 320.0,156.0 324.0,152.4 328.0,147.6 332.0,142.0 336.0,135.7 340.0,128.9 344.0,121.8 348.0,114.6 352.0,107.6 356.0,101.0 360.0,95.1" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="100" y1="80" x2="100" y2="200" stroke="currentColor" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+  <line x1="240" y1="80" x2="240" y2="200" stroke="currentColor" stroke-dasharray="3 3" vector-effect="non-scaling-stroke"/>
+  <line x1="100" y1="200" x2="240" y2="200" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="100" y1="194" x2="100" y2="206" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="240" y1="194" x2="240" y2="206" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="100" y1="120" x2="100" y2="80" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="94" y1="120" x2="106" y2="120" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <line x1="94" y1="80" x2="106" y2="80" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+  <text x="348" y="114" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">1</text>
+  <text x="108" y="74" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">2</text>
+  <text x="248" y="74" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">3</text>
+  <text x="162" y="218" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">4</text>
+  <text x="78" y="104" fill="currentColor" stroke="none" font-size="14" direction="ltr" unicode-bidi="isolate">5</text>
+</svg>

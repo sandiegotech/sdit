@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PHYS 110 motion lab</title>
+<style>
+:root{--ink:#101C2C;--paper:#FCFBF8;--gold:#A8842C;--line:#d9d3c5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:42rem;margin:0 auto;padding:1rem}
+h1{font-size:1.25rem;margin:.2rem 0 1rem}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+button,input{font:inherit}
+button{border:1px solid var(--ink);background:#fff;color:var(--ink);padding:.25rem .6rem;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+label{display:block;margin:.6rem 0}
+input[type=range]{width:100%}
+svg{width:100%;height:auto;background:#fff;border:1px solid var(--line);color:var(--ink);direction:ltr}
+.out{border-inline-start:3px solid var(--gold);padding:.4rem .7rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<main>
+<div class="row" role="group" aria-label="Language">
+<button type="button" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" data-lang="es" aria-pressed="false">ES</button>
+<button type="button" data-lang="ar" aria-pressed="false">AR</button>
+</div>
+<h1 id="title"></h1>
+<label><span id="lx0"></span> <bdi dir="ltr"><span id="vx0"></span> m</bdi>
+<input id="x0" type="range" min="-10" max="10" step="0.1" value="0"></label>
+<label><span id="lv0"></span> <bdi dir="ltr"><span id="vv0"></span> m/s</bdi>
+<input id="v0" type="range" min="-10" max="10" step="0.1" value="2"></label>
+<label><span id="la"></span> <bdi dir="ltr"><span id="va"></span> m/s²</bdi>
+<input id="a" type="range" min="-5" max="5" step="0.1" value="0"></label>
+<label><span id="lt"></span> <bdi dir="ltr"><span id="vt"></span> s</bdi>
+<input id="t" type="range" min="0" max="10" step="0.1" value="1"></label>
+<svg id="plot" viewBox="0 0 400 120" direction="ltr" aria-hidden="true">
+<line x1="20" y1="70" x2="380" y2="70" stroke="currentColor" vector-effect="non-scaling-stroke"/>
+<circle id="m0" cx="200" cy="70" r="6" fill="none" stroke="currentColor"/>
+<circle id="m1" cx="200" cy="70" r="8" fill="currentColor"/>
+</svg>
+<div class="out" id="out"></div>
+</main>
+<script>
+const I={
+en:{title:"Linear motion",x0:"Start position",v0:"Start velocity",a:"Acceleration",t:"Time",x:"Position",v:"Velocity",dx:"Displacement",dir:"Direction",pos:"positive",neg:"negative",zero:"zero"},
+es:{title:"Movimiento lineal",x0:"Posición inicial",v0:"Velocidad inicial",a:"Aceleración",t:"Tiempo",x:"Posición",v:"Velocidad",dx:"Desplazamiento",dir:"Dirección",pos:"positiva",neg:"negativa",zero:"nula"},
+ar:{title:"الحركة الخطية",x0:"الموضع الابتدائي",v0:"السرعة الابتدائية",a:"التسارع",t:"الزمن",x:"الموضع",v:"السرعة المتجهة",dx:"الإزاحة",dir:"الاتجاه",pos:"موجب",neg:"سالب",zero:"صفر"}
+};
+const $=id=>document.getElementById(id);
+let lang="en";
+function n(id){return Number($(id).value)}
+function mapx(x){return 20+(x+20)/40*360}
+function dirOf(v,L){return v>0.0001?L.pos:v<-0.0001?L.neg:L.zero}
+function draw(){
+ const x0=n("x0"),v0=n("v0"),a=n("a"),t=n("t");
+ const x=x0+v0*t+0.5*a*t*t, v=v0+a*t, dx=x-x0;
+ $("vx0").textContent=x0.toFixed(1);
+ $("vv0").textContent=v0.toFixed(1);
+ $("va").textContent=a.toFixed(1);
+ $("vt").textContent=t.toFixed(1);
+ $("m0").setAttribute("cx", mapx(x0));
+ $("m1").setAttribute("cx", mapx(x));
+ const L=I[lang];
+ $("out").innerHTML=L.x+': <bdi dir="ltr">'+x.toFixed(2)+' m</bdi><br>'+L.v+': <bdi dir="ltr">'+v.toFixed(2)+' m/s</bdi><br>'+L.dx+': <bdi dir="ltr">'+dx.toFixed(2)+' m</bdi><br>'+L.dir+': '+dirOf(v,L);
+}
+function setLang(next){
+ lang=next;
+ const L=I[lang];
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ $("title").textContent=L.title;
+ $("lx0").textContent=L.x0; $("lv0").textContent=L.v0; $("la").textContent=L.a; $("lt").textContent=L.t;
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===lang));
+ draw();
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+["x0","v0","a","t"].forEach(id=>$(id).addEventListener("input", draw));
+setLang("en");
+</script>
+</body>
+</html>
