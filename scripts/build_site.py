@@ -79,8 +79,10 @@ def tmpl_page(title: str, body_html: str, breadcrumb: str = "") -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title} — SDIT</title>
   <link rel="stylesheet" href="{{ASSET_REL}}assets/site.css" />
+  <link rel="stylesheet" href="{{ASSET_REL}}assets/print.css" media="print" />
   <script src="{{ASSET_REL}}assets/js/site-paths.js" defer></script>
   <script src="{{ASSET_REL}}assets/js/includes.js" defer></script>
+  <script src="{{ASSET_REL}}assets/js/print.js" defer></script>
 </head>
 <body>
   <div data-include="/partials/header.html"></div>
@@ -447,6 +449,9 @@ def write_assets():
         site_css = ROOT / "assets" / "site.css"
         if site_css.exists():
             shutil.copy2(site_css, ASSETS / "site.css")
+        print_css = ROOT / "assets" / "print.css"
+        if print_css.exists():
+            shutil.copy2(print_css, ASSETS / "print.css")
 
 
 def main(argv: list[str] | None = None) -> int:
