@@ -34,7 +34,7 @@ OUTCOME_NAMES = {
 
 STATUS_LINES = {
     "live": "Every day of this course is live below.",
-    "day1": "Day 1 is live below; the rest of the daily path is being written.",
+    "day1": "At least one day is live below; the rest of the daily path is being written.",
     "building": "The daily path for this course is being written now.",
     "syllabus": "This course is at syllabus stage — the daily path is not yet written, so it is not yet live.",
     "planned": "This course is planned and not yet written.",

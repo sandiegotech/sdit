@@ -1,0 +1,22 @@
+id: ba-pilot
+name: BA pilot — prove PHYS 110 first
+kind: ba-pilot
+status: >
+  Locked build order, 21 December 2026: prove one solid pilot course first
+  (PHYS 110), later ship the five-course Semester 1, then fill remaining
+  courses one by one from the reusable templates.
+notes: >
+  Programs are lists of course ids. They do not fork the course tree.
+  Semester 1 on the live catalog is HUM 101, MATH 110, PHYS 110, CS 110, and
+  WKSP 101. Only PHYS 110 is scaffolded in this content tree today.
+courses:
+  - id: phys-110
+    role: prove-first
+  - id: hum-101
+    role: semester-1-later
+  - id: math-110
+    role: semester-1-later
+  - id: cs-110
+    role: semester-1-later
+  - id: wksp-101
+    role: semester-1-later

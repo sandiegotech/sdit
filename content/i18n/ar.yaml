@@ -1,0 +1,15 @@
+locale: ar
+dir: rtl
+labels:
+  week: الأسبوع
+  daily_page: الصفحة اليومية
+  reading: القراءة
+  problem_set: مجموعة المسائل
+  lab_build: المختبر
+  defense_audit: الدفاع والمراجعة
+  carry_question: احمل السؤال
+  hours: الساعات
+  outcomes: المخرجات
+  ai_mode: نمط الذكاء الاصطناعي
+  notebook: دفتر المختبر
+  open_courseware: مقرر مفتوح. لا تمنح SDIT حالياً شهادات أو ساعات معتمدة.

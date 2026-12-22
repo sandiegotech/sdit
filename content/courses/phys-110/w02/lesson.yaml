@@ -1,0 +1,42 @@
+id: phys-110.w02.lesson
+version: 1
+course: phys-110
+week: 2
+title: The Hammer and the Feather
+outcomes:
+  - judgment
+  - workmanship
+prerequisites:
+  - phys-110.w01.lesson
+hours:
+  daily_page: 0.25
+  reading: 2.5
+  problem_set: 3.5
+  lab_build: 5.0
+  defense_audit: 0.75
+assessment:
+  four_pillar:
+    oral_defense: Say why two objects can tie in a fall when air is removed.
+    dated_log: Five paired drops recorded with height if measured safely.
+    mode_0_checkpoint: Free-fall speed estimates at 1 s, 2 s, and 3 s.
+    ai_use_log: Mode 0 declaration for drops and problem set.
+  rubric: content/courses/phys-110/rubric.md
+ai_mode: 0
+verification_tier: self_checked
+sources:
+  - title: Apollo 15 hammer and feather drop (1971)
+    author: NASA
+    rights: public domain
+    url: https://commons.wikimedia.org/wiki/File:Apollo_15_feather_and_hammer_drop.ogv
+  - title: Dialogues Concerning Two New Sciences
+    author: Galileo Galilei
+    rights: Crew and de Salvio translation (1914), public domain
+    url: https://archive.org/details/dialoguesconcern00galiuoft
+license:
+  content: CC BY 4.0
+  code: MIT
+  trademark: SDIT names are excluded from both licenses.
+translation:
+  source_sha256: 078632efa091ba844e8748ca88aac7da778a89d3153f10f4108e8d78032bcc85
+  status: source
+  reviewer: institute

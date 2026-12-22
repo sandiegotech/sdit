@@ -14,6 +14,9 @@ jobs:
       - name: Validate catalog
         run: python scripts/validate.py
 
+      - name: Validate content tree
+        run: python scripts/validate_content.py
+
       - name: Unit tests
         run: pytest -q scripts/tests
 

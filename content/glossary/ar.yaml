@@ -1,0 +1,77 @@
+locale: ar
+terms:
+  - id: force
+    en: force
+    ar: قوة
+    si: N
+    dir: ltr
+  - id: mass
+    en: mass
+    ar: كتلة
+    si: kg
+    dir: ltr
+  - id: acceleration
+    en: acceleration
+    ar: تسارع
+    si: m/s^2
+    dir: ltr
+  - id: velocity
+    en: velocity
+    ar: سرعة متجهة
+    si: m/s
+    dir: ltr
+  - id: position
+    en: position
+    ar: موضع
+    si: m
+    dir: ltr
+  - id: energy
+    en: energy
+    ar: طاقة
+    si: J
+    dir: ltr
+  - id: momentum
+    en: momentum
+    ar: زخم
+    si: kg m/s
+    dir: ltr
+  - id: friction
+    en: friction
+    ar: احتكاك
+    si: N
+    dir: ltr
+  - id: gravity
+    en: gravity
+    ar: جاذبية
+    si: m/s^2
+    dir: ltr
+  - id: period
+    en: period
+    ar: دور
+    si: s
+    dir: ltr
+  - id: frequency
+    en: frequency
+    ar: تردد
+    si: Hz
+    dir: ltr
+  - id: torque
+    en: torque
+    ar: عزم
+    si: N m
+    dir: ltr
+  - id: inertia
+    en: inertia
+    ar: قصور ذاتي
+    si: kg
+    dir: ltr
+  - id: uncertainty
+    en: uncertainty
+    ar: ارتياب
+    si: ""
+    dir: ltr
+  - id: vector
+    en: vector
+    ar: متجه
+    si: ""
+    dir: ltr

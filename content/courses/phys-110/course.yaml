@@ -1,0 +1,47 @@
+id: phys-110
+code: "PHYS 110"
+title: Mechanics
+display: How Things Move
+units: 4
+weeks: 15
+semester: 1
+prerequisites: []
+hours_per_week:
+  instruction: 3
+  studio_or_lab: 3
+  independent: 6
+  total: 12
+made_thing: >
+  A force analysis of a real maneuver — measured, diagrammed, defended.
+  The learner films one maneuver, draws free-body diagrams at three instants,
+  sizes the forces from the data, states the energy and momentum budget,
+  checks one prediction against the recording, and names the uncertainty of
+  each measured number.
+catalog_register: >
+  Classical mechanics — kinematics, forces, energy, momentum, rotation; laboratory.
+teaching_frame: >
+  The ocean and the board — forces on a rail, pumping a transition, bottom turns,
+  lean angle. Lab on the sand and in the water.
+license:
+  content: CC BY 4.0
+  code: MIT
+  trademark_notice: >
+    The names SDIT, San Diego Institute of Technology, Lectio, and Lectio Edition
+    identify the Institute. CC BY 4.0 and MIT do not grant trademark rights.
+    Open courseware. SDIT does not currently grant degrees or credit.
+modules:
+  - {week: 1, id: phys-110.w01.lesson, title: The Wave Is a Lecture, hours: 12, status: complete}
+  - {week: 2, id: phys-110.w02.lesson, title: The Hammer and the Feather, hours: 12, status: complete}
+  - {week: 3, id: phys-110.w03.lesson, title: Which Way Is the Push, hours: 12, status: complete}
+  - {week: 4, id: phys-110.w04.lesson, title: Nothing Is Pushing, hours: 12, status: skeleton}
+  - {week: 5, id: phys-110.w05.lesson, title: Twice the Board Half the Turn, hours: 12, status: skeleton}
+  - {week: 6, id: phys-110.w06.lesson, title: What Comes Back, hours: 12, status: skeleton}
+  - {week: 7, id: phys-110.w07.lesson, title: The Rail That Holds, hours: 12, status: skeleton}
+  - {week: 8, id: phys-110.w08.lesson, title: Lean Angle, hours: 12, status: skeleton}
+  - {week: 9, id: phys-110.w09.lesson, title: Pumping, hours: 12, status: skeleton}
+  - {week: 10, id: phys-110.w10.lesson, title: Two Boards in the Lineup, hours: 12, status: skeleton}
+  - {week: 11, id: phys-110.w11.lesson, title: Where You Carry It, hours: 12, status: skeleton}
+  - {week: 12, id: phys-110.w12.lesson, title: The Kickflip Has an Axis, hours: 12, status: skeleton}
+  - {week: 13, id: phys-110.w13.lesson, title: Arms In, hours: 12, status: skeleton}
+  - {week: 14, id: phys-110.w14.lesson, title: Predicted and Observed, hours: 12, status: skeleton}
+  - {week: 15, id: phys-110.w15.lesson, title: The Maneuver, hours: 12, status: skeleton}

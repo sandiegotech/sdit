@@ -2,10 +2,10 @@
 """
 Build a minimal static site to browse repo content offline.
 
-Outputs to: dist/site
+Outputs to: dist/site (or the directory given by --out)
 
 Features:
-- Converts Markdown under courses/ and programs/ to HTML
+- Converts Markdown under institute/ and courses/ to HTML
 - Generates a top-level index with organized navigation
 
 Dependencies: pyyaml (already used) and markdown (auto-installed if missing)

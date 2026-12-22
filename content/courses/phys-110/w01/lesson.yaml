@@ -1,0 +1,45 @@
+id: phys-110.w01.lesson
+version: 1
+course: phys-110
+week: 1
+title: The Wave Is a Lecture
+outcomes:
+  - judgment
+  - breadth-of-mind
+prerequisites: []
+hours:
+  daily_page: 0.25
+  reading: 3.0
+  problem_set: 3.0
+  lab_build: 5.0
+  defense_audit: 0.75
+assessment:
+  four_pillar:
+    oral_defense: Name what is pushing and what is slowing one moving thing you watched.
+    dated_log: Dated notebook page with place, time, and a two-instant sketch.
+    mode_0_checkpoint: The three problem-set items, worked by hand.
+    ai_use_log: Mode 0 declaration, or the name of any tool opened.
+  rubric: content/courses/phys-110/rubric.md
+ai_mode: 0
+verification_tier: self_checked
+sources:
+  - title: The Great Wave off Kanagawa
+    author: Katsushika Hokusai
+    rights: public domain
+    url: https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg
+  - title: The Beauty of the Flower
+    author: Richard Feynman
+    rights: official clip, embeddable
+    url: https://www.youtube.com/watch?v=ZbFM3rn4ldo
+  - title: Wind wave
+    author: Wikipedia contributors
+    rights: CC BY-SA
+    url: https://en.wikipedia.org/wiki/Wind_wave
+license:
+  content: CC BY 4.0
+  code: MIT
+  trademark: SDIT names are excluded from both licenses.
+translation:
+  source_sha256: ab7a99728cd35c06a9393e6796519cd97a655470bfb1b15290c37ee8a7d041ad
+  status: source
+  reviewer: institute

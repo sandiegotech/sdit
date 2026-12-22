@@ -1,0 +1,38 @@
+id: course-id
+code: "DEPT 000"
+title: Course title
+display: Teaching-frame title
+units: 4
+weeks: 15
+semester: 1
+prerequisites: []
+hours_per_week:
+  instruction: 3
+  studio_or_lab: 3
+  independent: 6
+  total: 12
+made_thing: The inspectable artifact this course ends in.
+catalog_register: Transfer-legible catalog description.
+teaching_frame: Physical-before-formal teaching frame.
+license:
+  content: CC BY 4.0
+  code: MIT
+  trademark_notice: >
+    The names SDIT, San Diego Institute of Technology, Lectio, and Lectio Edition
+    identify the Institute. Neither license grants trademark rights.
+modules:
+  - {week: 1, id: course-id.w01.lesson, title: Week 1 title, hours: 12, status: skeleton}
+  - {week: 2, id: course-id.w02.lesson, title: Week 2 title, hours: 12, status: skeleton}
+  - {week: 3, id: course-id.w03.lesson, title: Week 3 title, hours: 12, status: skeleton}
+  - {week: 4, id: course-id.w04.lesson, title: Week 4 title, hours: 12, status: skeleton}
+  - {week: 5, id: course-id.w05.lesson, title: Week 5 title, hours: 12, status: skeleton}
+  - {week: 6, id: course-id.w06.lesson, title: Week 6 title, hours: 12, status: skeleton}
+  - {week: 7, id: course-id.w07.lesson, title: Week 7 title, hours: 12, status: skeleton}
+  - {week: 8, id: course-id.w08.lesson, title: Week 8 title, hours: 12, status: skeleton}
+  - {week: 9, id: course-id.w09.lesson, title: Week 9 title, hours: 12, status: skeleton}
+  - {week: 10, id: course-id.w10.lesson, title: Week 10 title, hours: 12, status: skeleton}
+  - {week: 11, id: course-id.w11.lesson, title: Week 11 title, hours: 12, status: skeleton}
+  - {week: 12, id: course-id.w12.lesson, title: Week 12 title, hours: 12, status: skeleton}
+  - {week: 13, id: course-id.w13.lesson, title: Week 13 title, hours: 12, status: skeleton}
+  - {week: 14, id: course-id.w14.lesson, title: Week 14 title, hours: 12, status: skeleton}
+  - {week: 15, id: course-id.w15.lesson, title: Week 15 title, hours: 12, status: skeleton}

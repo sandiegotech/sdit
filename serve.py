@@ -6,7 +6,7 @@ Usage:
     python3 serve.py   (or  ./serve.py)
 
 Opens the site at http://localhost:3001. Student responses are saved to the
-my-work/ directory, rebuilt to HTML, and pushed to GitHub automatically.
+my-work/ directory and rebuilt to HTML. Pass --push to commit and push.
 """
 
 import argparse

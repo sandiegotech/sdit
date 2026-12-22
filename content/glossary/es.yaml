@@ -1,0 +1,77 @@
+locale: es
+terms:
+  - id: force
+    en: force
+    es: fuerza
+    si: N
+    dir: ltr
+  - id: mass
+    en: mass
+    es: masa
+    si: kg
+    dir: ltr
+  - id: acceleration
+    en: acceleration
+    es: aceleración
+    si: m/s^2
+    dir: ltr
+  - id: velocity
+    en: velocity
+    es: velocidad
+    si: m/s
+    dir: ltr
+  - id: position
+    en: position
+    es: posición
+    si: m
+    dir: ltr
+  - id: energy
+    en: energy
+    es: energía
+    si: J
+    dir: ltr
+  - id: momentum
+    en: momentum
+    es: momento lineal
+    si: kg m/s
+    dir: ltr
+  - id: friction
+    en: friction
+    es: rozamiento
+    si: N
+    dir: ltr
+  - id: gravity
+    en: gravity
+    es: gravedad
+    si: m/s^2
+    dir: ltr
+  - id: period
+    en: period
+    es: periodo
+    si: s
+    dir: ltr
+  - id: frequency
+    en: frequency
+    es: frecuencia
+    si: Hz
+    dir: ltr
+  - id: torque
+    en: torque
+    es: momento de fuerza
+    si: N m
+    dir: ltr
+  - id: inertia
+    en: inertia
+    es: inercia
+    si: kg
+    dir: ltr
+  - id: uncertainty
+    en: uncertainty
+    es: incertidumbre
+    si: ""
+    dir: ltr
+  - id: vector
+    en: vector
+    es: vector
+    si: ""
+    dir: ltr

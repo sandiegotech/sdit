@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://learn.sandiegotech.org/content/schema/program.schema.json",
+  "title": "SDIT program manifest",
+  "description": "A program is a list of course ids. It does not fork the course tree.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "kind", "courses"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "name": { "type": "string", "minLength": 1 },
+    "kind": {
+      "type": "string",
+      "enum": ["ba-pilot", "k12-bridge"]
+    },
+    "status": { "type": "string" },
+    "unlisted": { "type": "boolean" },
+    "zero_student_accounts": { "type": "boolean" },
+    "grade_bands": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "first_ship": { "type": "string" },
+    "notes": { "type": "string" },
+    "courses": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "role": { "type": "string" }
+        }
+      }
+    }
+  }
+}
