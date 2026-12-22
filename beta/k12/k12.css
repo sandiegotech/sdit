@@ -375,14 +375,15 @@ pre {
   border-block-start: 1px solid var(--hairline);
   padding-block: 1.1rem 1.6rem;
   padding-inline: 1.5rem;
-  max-inline-size: var(--max);
+  max-inline-size: var(--measure);
   margin-inline: auto;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  line-height: 1.55;
 }
-html[dir="rtl"] .colophon { letter-spacing: 0; text-transform: none; font-family: var(--font-arabic); }
+.colophon p { margin-block-end: 0.45rem; }
+html[dir="rtl"] .colophon { font-family: var(--font-arabic); }
 
 @media (min-width: 40rem) {
   .grid { grid-template-columns: 1fr 1fr; }

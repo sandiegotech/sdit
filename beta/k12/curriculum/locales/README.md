@@ -1,9 +1,18 @@
 # Locales, translation platforms, and offline packs
 
 This folder is the plug-in point for languages other than English.
-The beta ships the English source (`locale: en`) and an Arabic preview
-(`locale: ar`) for the overview and the K–2 lesson. Arabic is the first
-translation pilot.
+
+## What is committed now
+
+- English source lessons (`locale: en`) under `curriculum/en/`.
+- Arabic (`ar`, RTL) is the first translation pilot.
+  - HTML preview: `/beta/k12/ar/` and `/beta/k12/ar/lessons/k2-exact-instructions.html`
+  - Markdown source: `curriculum/ar/k2/k2-p3-u01-l01.md`
+- The Arabic K–2 Markdown file is an abridged pilot translation. It keeps the
+  lesson id, grade band, and mastery goal, and it shortens some facilitation
+  detail that the Arabic HTML page still carries in full.
+- Spanish (`es`, LTR) is the planned next pilot, after the Arabic RTL check.
+  No Spanish lesson files are committed yet.
 
 ## Directory plan
 
@@ -13,8 +22,8 @@ curriculum/<locale>/<band>/<lesson-id>.md
 curriculum/glossary.yaml               canonical lemmas
 ```
 
-A translated lesson keeps the same `id`, the same section headings in the
-target language or as stable keys, the same SI units, and a new `locale`.
+A translated lesson keeps the same `id`, the same SI units, and a new `locale`.
+Section headings may be translated. The Arabic K–2 source uses Arabic headings.
 
 ## Translation workflow
 
@@ -28,14 +37,11 @@ target language or as stable keys, the same SI units, and a new `locale`.
    are intact, `dir="rtl"` is set for Arabic, Hebrew, Urdu, and Persian, and no
    source English sentence remains in a file marked complete.
 
-The chosen first pilot is Arabic (`ar`, RTL). Spanish (`es`, LTR) remains a
-useful later pair for a two-script pipeline test.
-
 ## Layout contract for a translated HTML page
 
 - Set `lang` to the locale and `dir` to `rtl` or `ltr`.
 - Keep the shared stylesheet. It already uses logical properties.
-- Keep the font stack. Devices that have Noto will use it; others use system fonts.
+- Arabic pages use Noto Naskh Arabic, then Noto Sans Arabic and system Arabic fonts.
 - Do not add a webfont download unless a later phase self-hosts a subset.
 
 ## Offline export
@@ -44,18 +50,15 @@ The beta pages are static HTML with one CSS file and no required JavaScript.
 That is enough for a later packager:
 
 - **Kiwix:** crawl `/beta/k12/` for one locale and write a `.zim` archive.
-  Readers open the archive on a phone, laptop, or local hotspot with no network.
-- **Kolibri:** import the same static lesson set as a channel in Kolibri Studio,
-  then sync to a classroom server or Android tablet.
-- **Print:** each lesson page has a print stylesheet. A later CI job can emit
-  A4 and US Letter PDFs from the same HTML.
+- **Kolibri:** import the same static lesson set as a channel in Kolibri Studio.
+- **Print:** each lesson page has a print stylesheet.
 
-Do not add these beta URLs to the public sitemap when a locale is published
-for review. Keep `noindex, nofollow` until the Institute decides to list the
-program.
+Do not add these beta URLs to the public sitemap. Keep `noindex, nofollow`
+until the Institute decides to list the program.
 
 ## What this beta does not do yet
 
 - No Weblate or Crowdin project is connected.
 - No `.zim` or Kolibri channel is built.
-- No translated lesson files are committed.
+- No Spanish lesson files are committed.
+- The Arabic Markdown source is abridged; the Arabic HTML lesson is the full preview.

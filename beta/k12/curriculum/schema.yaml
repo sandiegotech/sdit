@@ -19,7 +19,8 @@ required_front_matter:
   prerequisites: "Mastery ids, not ages. Empty list if none."
   tech_required: ["none", "optional", "basic-browser"]
   materials_cost: ["zero", "optional-low-cost"]
-  license: "CC-BY-NC-4.0 in this repository until a K-12 license decision is recorded"
+  license: "CC-BY-NC-4.0. The SDIT name, logo, and certificates are reserved."
+  ca_alignment: "Optional list of California framework names for informal transparency. Not a UC/CSU A-G submission."
   made_thing: "Observable artifact the lesson produces"
   translator_notes: "Swappable objects, units, and local examples"
 

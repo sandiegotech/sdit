@@ -18,7 +18,9 @@ Authoring rules:
 
 - Controlled Global English: short sentences, active voice, no idioms.
 - SI units first (`cm`, `m`, `s`, `m/s^2`).
-- `locale` is `en` on every source file.
+- `locale` is `en` on English source files and `ar` on the Arabic pilot source.
+- `license` is `CC-BY-NC-4.0`. The SDIT name, logo, and certificates stay reserved.
+- `ca_alignment` names the California frameworks a lesson informally touches. That note is for transparency, not a UC/CSU A–G submission.
 - `translator_notes` names anything a localizer may swap.
 - Diagrams use numbered callouts. Captions live in Markdown.
 - `ai_mode` is `0`, `1`, or `2`.
@@ -28,7 +30,8 @@ That keeps the public catalog and the K–12 beta on separate paths.
 
 Arabic (`ar`, `dir="rtl"`) is the first translation pilot. Preview pages live at
 `/beta/k12/ar/`. A matching Markdown source for the K–2 lesson is under
-`curriculum/ar/k2/`.
+`curriculum/ar/k2/`. That Markdown file is an abridged pilot translation.
+Spanish is the planned next pilot; no Spanish files are committed yet.
 
 ## Why this curriculum / sources
 

@@ -11,6 +11,7 @@ prerequisites: []
 tech_required: "none"
 materials_cost: "zero"
 license: "CC-BY-NC-4.0"
+ca_alignment: []
 made_thing: "Name the artifact the learner finishes"
 translator_notes: "Name objects, units, and examples a localizer may swap."
 ---
