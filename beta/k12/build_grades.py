@@ -102,12 +102,39 @@ def year_href(slug: str, locale: str) -> str:
     return f"{base}/{slug}/"
 
 
-def chrome(locale: str, current: str, lang_href: str) -> str:
+GLOBE = (
+    '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" '
+    'stroke="currentColor" stroke-width="1.2">'
+    '<circle cx="8" cy="8" r="6.2"/>'
+    '<path d="M1.8 8h12.4M8 1.8c1.8 1.8 2.7 3.9 2.7 6.2S9.8 12.4 8 14.2C6.2 12.4 5.3 10.3 5.3 8S6.2 3.6 8 1.8z"/>'
+    "</svg>"
+)
+CARET = (
+    '<svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" '
+    'stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>'
+)
+
+
+def lang_menu(locale: str, en_href: str, ar_href: str) -> str:
+    label = "العربية" if locale == "ar" else "EN"
+    aria = "اختيار اللغة" if locale == "ar" else "Choose language"
+    en_current = ' aria-current="page"' if locale == "en" else ""
+    ar_current = ' aria-current="page"' if locale == "ar" else ""
+    return f'''      <details class="lang-menu">
+        <summary aria-label="{aria}">{GLOBE}<span>{label}</span>{CARET}</summary>
+        <div class="lang-panel">
+          <a href="{en_href}" lang="en"{en_current}>English</a>
+          <a href="{ar_href}" lang="ar"{ar_current}>العربية</a>
+        </div>
+      </details>'''
+
+
+def chrome(locale: str, current: str, en_href: str, ar_href: str) -> str:
     if locale == "ar":
         nav = [
             ("/beta/k12/ar/", "نظرة عامة", "overview"),
             ("/beta/k12/ar/grades/k/", "السنوات", "grades"),
-            ("/beta/k12/ar/lessons/k2-exact-instructions.html", "درس تجريبي", "lessons"),
+            ("/beta/k12/ar/lessons/k2-exact-instructions.html", "الدرس", "lessons"),
             ("/beta/k12/languages/", "اللغات", "languages"),
         ]
         links = "\n".join(
@@ -125,15 +152,15 @@ def chrome(locale: str, current: str, lang_href: str) -> str:
       <nav class="toc" aria-label="معاينة العربية">
 {links}
       </nav>
-      <p class="lang-switch"><a href="{lang_href}" lang="en">English</a><a href="/beta/k12/ar/" lang="ar" aria-current="page">العربية</a></p>
+{lang_menu(locale, en_href, ar_href)}
     </div>
   </header>'''
     nav = [
         ("/beta/k12/", "Overview", "overview"),
         ("/beta/k12/grades/k/", "Years", "grades"),
-        ("/beta/k12/lessons/", "Sample lessons", "lessons"),
-        ("/beta/k12/schema/", "Lesson schema", "schema"),
-        ("/beta/k12/languages/", "Languages &amp; offline", "languages"),
+        ("/beta/k12/lessons/", "Lessons", "lessons"),
+        ("/beta/k12/schema/", "Schema", "schema"),
+        ("/beta/k12/languages/", "Languages", "languages"),
     ]
     links = "\n".join(
         f'        <a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{label}</a>'
@@ -150,7 +177,7 @@ def chrome(locale: str, current: str, lang_href: str) -> str:
       <nav class="toc" aria-label="K-12 beta">
 {links}
       </nav>
-      <p class="lang-switch"><a href="/beta/k12/" lang="en" aria-current="page">English</a><a href="{lang_href}" lang="ar">العربية</a></p>
+{lang_menu(locale, en_href, ar_href)}
     </div>
   </header>'''
 
@@ -169,7 +196,7 @@ def footer(locale: str) -> str:
   </footer>'''
 
 
-def page(locale: str, title: str, description: str, current: str, lang_href: str, body: str) -> str:
+def page(locale: str, title: str, description: str, current: str, en_href: str, ar_href: str, body: str) -> str:
     direction = "rtl" if locale == "ar" else "ltr"
     return f'''<!doctype html>
 <html lang="{locale}" dir="{direction}">
@@ -182,7 +209,7 @@ def page(locale: str, title: str, description: str, current: str, lang_href: str
   <link rel="stylesheet" href="/beta/k12/k12.css" />
 </head>
 <body>
-{chrome(locale, current, lang_href)}
+{chrome(locale, current, en_href, ar_href)}
   <main id="main">
 {body}
   </main>
@@ -360,13 +387,18 @@ def main() -> None:
         for index, year in enumerate(YEARS):
             label = year["label_ar"] if locale == "ar" else year["label_en"]
             title = f"{label} · K–12 preview — SDIT" if locale == "en" else f"{label} · معاينة — SDIT"
-            lang_href = year_href(year["slug"], "en" if locale == "ar" else "ar")
             out = ROOT / ("ar/grades" if locale == "ar" else "grades") / year["slug"] / "index.html"
-            write(out, page(locale, title, year["theme_en"], "grades", lang_href, grade_body(year, locale, index)))
+            write(out, page(
+                locale, title, year["theme_en"], "grades",
+                year_href(year["slug"], "en"), year_href(year["slug"], "ar"),
+                grade_body(year, locale, index),
+            ))
         bridge_dir = ROOT / ("ar/bridge" if locale == "ar" else "bridge")
-        lang_href = "/beta/k12/bridge/" if locale == "ar" else "/beta/k12/ar/bridge/"
         title = "Bridge to BA in Technology · K–12 preview — SDIT" if locale == "en" else "الجسر إلى البكالوريوس · معاينة — SDIT"
-        write(bridge_dir / "index.html", page(locale, title, "Informal bridge from Grade 12 into BA Year 1.", "grades", lang_href, bridge_body(locale)))
+        write(bridge_dir / "index.html", page(
+            locale, title, "Informal bridge from Grade 12 into BA Year 1.", "grades",
+            "/beta/k12/bridge/", "/beta/k12/ar/bridge/", bridge_body(locale),
+        ))
     inject_ladder(ROOT / "index.html", "en")
     inject_ladder(ROOT / "ar" / "index.html", "ar")
     print(f"Wrote {len(YEARS) * 2} grade pages and 2 bridge pages")
