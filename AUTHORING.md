@@ -140,7 +140,7 @@ This repository already uses two licenses. Keep them distinct. See [LICENSE.md](
 
 A diagram drawn for a lesson is curriculum, not code. A script that builds the site is code, not curriculum. Do not relicense either in a lesson file.
 
-The research briefs recommend CC BY 4.0 for curriculum prose and diagrams, with MIT for code, so translations and offline bundles can travel freely. That change waits for Brandon's sign-off. Until `LICENSE.md` changes, authors write and publish under the licenses already in force. The rationale is in [docs/SOURCES.md](docs/SOURCES.md).
+Curriculum stays on CC BY-NC 4.0, matching `LICENSE.md`. CC BY-NC 4.0 does not license the SDIT name, logo, or certificates. The rationale is in [docs/SOURCES.md](docs/SOURCES.md).
 
 - **Images:** Wikimedia Commons only. Open the file's Commons page and confirm it exists and its license allows reuse before you use it. Use the `upload.wikimedia.org` address from that page, in its 1280-pixel form (`…/commons/thumb/<a>/<ab>/<File>.jpg/1280px-<File>.jpg`; Commons serves the standard widths 640, 800, 1024, 1280, 1920, and nothing in between): originals are often several megabytes and the page is read on phones. Give the maker and date in the caption, and the photographer when the license asks for attribution (CC BY, CC BY-SA).
 - **Texts:** Project Gutenberg, the Internet Archive's public-domain scans, or a Lectio edition. Lectio editions exist for The Odyssey, The Iliad, The Republic, Meditations, The Aeneid, The Divine Comedy, The Prince, Confessions, Nicomachean Ethics, Gilgamesh, The Analects, and Hamlet; when the text is one of these, quote the Lectio edition.

@@ -43,6 +43,8 @@ Commercial rights are reserved to the Institute — proceeds from the made
 objects (printed editions and the like) are what keep the rest free.
 For commercial permission, write to brandon@sandiegotech.org.
 
-The names "SDIT", "San Diego Institute of Technology", "Lectio", and
-"Lectio Edition" identify the Institute and its work; no license here grants
-rights to use them to mark derivative or third-party work.
+Trademark reservation. CC BY-NC 4.0 does not license the SDIT name, the
+San Diego Institute of Technology name, the Institute logo, or SDIT
+certificates. Those marks identify the Institute and its awards. No license
+in this file grants the right to use them on derivative or third-party work.
+The same reservation covers the names "Lectio" and "Lectio Edition".

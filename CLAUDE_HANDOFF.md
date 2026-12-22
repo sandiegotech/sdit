@@ -32,7 +32,7 @@ This pull request locks authoring, assessment, and Year-1 verification rules bef
 
 ## Questions for Claude Code
 
-1. **License.** CC BY 4.0 for prose and diagrams, plus MIT for code, is the recommended target for worldwide free translation and offline distribution. This repo currently licenses curriculum as CC BY-NC 4.0. `LICENSE.md` stays unchanged until Brandon signs off. Confirm the switch, or name a split if editions should stay BY-NC.
+1. **License.** Brandon confirmed curriculum stays on CC BY-NC 4.0, with MIT for code. CC BY-NC 4.0 does not license the SDIT name, logo, or certificates. `LICENSE.md` records that reservation.
 
 2. **Catalog `days` vs written backlog.** Should signed-in course mode see written-but-unreleased days, or is the current release gate the right product behavior?
 

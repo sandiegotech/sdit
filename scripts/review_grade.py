@@ -312,8 +312,18 @@ BREADTH = [
     ("Quantitative reasoning", ["MATH 110", "MATH 120", "MATH 210", "MATH 220"], "Calculus, linear algebra, and probability and statistics, each taught physical before formal."),
     ("Natural science with laboratory", ["PHYS 110", "PHYS 120"], "Mechanics and waves, with laboratory work on the sand, in the water, and at the bench."),
     ("Arts and humanities", ["HUM 101", "HUM 102", "HUM 201", "HUM 202", "HUM 301", "HUM 302", "HUM 401", "HUM 402"], "The Canon, every semester: text, film, and album as one conversation."),
-    ("Social and behavioral sciences", ["HUM 201", "RHET 210", "SIG 301"], "Political and economic philosophy, epistemics and propaganda, and the sociology of scenes. Thin by conventional standards; stated here rather than stretched."),
-    ("Computation", ["CS 110", "CS 120", "CS 210", "CS 220"], "Programming, machine organization, algorithms, and machine learning."),
+    ("Social and behavioral sciences", ["HUM 201", "RHET 210", "SIG 301"], "Political and economic philosophy, epistemics and propaganda, and the sociology of scenes. About 7 units. The 44-course plan stays as it is. A dedicated social or behavioral science course is planned for a future catalog revision, before BPPE provisional approval."),
+    ("Computation", ["CS 110", "CS 120", "CS 210", "CS 220"], "Programming, machine organization, algorithms, and machine learning. Computation supports the major; it is listed here and is not counted inside the 52-unit general-education set."),
+]
+
+# The designated general-education set: 52 units. BPPE 5 CCR §71850(a) requires
+# at least 25 percent of a bachelor's degree, 30 units of 120, in general education.
+GE_SET = [
+    ("Arts and humanities — the Canon", ["HUM 101", "HUM 102", "HUM 201", "HUM 202", "HUM 301", "HUM 302", "HUM 401", "HUM 402"]),
+    ("Mathematics", ["MATH 110", "MATH 120", "MATH 210", "MATH 220"]),
+    ("Natural science — physics", ["PHYS 110", "PHYS 120"]),
+    ("Rhetoric", ["RHET 110", "RHET 210"]),
+    ("Culture and Signal", ["SIG 101", "SIG 201", "SIG 301", "SIG 401"]),
 ]
 
 
@@ -324,13 +334,34 @@ def page_breadth(rows) -> str:
         u = sum(units.get(c, 0) for c in codes)
         listed = ", ".join(f'<a href="/courses/{code_to_dir(c)}/index.html">{_e(c)}</a>' for c in codes) or "—"
         out.append(f"<tr><th>{_e(area)}</th><td>{listed}</td><td>{u}</td><td>{_e(note)}</td></tr>")
-    inner = ('          <p>The Foundation set against the breadth areas general education is conventionally measured by. '
-             'A course can serve more than one area; units are counted once per area, so the column does not sum to the degree.</p>\n'
+    ge_rows, ge_total = [], 0
+    for area, codes in GE_SET:
+        u = sum(units.get(c, 0) for c in codes)
+        ge_total += u
+        listed = ", ".join(f'<a href="/courses/{code_to_dir(c)}/index.html">{_e(c)}</a>' for c in codes)
+        ge_rows.append(f"<tr><th>{_e(area)}</th><td>{listed}</td><td>{u}</td></tr>")
+    ge_rows.append(f"<tr><th>General-education set</th><td>Canon, mathematics, physics, rhetoric, and Signal</td><td>{ge_total}</td></tr>")
+    oral = sum(1 for _, b in rows if (b.get("core_competencies") or {}).get("oral-communication"))
+    info = sum(1 for _, b in rows if (b.get("core_competencies") or {}).get("information-literacy"))
+    inner = ('          <p>SDIT designates a 52-unit general-education set: the Canon, mathematics, physics, rhetoric, and Culture and Signal. '
+             'BPPE 5 CCR §71850(a) requires at least 25 percent of a bachelor\'s degree — 30 of 120 semester units — in general education, '
+             'and requires the institution to name the subject-area distribution. This set is 52 units, above that minimum.</p>\n'
+             '          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>Subject area</th><th>Courses</th><th>Units</th></tr></thead>'
+             f'<tbody>{"".join(ge_rows)}</tbody></table></div>\n'
+             '          <p>The Foundation set against the breadth areas general education is conventionally measured by. '
+             'A course can serve more than one area; units are counted once per area, so the column does not sum to the degree. '
+             'HUM 201 is counted in the Canon set and also serves social and behavioral sciences.</p>\n'
              '          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>Area</th><th>Courses</th><th>Units</th><th>How</th></tr></thead>'
-             f'<tbody>{"".join(out)}</tbody></table></div>')
+             f'<tbody>{"".join(out)}</tbody></table></div>\n'
+             f'          <p><strong>Oral communication.</strong> Assessed in {oral} courses, and in the defense or oral examination that closes every made thing. '
+             'There is no standalone speech course. CAP 402\'s public defense is the graduation-level assessment. See the <a href="/curriculum/assessment.html">assessment plan</a>.</p>\n'
+             f'          <p><strong>Information literacy.</strong> Assessed in {info} courses, including RHET 210 and HUM 402. Students find, judge, and cite sources, and the capstone requires a precedent survey a stranger can check.</p>\n'
+             '          <p><strong>Library and research resources.</strong> Degree work requires research that uses a library and other learning resources (BPPE 5 CCR §71710(a)(4); library resources, §71740). '
+             'Required readings are open, library-held, or provided. Learners use public-library copies, Project Gutenberg, Lectio editions, and the course pages themselves. '
+             'The Institute does not yet operate a campus library. Before degree enrollment, it will publish the library arrangement, including access to a professional librarian or information specialist where the collection is not its own.</p>')
     return _shell("General Education", "For Reviewers", "General <em>education</em>.",
-                  "the Foundation against the conventional breadth areas",
-                  "How the shared Foundation covers the conventional general-education breadth areas, with units per area and where it is thin.",
+                  "52 units · Canon, mathematics, physics, rhetoric, Signal",
+                  "SDIT's 52-unit general-education set, the BPPE 30-unit minimum, and the breadth areas where coverage is thin.",
                   _section("Breadth", "Units by area", inner))
 
 
@@ -342,6 +373,8 @@ def page_requirements(rows) -> str:
     table = "".join(f"<tr><th>{_e(k)}</th><td>{v}</td></tr>" for k, v in t)
     facts = [
         f"Lower division: {u['lower']} units. Upper division: {u['upper']} units (the minimum is 40).",
+        "The 4-unit Open Studio elective is upper-division. It is taken in Year 4 from the rotating practitioner-taught slate. It is not a numbered course in the 44-course catalog.",
+        "General education: 52 units in the Canon, mathematics, physics, rhetoric, and Signal. BPPE 5 CCR §71850(a) requires at least 30 units. See the general-education page.",
         "Concentration declared at the end of Year 2 (the Declaration): Media, Design, or Engineering.",
         "Field Term (FLD 301), one placed term in Year 3, 4 units.",
         "Capstone (CAP 401–402), a defended original work in Year 4, 4 units across two semesters.",

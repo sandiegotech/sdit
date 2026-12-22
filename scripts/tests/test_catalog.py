@@ -37,3 +37,16 @@ def test_day_info_title_and_dek():
 def test_day_info_missing():
     with tempfile.TemporaryDirectory() as d:
         assert catalog.day_info(Path(d), 9) is None
+
+
+def test_browser_catalog_uses_catalog_name_and_units():
+    import build_catalog
+    data = build_catalog.build_catalog()
+    cs = data["courses"]["CS-110"]
+    assert cs["name"] == "Programming Fundamentals"
+    assert cs["units"] == 4
+    math = data["courses"]["MATH-110"]
+    assert math["name"] == "Calculus I"
+    assert math["units"] == 4
+    missing = [d for d, c in data["courses"].items() if not isinstance(c.get("units"), int)]
+    assert missing == []

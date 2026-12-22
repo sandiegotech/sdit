@@ -115,7 +115,7 @@ The college brief's delivery stack is static HTML, ePub/PDF, Kiwix `.zim`, and K
 
 Both briefs recommend **CC BY 4.0** for prose, diagrams, and lesson text, and **MIT** for code. The college brief says non-commercial licenses accidentally block print-on-demand local bookstores and NGOs. The K–12 brief sets CC BY 4.0 as its license target.
 
-This repository still publishes curriculum under **CC BY-NC 4.0** and code under **MIT**. See [LICENSE.md](../LICENSE.md). CC BY 4.0 is the recommended target for worldwide free translation and offline distribution. `LICENSE.md` stays unchanged until Brandon signs off.
+This repository publishes curriculum under **CC BY-NC 4.0** and code under **MIT**. See [LICENSE.md](../LICENSE.md). Brandon confirmed that curriculum stays on CC BY-NC 4.0. That license does not grant the SDIT name, logo, or certificates. The research briefs' CC BY 4.0 recommendation is not the license in force.
 
 ---
 

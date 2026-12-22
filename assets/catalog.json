@@ -3,6 +3,7 @@
     "HUM-101": {
       "code": "HUM 101",
       "name": "The Ancient World",
+      "units": 2,
       "thread": "canon",
       "semester": 1,
       "status": "day1",
@@ -110,6 +111,7 @@
     "HUM-102": {
       "code": "HUM 102",
       "name": "Rome to the Renaissance",
+      "units": 2,
       "thread": "canon",
       "semester": 2,
       "status": "syllabus",
@@ -211,6 +213,7 @@
     "HUM-201": {
       "code": "HUM 201",
       "name": "The Enlightenment",
+      "units": 2,
       "thread": "canon",
       "semester": 3,
       "status": "syllabus",
@@ -312,6 +315,7 @@
     "HUM-202": {
       "code": "HUM 202",
       "name": "The Industrial Mind",
+      "units": 2,
       "thread": "canon",
       "semester": 4,
       "status": "syllabus",
@@ -413,6 +417,7 @@
     "HUM-301": {
       "code": "HUM 301",
       "name": "The Age of Intelligence",
+      "units": 2,
       "thread": "canon",
       "semester": 5,
       "status": "syllabus",
@@ -514,6 +519,7 @@
     "HUM-302": {
       "code": "HUM 302",
       "name": "Ethics & Statecraft",
+      "units": 2,
       "thread": "canon",
       "semester": 6,
       "status": "syllabus",
@@ -615,6 +621,7 @@
     "HUM-401": {
       "code": "HUM 401",
       "name": "The California Canon",
+      "units": 2,
       "thread": "canon",
       "semester": 7,
       "status": "syllabus",
@@ -716,6 +723,7 @@
     "HUM-402": {
       "code": "HUM 402",
       "name": "The Long View",
+      "units": 2,
       "thread": "canon",
       "semester": 8,
       "status": "syllabus",
@@ -816,7 +824,8 @@
     },
     "MATH-110": {
       "code": "MATH 110",
-      "name": "The Mathematics of Motion",
+      "name": "Calculus I",
+      "units": 4,
       "thread": "math-science",
       "semester": 1,
       "status": "day1",
@@ -923,7 +932,8 @@
     },
     "MATH-120": {
       "code": "MATH 120",
-      "name": "The Mathematics of Sound",
+      "name": "Calculus II",
+      "units": 4,
       "thread": "math-science",
       "semester": 2,
       "status": "syllabus",
@@ -1024,7 +1034,8 @@
     },
     "PHYS-110": {
       "code": "PHYS 110",
-      "name": "How Things Move",
+      "name": "Mechanics",
+      "units": 4,
       "thread": "math-science",
       "semester": 1,
       "status": "day1",
@@ -1131,7 +1142,8 @@
     },
     "PHYS-120": {
       "code": "PHYS 120",
-      "name": "Why Waves Break",
+      "name": "Waves, Energy & Fluids",
+      "units": 4,
       "thread": "math-science",
       "semester": 2,
       "status": "syllabus",
@@ -1232,7 +1244,8 @@
     },
     "MATH-210": {
       "code": "MATH 210",
-      "name": "The Mathematics of Images",
+      "name": "Linear Algebra",
+      "units": 4,
       "thread": "math-science",
       "semester": 3,
       "status": "syllabus",
@@ -1333,7 +1346,8 @@
     },
     "MATH-220": {
       "code": "MATH 220",
-      "name": "Forecasting & Games",
+      "name": "Probability & Statistics",
+      "units": 4,
       "thread": "math-science",
       "semester": 4,
       "status": "syllabus",
@@ -1434,7 +1448,8 @@
     },
     "CS-110": {
       "code": "CS 110",
-      "name": "Speaking to Machines",
+      "name": "Programming Fundamentals",
+      "units": 4,
       "thread": "computation",
       "semester": 1,
       "status": "day1",
@@ -1541,7 +1556,8 @@
     },
     "CS-120": {
       "code": "CS 120",
-      "name": "How Machines Think",
+      "name": "Computational Thinking & Systems",
+      "units": 4,
       "thread": "computation",
       "semester": 2,
       "status": "syllabus",
@@ -1642,7 +1658,8 @@
     },
     "CS-210": {
       "code": "CS 210",
-      "name": "Making Things Fast",
+      "name": "Data Structures & Algorithms",
+      "units": 4,
       "thread": "computation",
       "semester": 3,
       "status": "syllabus",
@@ -1743,7 +1760,8 @@
     },
     "CS-220": {
       "code": "CS 220",
-      "name": "Teaching Machines",
+      "name": "Machine Learning I",
+      "units": 4,
       "thread": "computation",
       "semester": 4,
       "status": "syllabus",
@@ -1844,7 +1862,8 @@
     },
     "CS-310": {
       "code": "CS 310",
-      "name": "Engineering Intelligence",
+      "name": "Machine Learning II / AI Systems Engineering",
+      "units": 4,
       "thread": "depth",
       "semester": 5,
       "status": "syllabus",
@@ -1945,7 +1964,8 @@
     },
     "CS-320": {
       "code": "CS 320",
-      "name": "Working with Intelligence",
+      "name": "Human-AI Collaboration",
+      "units": 4,
       "thread": "computation",
       "semester": 7,
       "status": "syllabus",
@@ -2046,7 +2066,8 @@
     },
     "RHET-110": {
       "code": "RHET 110",
-      "name": "Writing That Lands",
+      "name": "Writing Seminar",
+      "units": 4,
       "thread": "rhetoric",
       "semester": 3,
       "status": "syllabus",
@@ -2147,7 +2168,8 @@
     },
     "RHET-210": {
       "code": "RHET 210",
-      "name": "Knowing What's True",
+      "name": "Epistemic Self-Defense",
+      "units": 4,
       "thread": "rhetoric",
       "semester": 4,
       "status": "syllabus",
@@ -2249,6 +2271,7 @@
     "SIG-101": {
       "code": "SIG 101",
       "name": "How Music Moves",
+      "units": 1,
       "thread": "signal",
       "semester": 2,
       "status": "syllabus",
@@ -2350,6 +2373,7 @@
     "SIG-201": {
       "code": "SIG 201",
       "name": "How Images Move",
+      "units": 1,
       "thread": "signal",
       "semester": 4,
       "status": "syllabus",
@@ -2451,6 +2475,7 @@
     "SIG-301": {
       "code": "SIG 301",
       "name": "How Scenes Form",
+      "units": 1,
       "thread": "signal",
       "semester": 5,
       "status": "syllabus",
@@ -2552,6 +2577,7 @@
     "SIG-401": {
       "code": "SIG 401",
       "name": "How to Build a Signal",
+      "units": 1,
       "thread": "signal",
       "semester": 8,
       "status": "syllabus",
@@ -2653,6 +2679,7 @@
     "WKSP-101": {
       "code": "WKSP 101",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 1,
       "status": "day1",
@@ -2760,6 +2787,7 @@
     "WKSP-102": {
       "code": "WKSP 102",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 2,
       "status": "syllabus",
@@ -2861,6 +2889,7 @@
     "WKSP-201": {
       "code": "WKSP 201",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 3,
       "status": "syllabus",
@@ -2962,6 +2991,7 @@
     "WKSP-202": {
       "code": "WKSP 202",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 4,
       "status": "syllabus",
@@ -3063,6 +3093,7 @@
     "WKSP-301": {
       "code": "WKSP 301",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 5,
       "status": "syllabus",
@@ -3164,6 +3195,7 @@
     "WKSP-302": {
       "code": "WKSP 302",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 6,
       "status": "syllabus",
@@ -3265,6 +3297,7 @@
     "WKSP-401": {
       "code": "WKSP 401",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 7,
       "status": "syllabus",
@@ -3366,6 +3399,7 @@
     "WKSP-402": {
       "code": "WKSP 402",
       "name": "The Workshop",
+      "units": 2,
       "thread": "workshop",
       "semester": 8,
       "status": "syllabus",
@@ -3466,7 +3500,8 @@
     },
     "FLD-301": {
       "code": "FLD 301",
-      "name": "The Field Term",
+      "name": "Field Term",
+      "units": 4,
       "thread": "field-capstone",
       "semester": 6,
       "status": "syllabus",
@@ -3567,7 +3602,8 @@
     },
     "CAP-401": {
       "code": "CAP 401",
-      "name": "The Capstone Begins",
+      "name": "Thesis / Venture Capstone I",
+      "units": 2,
       "thread": "field-capstone",
       "semester": 7,
       "status": "syllabus",
@@ -3668,7 +3704,8 @@
     },
     "CAP-402": {
       "code": "CAP 402",
-      "name": "The Capstone, Defended",
+      "name": "Thesis / Venture Capstone II",
+      "units": 2,
       "thread": "field-capstone",
       "semester": 8,
       "status": "syllabus",
@@ -3770,6 +3807,7 @@
     "ART-310": {
       "code": "ART 310",
       "name": "Interactive Media & Interfaces",
+      "units": 4,
       "thread": "depth",
       "semester": 5,
       "status": "syllabus",
@@ -3871,6 +3909,7 @@
     "ART-320": {
       "code": "ART 320",
       "name": "Film & the Moving Image",
+      "units": 4,
       "thread": "depth",
       "semester": 5,
       "status": "syllabus",
@@ -3972,6 +4011,7 @@
     "ART-330": {
       "code": "ART 330",
       "name": "Music Production & Sound Design",
+      "units": 4,
       "thread": "depth",
       "semester": 6,
       "status": "syllabus",
@@ -4073,6 +4113,7 @@
     "ART-410": {
       "code": "ART 410",
       "name": "Generative Media & Creative Code",
+      "units": 4,
       "thread": "depth",
       "semester": 7,
       "status": "syllabus",
@@ -4173,7 +4214,8 @@
     },
     "ENGR-310": {
       "code": "ENGR 310",
-      "name": "Design & Fabrication",
+      "name": "Mechanical Design & Fabrication",
+      "units": 4,
       "thread": "depth",
       "semester": 5,
       "status": "syllabus",
@@ -4274,7 +4316,8 @@
     },
     "ENGR-320": {
       "code": "ENGR 320",
-      "name": "Machines That Sense",
+      "name": "Embedded Systems & Sensors",
+      "units": 4,
       "thread": "depth",
       "semester": 6,
       "status": "syllabus",
@@ -4375,7 +4418,8 @@
     },
     "ENGR-410": {
       "code": "ENGR 410",
-      "name": "Robots in the World",
+      "name": "Robotics & Autonomous Systems",
+      "units": 4,
       "thread": "depth",
       "semester": 7,
       "status": "syllabus",
