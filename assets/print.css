@@ -1,0 +1,391 @@
+/* print.css — book-style print for SDIT course and lesson pages.
+   Linked with media="print" so the screen layout stays untouched.
+   Logical properties keep Arabic/RTL pages printable. */
+
+@page {
+  size: letter;
+  margin: 0.9in 0.75in 0.85in;
+  @top-left {
+    content: "SDIT";
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 8.5pt;
+    letter-spacing: 0.12em;
+    color: #5A6472;
+  }
+  @top-right {
+    content: string(doctitle);
+    font-family: "EB Garamond", Georgia, serif;
+    font-size: 9pt;
+    font-style: italic;
+    color: #5A6472;
+  }
+  @bottom-left {
+    content: string(pageurl);
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 8pt;
+    color: #5A6472;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 8.5pt;
+    color: #5A6472;
+  }
+}
+
+@page :first {
+  margin-top: 0.75in;
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+
+@media print {
+  :root {
+    --print-ink: #101C2C;
+    --print-muted: #3D4654;
+    --print-rule: #A8842C;
+    --print-hairline: #888;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: var(--print-ink) !important;
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif !important;
+    font-size: 11.5pt;
+    line-height: 1.45;
+    min-height: 0 !important;
+    height: auto !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  h1 { string-set: doctitle content(); }
+
+  .print-running {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+  .print-running-url { string-set: pageurl content(); }
+
+  /* Screen chrome that wastes toner or breaks the page. */
+  .skip-link,
+  .masthead,
+  .learn-head,
+  .colophon,
+  .hamburger,
+  .site-header,
+  .site-footer,
+  .lesson-sidebar,
+  .day-rail,
+  .lesson-nav,
+  .print-action,
+  .no-print,
+  .answer-foot,
+  .answer-hint,
+  .response-status,
+  .made-add,
+  .made-file-actions,
+  .made-file-btn,
+  input[type="file"],
+  .cta,
+  .commit-actions,
+  .lesson-journey,
+  [data-include] {
+    display: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    height: 0 !important;
+  }
+
+  main,
+  main:not(.home-main),
+  body:not([class]) main,
+  body.course-page main,
+  .lesson-page main,
+  .lesson-shell,
+  .lesson-content,
+  .frame,
+  .article,
+  .charter {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    background: none !important;
+    box-shadow: none !important;
+  }
+
+  body:not([class]) main,
+  .lesson-content,
+  body.course-page main {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    color: var(--print-ink);
+  }
+
+  h1, h2, h3, h4 {
+    color: var(--print-ink) !important;
+    break-after: avoid;
+    page-break-after: avoid;
+    font-family: "EB Garamond", Georgia, serif;
+  }
+
+  h1, .page-header__title, body.course-page h1, .lesson-content h1 {
+    font-weight: 500;
+    font-size: 22pt;
+    line-height: 1.15;
+    letter-spacing: 0;
+    margin: 0 0 0.45rem;
+    padding-block-end: 0.35rem;
+    border-block-end: 1px solid var(--print-rule);
+  }
+
+  h2, body:not([class]) main h2, .course-section > h2, .lesson-section h2 {
+    font-family: "IBM Plex Sans", sans-serif !important;
+    font-weight: 600;
+    font-size: 12.5pt;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    margin: 1.15rem 0 0.4rem;
+    padding-block-start: 0.55rem;
+    border-block-start: 1px solid var(--print-hairline);
+    color: var(--print-ink) !important;
+  }
+
+  h3 {
+    font-size: 12pt;
+    font-weight: 600;
+    margin: 0.85rem 0 0.3rem;
+  }
+
+  p, li, td, th, figcaption, blockquote {
+    color: var(--print-ink) !important;
+    orphans: 3;
+    widows: 3;
+  }
+
+  p, body:not([class]) main p, .course-section p, .lesson-section p {
+    font-size: 11.5pt;
+    line-height: 1.48;
+    margin: 0 0 0.55rem;
+  }
+
+  a {
+    color: var(--print-ink) !important;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  /* Keep source URLs discoverable on paper. */
+  main a[href^="http"]::after,
+  main a[href^="/"]::after {
+    content: " (" attr(href) ")";
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 8.5pt;
+    color: var(--print-muted);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  main a[href^="http"][href*="javascript:"]::after,
+  .print-embed-url::after {
+    content: none;
+  }
+
+  hr {
+    border: 0;
+    border-block-start: 1px solid var(--print-hairline);
+    margin: 0.9rem 0;
+  }
+
+  blockquote, body:not([class]) main blockquote {
+    margin: 0.7rem 0;
+    padding: 0.35rem 0 0.35rem 0.85rem;
+    padding-inline: 0.85rem 0;
+    border-inline-start: 2px solid var(--print-rule);
+    background: none !important;
+    font-size: 12pt;
+  }
+
+  figure, .day-figure, table, .flow-step, .prompt-card, .resource-link-card,
+  .print-embed-fallback, .answer-slot, .made-slot, .student-work, blockquote, pre {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .lesson-section:not(:has(img)):not(:has(.day-figure)):not(:has(iframe)) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  img, svg {
+    max-width: 100% !important;
+    max-height: 5.8in;
+    width: auto !important;
+    height: auto !important;
+    break-inside: avoid;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+  }
+  th, td {
+    border-block-end: 1px solid var(--print-hairline);
+    padding: 0.28rem 0.4rem;
+    text-align: start;
+    vertical-align: top;
+  }
+
+  pre, code {
+    font-size: 9.5pt;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  /* Cards become ruled book sections, not filled panels. */
+  .course-section, .lesson-section, .flow-step, .prompt-card,
+  .resource-link-card, .student-work, .made-slot {
+    background: none !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    border-block-start: 1px solid var(--print-hairline);
+    padding: 0.55rem 0 0.2rem !important;
+    margin: 0.4rem 0 !important;
+  }
+
+  .course-eyebrow, .lesson-topbar, .lesson-pos, .course-code-badge, .course-category {
+    font-family: "IBM Plex Sans", sans-serif;
+    color: var(--print-muted) !important;
+    background: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    letter-spacing: 0.04em;
+  }
+  .lesson-topbar {
+    display: block !important;
+    margin: 0 0 0.6rem;
+    border-block-end: 1px solid var(--print-hairline) !important;
+    padding-block-end: 0.35rem !important;
+  }
+
+  .page-header, .lhero, .lband {
+    background: none !important;
+    color: var(--print-ink) !important;
+    border: 0 !important;
+  }
+
+  /* A compiled multi-day view starts each lesson on a fresh page. */
+  .print-day, article.lesson-day, main > article + article {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  /* Interactive embeds become a titled card with a printable URL. */
+  .lesson-embed {
+    position: static !important;
+    padding: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    background: none !important;
+    border: 0 !important;
+    margin: 0.6rem 0 !important;
+  }
+  iframe, video, audio, canvas,
+  .pf-media--video, .pf-media--audio, .pf-media--pdf iframe {
+    display: none !important;
+  }
+  .print-embed-fallback {
+    display: block !important;
+    margin: 0.55rem 0 0.8rem;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--print-hairline);
+    border-inline-start: 3px solid var(--print-rule);
+    background: #fff;
+  }
+  .print-embed-kicker {
+    margin: 0 0 0.2rem;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 8pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--print-rule) !important;
+  }
+  .print-embed-title {
+    margin: 0 0 0.2rem;
+    font-size: 12pt;
+    font-weight: 600;
+  }
+  .print-embed-url {
+    margin: 0;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 9pt;
+    color: var(--print-muted) !important;
+    word-break: break-all;
+  }
+
+  /* Answer boxes become lined writing space. */
+  .answer-slot {
+    margin: 0.5rem 0 0.9rem;
+  }
+  .answer-slot:empty,
+  .response-textarea {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    min-height: 2.35in !important;
+    min-block-size: 2.35in !important;
+    padding: 0.15rem 0;
+    border: 0 !important;
+    border-block-end: 1px solid var(--print-hairline) !important;
+    background-color: #fff !important;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 1.45em,
+      #9a9588 1.45em,
+      #9a9588 calc(1.45em + 1px)
+    ) !important;
+    color: var(--print-ink) !important;
+    font-family: "EB Garamond", Georgia, serif !important;
+    font-size: 12pt;
+    line-height: 1.45em;
+    resize: none;
+    overflow: hidden;
+    box-shadow: none !important;
+  }
+  .response-textarea::placeholder {
+    color: transparent;
+  }
+
+  .made-slot input, .made-slot select, .made-slot textarea {
+    appearance: none;
+    border: 0 !important;
+    border-block-end: 1px solid var(--print-hairline) !important;
+    background: #fff !important;
+    color: var(--print-ink) !important;
+    box-shadow: none !important;
+  }
+  .made-files {
+    background: none !important;
+    border: 1px solid var(--print-hairline) !important;
+  }
+  .made-slot input::placeholder, .made-slot textarea::placeholder {
+    color: #6b7280;
+  }
+
+  .lesson-content > :last-child,
+  main > :last-child,
+  .lesson-section:last-child {
+    margin-block-end: 0 !important;
+    padding-block-end: 0 !important;
+  }
+
+  .lesson-checklist label {
+    background: none !important;
+    border: 0 !important;
+    padding: 0.15rem 0 !important;
+  }
+}

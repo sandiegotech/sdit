@@ -78,7 +78,7 @@ institute/         Founding documents — The Plan, The Degree
 knowledge/         Institutional YAML reference files (degree, catalog, outcomes, identity, programs)
 accreditation.html Where authorization stands, stated plainly
 downloads/         Generated PDFs (degree map, the Nine Laws)
-assets/            Styles (site.css, charter design system) and JavaScript
+assets/            Styles (site.css, print.css, charter design system) and JavaScript
 partials/          Shared masthead header and colophon footer (loaded dynamically)
 scripts/           Build & scaffold scripts (build_site.py, scaffold_catalog.py, validate.py)
 serve.py           Local development server with student response saving
@@ -91,7 +91,7 @@ serve.py           Local development server with student response saving
 | `*.md` in `courses/` | Yes — content source | Yes |
 | `*.html` generated from `.md` | No — generated output | No |
 | `index.html`, manually maintained pages | Yes | Yes |
-| `assets/site.css`, `assets/js/` | Yes | Yes |
+| `assets/site.css`, `assets/print.css`, `assets/js/` | Yes | Yes |
 
 The build script (`scripts/build_site.py`) converts Markdown to HTML. `serve.py` runs it automatically. To run it manually:
 ```bash

@@ -9,6 +9,7 @@ Some things must be true of every page, whichever script or hand made it:
   - the entrance-animation guard: animation runs only when the page is visible
   - every <img> loads lazily and sends no referrer to the image host
   - video embeds use YouTube's cookieless domain
+  - print.css, print.js, and a paper fallback beside every iframe
 
 Then robots.txt (the Institute's crawler policy) and sitemap.xml.
 
@@ -67,7 +68,7 @@ def _first_paragraph(text: str) -> str:
 # headers, and browsers kept old scripts for as long as they liked).
 ASSET_REF = re.compile(
     r'((?:src|href|data-include)=")((?:\.\./)*|/)'
-    r'(assets/(?:js/[\w-]+\.js|site\.css|fonts/fonts\.css)|partials/[\w-]+\.html)(\?v=[0-9a-f]+)?"')
+    r'(assets/(?:js/[\w-]+\.js|site\.css|print\.css|fonts/fonts\.css)|partials/[\w-]+\.html)(\?v=[0-9a-f]+)?"')
 _VERSIONS: dict = {}
 
 
@@ -93,9 +94,66 @@ def version_refs(text: str, root: Path = ROOT) -> str:
     return ASSET_REF.sub(sub, text)
 
 
+PRINT_CSS = '  <link rel="stylesheet" href="/assets/print.css" media="print" />\n'
+PRINT_JS = '  <script src="/assets/js/print.js" defer></script>\n'
+IFRAME_TAG = re.compile(r"<iframe\b[^>]*>\s*</iframe>|<iframe\b[^>]*/>", re.I)
+
+
+def _attr(tag: str, name: str) -> str:
+    m = re.search(rf'\b{name}=["\']([^"\']*)["\']', tag, flags=re.I)
+    return _html.unescape(m.group(1)) if m else ""
+
+
+def printable_media_url(src: str) -> str:
+    m = re.search(r"(?:youtube(?:-nocookie)?\.com/embed/|youtu\.be/)([\w-]{6,})", src or "")
+    if m:
+        return "https://www.youtube.com/watch?v=" + m.group(1)
+    return src or ""
+
+
+def inject_print_assets(text: str) -> str:
+    if "assets/print.css" not in text:
+        linked = re.sub(
+            r'(<link rel="stylesheet" href="[^"]*assets/site\.css[^"]*"\s*/>\n)',
+            lambda m: m.group(1) + PRINT_CSS,
+            text,
+            count=1,
+        )
+        text = linked if linked != text else text.replace("</head>", PRINT_CSS + "</head>", 1)
+    if "assets/js/print.js" not in text:
+        text = text.replace("</head>", PRINT_JS + "</head>", 1)
+    return text
+
+
+def inject_print_fallbacks(text: str) -> str:
+    parts: list[str] = []
+    pos = 0
+    for m in IFRAME_TAG.finditer(text):
+        parts.append(text[pos:m.end()])
+        ahead = text[m.end(): m.end() + 120]
+        if "print-embed-fallback" not in ahead:
+            tag = m.group(0)
+            title = _attr(tag, "title") or _attr(tag, "data-print-label") or "Embedded media"
+            url = printable_media_url(_attr(tag, "src"))
+            card = (
+                '\n<div class="print-embed-fallback">'
+                '<p class="print-embed-kicker">On paper</p>'
+                f'<p class="print-embed-title">{_html.escape(title)}</p>'
+            )
+            if url:
+                card += f'<p class="print-embed-url">{_html.escape(url)}</p>'
+            card += "</div>"
+            parts.append(card)
+        pos = m.end()
+    parts.append(text[pos:])
+    return "".join(parts)
+
+
 def polish(text: str) -> str:
     if is_redirect(text) or "<head>" not in text:
         return text
+    text = inject_print_assets(text)
+    text = inject_print_fallbacks(text)
     text = version_refs(text)
     if HEAD_MARK in text and HEAD not in text:
         text = re.sub(re.escape(HEAD_MARK) + r"\n.*?</script>\n", lambda _m: HEAD, text, count=1, flags=re.S)

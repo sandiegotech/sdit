@@ -2159,3 +2159,33 @@ html.sdit-authed .sdit-portal { display: block; }
 @media print { .lhero, .lband { background: none; color: #000; } }
 /* The home page owns full-width bands; the signed-in portal keeps the room the generic main gave it. */
 .start-page .sdit-portal { padding: 3rem 0 6rem; }
+
+/* Print helpers that must stay hidden on screen. Book layout lives in print.css. */
+@media screen {
+  .print-embed-fallback, .print-running { display: none; }
+}
+.print-action {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-inline-start: auto;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.print-action:hover, .print-action:focus-visible { color: var(--ink); }
+.lesson-nav .print-action {
+  align-self: center;
+  margin-inline-start: 0;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.65rem;
+  background: var(--surface);
+}
+.print-utility { margin: 0 0 0.6rem; text-align: end; }
