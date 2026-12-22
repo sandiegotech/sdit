@@ -159,15 +159,62 @@ html[dir="rtl"] .wordmark {
   text-decoration: none;
 }
 
-.wordmark small {
+.wordmark > a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wordmark small,
+.program-menu summary {
   display: block;
   margin-block-start: 0.15rem;
-  color: var(--muted);
+  color: var(--gold);
   font-weight: 400;
   letter-spacing: 0.08em;
 }
 
-.masthead-crest { block-size: 1.55rem; inline-size: auto; }
+.masthead-crest { block-size: 2.6rem; inline-size: auto; }
+
+.program-menu { position: relative; }
+.program-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  list-style: none;
+  cursor: pointer;
+}
+.program-menu summary::-webkit-details-marker { display: none; }
+.program-menu summary:focus-visible {
+  outline: 2px solid var(--marine);
+  outline-offset: 2px;
+}
+.program-panel {
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: calc(100% + 0.4rem);
+  z-index: 21;
+  min-inline-size: 14rem;
+  padding-block: 0.35rem;
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  box-shadow: 0 10px 24px rgba(16, 28, 44, 0.08);
+}
+.program-panel a,
+.program-panel span {
+  display: block;
+  padding-block: 0.4rem;
+  padding-inline: 0.75rem;
+  color: var(--ink);
+  text-decoration: none;
+  text-transform: none;
+  letter-spacing: 0;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+}
+.program-panel span,
+.program-panel a:hover { background: var(--surface-soft); }
+html[dir="rtl"] .program-panel a,
+html[dir="rtl"] .program-panel span { font-family: var(--font-arabic); }
 
 .toc {
   display: flex;
@@ -498,7 +545,7 @@ html[dir="rtl"] .colophon { font-family: var(--font-arabic); }
     padding-inline: 0.9rem;
   }
   .wordmark span { font-size: 0.66rem; letter-spacing: 0.04em; }
-  .wordmark small { display: none; }
+  .masthead-crest { block-size: 2.6rem; }
   .toc {
     order: 3;
     flex: 1 0 100%;

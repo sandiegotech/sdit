@@ -129,6 +129,24 @@ def lang_menu(locale: str, en_href: str, ar_href: str) -> str:
       </details>'''
 
 
+def program_menu(locale: str) -> str:
+    if locale == "ar":
+        return f'''        <details class="program-menu">
+          <summary aria-label="اختيار البرنامج"><span>معاينة الروضة–١٢</span>{CARET}</summary>
+          <div class="program-panel">
+            <span aria-current="page">معاينة الروضة–١٢</span>
+            <a href="https://learn.sandiegotech.org/">البكالوريوس في التقنية — learn.sandiegotech.org ↗</a>
+          </div>
+        </details>'''
+    return f'''        <details class="program-menu">
+          <summary aria-label="Choose program"><span>K–12 preview</span>{CARET}</summary>
+          <div class="program-panel">
+            <span aria-current="page">K–12 preview</span>
+            <a href="https://learn.sandiegotech.org/">BA in Technology ↗</a>
+          </div>
+        </details>'''
+
+
 def chrome(locale: str, current: str, en_href: str, ar_href: str) -> str:
     if locale == "ar":
         nav = [
@@ -145,10 +163,12 @@ def chrome(locale: str, current: str, en_href: str, ar_href: str) -> str:
   <p class="beta-banner">نسخة تجريبية خاصة · معاينة غير مدرجة</p>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="wordmark" href="/beta/k12/ar/">
-        <img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="36" height="36" />
-        <span>معهد سان دييغو للتقنية<small>معاينة الروضة–١٢</small></span>
-      </a>
+      <div class="wordmark">
+        <a href="/beta/k12/ar/"><img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="42" height="42" /></a>
+        <span><a href="/beta/k12/ar/">معهد سان دييغو للتقنية</a>
+{program_menu(locale)}
+        </span>
+      </div>
       <nav class="toc" aria-label="معاينة العربية">
 {links}
       </nav>
@@ -170,10 +190,12 @@ def chrome(locale: str, current: str, en_href: str, ar_href: str) -> str:
   <p class="beta-banner">Private Beta · Unlisted Preview</p>
   <header class="masthead">
     <div class="masthead-inner">
-      <a class="wordmark" href="/beta/k12/">
-        <img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="36" height="36" />
-        <span>San Diego Institute of Technology<small>K–12 preview</small></span>
-      </a>
+      <div class="wordmark">
+        <a href="/beta/k12/"><img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="42" height="42" /></a>
+        <span><a href="/beta/k12/">San Diego Institute of Technology</a>
+{program_menu(locale)}
+        </span>
+      </div>
       <nav class="toc" aria-label="K-12 beta">
 {links}
       </nav>
