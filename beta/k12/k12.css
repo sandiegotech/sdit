@@ -1,0 +1,228 @@
+/* SDIT K–12 private beta. Self-contained so college pages stay unchanged.
+   Logical properties keep the layout ready for dir="rtl". System/Noto stack
+   avoids a webfont download on a low-data phone. */
+
+:root {
+  --bg: #fcfbf8;
+  --surface: #ffffff;
+  --ink: #101c2c;
+  --muted: #5a6472;
+  --marine: #234e70;
+  --hairline: #d9d4c8;
+  --gold: #a8842c;
+  --banner: #f4f1e8;
+  --measure: 42rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { font-size: 100%; }
+
+body {
+  margin: 0;
+  min-block-size: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Noto Sans", "Noto Sans Arabic", "Noto Naskh Arabic", "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans SC", "Noto Sans JP", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  text-align: start;
+}
+
+img, svg { display: block; max-inline-size: 100%; height: auto; }
+
+a { color: var(--marine); }
+
+a:hover { color: var(--ink); }
+
+:focus-visible {
+  outline: 2px solid var(--marine);
+  outline-offset: 2px;
+}
+
+.skip {
+  position: absolute;
+  inset-inline-start: 0.75rem;
+  inset-block-start: -3rem;
+  background: var(--ink);
+  color: var(--bg);
+  padding-block: 0.4rem;
+  padding-inline: 0.7rem;
+}
+
+.skip:focus { inset-block-start: 0.5rem; }
+
+.beta-banner {
+  margin: 0;
+  padding-block: 0.45rem;
+  padding-inline: 1rem;
+  background: var(--banner);
+  border-block-end: 1px solid var(--hairline);
+  color: var(--muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.k12-head, .k12-foot, main {
+  padding-inline: 1rem;
+}
+
+.k12-head {
+  padding-block: 1rem 0.75rem;
+  border-block-end: 1px solid var(--hairline);
+}
+
+.brand {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.k12-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-block-start: 0.7rem;
+  font-size: 0.92rem;
+}
+
+.k12-nav a { text-decoration: none; }
+
+.k12-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+main {
+  max-inline-size: calc(var(--measure) + 2rem);
+  margin-inline: auto;
+  padding-block: 1.25rem 2.5rem;
+}
+
+h1, h2, h3 { line-height: 1.25; font-weight: 650; }
+
+h1 { font-size: 1.7rem; margin-block: 0 0.6rem; }
+
+h2 { font-size: 1.2rem; margin-block: 1.6rem 0.5rem; }
+
+h3 { font-size: 1.02rem; margin-block: 1.1rem 0.35rem; }
+
+p, ul, ol, table, figure, pre { margin-block: 0 0.9rem; }
+
+ul, ol { padding-inline-start: 1.2rem; }
+
+.lede { font-size: 1.05rem; }
+
+.meta, .note, .k12-foot { color: var(--muted); font-size: 0.92rem; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-block: 0.4rem 1rem; padding: 0; list-style: none; }
+
+.tags li {
+  border: 1px solid var(--hairline);
+  padding-block: 0.15rem;
+  padding-inline: 0.45rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.card-list { list-style: none; padding: 0; }
+
+.card-list li {
+  border-block-start: 1px solid var(--hairline);
+  padding-block: 0.85rem;
+}
+
+.card-list a { font-weight: 650; text-decoration: none; }
+
+.grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.pillar {
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  padding-block: 0.8rem;
+  padding-inline: 0.85rem;
+}
+
+.pillar h3 { margin-block-start: 0; }
+
+.table-wrap {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  margin-block-end: 0.9rem;
+}
+
+table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.table-wrap table { margin-block-end: 0; }
+
+th, td {
+  border-block-end: 1px solid var(--hairline);
+  padding-block: 0.45rem;
+  padding-inline: 0.4rem;
+  text-align: start;
+  vertical-align: top;
+}
+
+th { font-weight: 650; }
+
+pre, code {
+  font-family: ui-monospace, "Noto Sans Mono", "Cascadia Code", monospace;
+  font-size: 0.86rem;
+}
+
+pre {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  padding: 0.75rem;
+  white-space: pre-wrap;
+}
+
+.callout {
+  border-inline-start: 3px solid var(--gold);
+  padding-inline-start: 0.8rem;
+  margin-block: 1rem;
+}
+
+.diagram {
+  margin-block: 1rem;
+  padding: 0.6rem;
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+}
+
+.diagram figcaption { color: var(--muted); font-size: 0.88rem; margin-block-start: 0.4rem; }
+
+.k12-foot {
+  border-block-start: 1px solid var(--hairline);
+  padding-block: 1rem 1.5rem;
+  max-inline-size: calc(var(--measure) + 2rem);
+  margin-inline: auto;
+}
+
+@media (min-width: 40rem) {
+  .grid { grid-template-columns: 1fr 1fr; }
+  h1 { font-size: 2rem; }
+}
+
+@media print {
+  .beta-banner, .k12-nav, .skip, .k12-foot { display: none; }
+  body { background: white; }
+  a { color: inherit; text-decoration: none; }
+  main { max-inline-size: none; padding: 0; }
+}

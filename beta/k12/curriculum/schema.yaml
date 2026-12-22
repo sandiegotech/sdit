@@ -1,0 +1,48 @@
+# SDIT K-12 lesson schema. English source files must satisfy these keys.
+schema_version: 1
+source_locale: en
+
+required_front_matter:
+  id: "Stable id, pattern band-pillar-unit-lesson, e.g. k2-p3-u01-l01"
+  title: "Short idiom-free title"
+  locale: "BCP 47 language tag. Source files use en."
+  grade_band: ["K-2", "3-5", "6-8", "9-12"]
+  pillars:
+    - sense-measure
+    - language-reasoning
+    - code-systems
+    - matter-energy
+    - craft-civic
+  estimated_time_min: "Positive integer"
+  ai_mode: [0, 1, 2]
+  college_bridge: "List of live catalog codes, e.g. CS-110, MATH-110, PHYS-110, HUM-101"
+  prerequisites: "Mastery ids, not ages. Empty list if none."
+  tech_required: ["none", "optional", "basic-browser"]
+  materials_cost: ["zero", "optional-low-cost"]
+  license: "CC-BY-NC-4.0 in this repository until a K-12 license decision is recorded"
+  made_thing: "Observable artifact the lesson produces"
+  translator_notes: "Swappable objects, units, and local examples"
+
+required_body_sections:
+  - Learning goal
+  - Materials
+  - Warm-up
+  - Core activity
+  - Guided reflection
+  - Mastery check
+  - Facilitation guide
+  - Localization notes
+
+ai_modes:
+  0: "Think first. No AI tools."
+  1: "Check later. AI only after the learner's own finished attempt."
+  2: "Study the system. AI is the object of inquiry; measurement still decides."
+
+units:
+  canonical: SI
+  examples: [cm, m, g, s, "m/s^2", "°C"]
+
+diagrams:
+  baked_in_text: false
+  callouts: numbered
+  captions: markdown

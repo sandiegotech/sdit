@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Grades 9-12 lesson: test an AI-generated falling-body claim with a calculation and repeated drops, then write a one-page audit brief." />
+  <title>9–12 · Audit an AI claim · K–12 beta — SDIT</title>
+  <link rel="stylesheet" href="/beta/k12/k12.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="beta-banner">Private Beta · Unlisted Preview</p>
+  <header class="k12-head">
+    <p class="brand">San Diego Institute of Technology<small>Global K–12 to College · English source</small></p>
+    <nav class="k12-nav" aria-label="K-12 beta">
+      <a href="/beta/k12/">Overview</a>
+      <a href="/beta/k12/lessons/" aria-current="page">Sample lessons</a>
+      <a href="/beta/k12/schema/">Lesson schema</a>
+      <a href="/beta/k12/languages/">Languages &amp; offline</a>
+    </nav>
+  </header>
+  <main id="main">
+    <p class="meta">912-p2-u01-l01 · locale en · <a href="/beta/k12/curriculum/en/912/912-p2-u01-l01.md">Markdown source</a></p>
+    <h1>Auditing an AI claim with first-principles measurement</h1>
+    <ul class="tags">
+      <li>9–12</li>
+      <li>75–90 min</li>
+      <li>Mode 2 · study the system</li>
+      <li>Works offline with the claim card</li>
+      <li>Bridge: PHYS-110, CS-110, HUM-101</li>
+    </ul>
+    <p>Pillars: Language &amp; Reasoning, Sense &amp; Measure, Matter &amp; Energy, Code &amp; Systems, Craft &amp; Civic Stewardship.</p>
+
+    <h2>Learning goal</h2>
+    <p>The learner tests a confident quantitative claim against a first-principles calculation and a real measurement, then writes a one-page audit brief another person can reproduce.</p>
+    <p>Made thing: a 4-section audit brief with formula, units, trial table, and a verdict.</p>
+
+    <h2>Materials</h2>
+    <ul>
+      <li>A ball or coin, a crumpled paper ball, and a flat sheet of paper.</li>
+      <li>A stopwatch, or a clock that shows seconds. A phone timer is enough.</li>
+      <li>A tape measure, or a known height of 2.0 m such as a marked wall or door.</li>
+      <li>A notebook.</li>
+      <li>The claim card below. A live AI tool is optional. The card makes the lesson work offline.</li>
+    </ul>
+
+    <h2>Warm-up (10 minutes)</h2>
+    <p>Read the claim card. Ask: “This paragraph sounds fluent. How do we know which sentences are true?”</p>
+    <div class="callout">
+      <p><strong>AI claim card.</strong> “A compact object dropped from 2.0 m reaches the floor in 0.45 s. The time comes from t = h / g, with g = 9.81 m/s². A flat sheet of paper and a crumpled sheet of the same paper take the same time to fall, because they have the same mass. Air resistance does not change the result over 2.0 m.”</p>
+    </div>
+    <p class="note">Facilitator key, not for the first reading: ideal free-fall time is t = sqrt(2h / g). With h = 2.0 m and g = 9.81 m/s², t ≈ 0.64 s. The card uses the wrong formula, the wrong time, and a false claim about the flat sheet.</p>
+
+    <h2>Core activity (45 minutes)</h2>
+    <ol>
+      <li><strong>Decompose the claim (10 minutes).</strong> Mark every testable assertion: the formula, the assumed height, the predicted time, and the claim about paper shape.</li>
+      <li><strong>First-principles calculation (10 minutes).</strong> Compute t = sqrt(2h / g) with h = 2.0 m and g = 9.81 m/s². Show the units. Note what the ideal model ignores: air drag and human reaction time on the stopwatch.</li>
+      <li><strong>Physical experiment (15 minutes).</strong> From 2.0 m, drop a dense object, a crumpled paper ball, and a flat sheet. Do 5 trials for each. Record each time. Compute the mean and the range.</li>
+      <li><strong>Write the audit brief (10 minutes).</strong> Use four sections: (1) original claim, (2) first-principles prediction, (3) measured table and error sources, (4) verdict — verified, partly true, or false — plus a corrected statement.</li>
+    </ol>
+    <figure class="diagram">
+      <svg viewBox="0 0 280 150" role="img" aria-labelledby="drop-cap">
+        <path d="M40 20 V130" stroke="#234e70" stroke-width="2"/>
+        <path d="M32 20 H48" stroke="#234e70" stroke-width="2"/>
+        <path d="M32 130 H48" stroke="#234e70" stroke-width="2"/>
+        <text x="56" y="28" font-size="13" fill="#101c2c">1</text>
+        <circle cx="120" cy="36" r="8" fill="none" stroke="#a8842c" stroke-width="2"/>
+        <text x="136" y="40" font-size="13" fill="#101c2c">2</text>
+        <path d="M120 48 V110" stroke="#a8842c" stroke-width="2" stroke-dasharray="4 3"/>
+        <rect x="168" y="28" width="28" height="20" fill="none" stroke="#234e70" stroke-width="2"/>
+        <text x="204" y="42" font-size="13" fill="#101c2c">3</text>
+        <path d="M40 130 H240" stroke="#234e70" stroke-width="2"/>
+        <text x="56" y="146" font-size="13" fill="#101c2c">4</text>
+      </svg>
+      <figcaption id="drop-cap">1 height of 2.0 m. 2 dense object. 3 flat sheet. 4 floor. Record five trials for each object.</figcaption>
+    </figure>
+
+    <h2>Guided reflection (10 minutes)</h2>
+    <ul>
+      <li>Why is fluent wording a weak test of truth?</li>
+      <li>Where did the timing error come from, and how could the method cut that error?</li>
+    </ul>
+
+    <h2>Mastery check (10 minutes)</h2>
+    <p>A peer, parent, or the learner scores the brief on 4 points:</p>
+    <ol>
+      <li>The formula and units are shown.</li>
+      <li>At least 5 trials are recorded, with averages.</li>
+      <li>At least one specific error or hidden assumption in the claim is named.</li>
+      <li>Another reader could repeat the measurement from the brief alone.</li>
+    </ol>
+    <p>Pass means all 4 points are present.</p>
+
+    <h2>Facilitation guide</h2>
+    <ul>
+      <li>This is the habit required at the start of PHYS-110. Day 2 of that course is <a href="/courses/PHYS-110/day-02.html">The Hammer and the Feather</a>.</li>
+      <li>Human reaction time is often 0.2 s or more. A 2.0 m drop is short, so the dense-object times will scatter. That scatter is part of the audit.</li>
+      <li>If 2.0 m is unsafe, use 1.0 m and recompute t = sqrt(2h / g). Do not keep the 2.0 m prediction.</li>
+      <li>Mode 2 rule: if a live model is used, the learner still does the calculation and the drops. The model does not get the last word.</li>
+      <li>Extension: a 20-line script can plot the trial times. The paper brief still comes first.</li>
+      <li>Safety: drop from a stable stance. Keep faces clear of the drop line. Do not climb on furniture.</li>
+    </ul>
+    <p>College bridge: PHYS-110, MATH-110, CS-110, HUM-101, and later RHET-210.</p>
+
+    <h2>Localization notes</h2>
+    <ul>
+      <li>Keep SI units everywhere: m, s, m/s².</li>
+      <li>Translate the claim card with the lesson so offline learners can finish the audit.</li>
+      <li>A localizer may replace the ball with a dense local object of similar size. Keep the height and the units.</li>
+    </ul>
+    <p><a href="/beta/k12/lessons/68-classify-without-magic.html">Previous: 6–8 classify</a> · <a href="/beta/k12/lessons/">All sample lessons</a></p>
+  </main>
+  <footer class="k12-foot">
+    <p>Mode 2: the claim is the object of study. Measurement decides the verdict.</p>
+  </footer>
+</body>
+</html>

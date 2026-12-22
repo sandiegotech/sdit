@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="How the K-12 beta is prepared for translation, right-to-left layout, and offline Kiwix or Kolibri export." />
+  <title>Languages and offline · K–12 beta — SDIT</title>
+  <link rel="stylesheet" href="/beta/k12/k12.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="beta-banner">Private Beta · Unlisted Preview</p>
+  <header class="k12-head">
+    <p class="brand">San Diego Institute of Technology<small>Global K–12 to College · English source</small></p>
+    <nav class="k12-nav" aria-label="K-12 beta">
+      <a href="/beta/k12/">Overview</a>
+      <a href="/beta/k12/lessons/">Sample lessons</a>
+      <a href="/beta/k12/schema/">Lesson schema</a>
+      <a href="/beta/k12/languages/" aria-current="page">Languages &amp; offline</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Built so another language can take the same page</h1>
+    <p class="lede">English is the source locale. The layout, glossary, and file tree are ready for a later translation pass. This beta does not ship translated lessons yet.</p>
+
+    <h2>What is already in place</h2>
+    <ul>
+      <li>CSS logical properties: <code>margin-inline</code>, <code>padding-inline</code>, <code>text-align: start</code>, <code>inset-inline-start</code>.</li>
+      <li>Pages declare <code>lang="en"</code> and <code>dir="ltr"</code>. A translated page sets <code>lang</code> and <code>dir="rtl"</code> for Arabic, Hebrew, Urdu, or Persian.</li>
+      <li>Font stack names Noto families and falls back to system fonts, so a low-data phone does not download a webfont.</li>
+      <li>Each lesson page is a small HTML file plus one shared stylesheet. No framework script is required.</li>
+      <li>Diagrams on the lesson pages use numbered marks. Captions live in text.</li>
+    </ul>
+
+    <h2>RTL check</h2>
+    <p>To preview direction, a reviewer can set <code>dir="rtl"</code> on the <code>html</code> element. Navigation, lists, and the gold callout rule should mirror. Strings stay English until a real translation lands.</p>
+    <div class="callout" dir="rtl" lang="ar">
+      <p>مثال اتجاه فقط. هذه الجملة للتحقق من المحاذاة، وليست ترجمة للدرس.</p>
+    </div>
+
+    <h2>Files a translation workflow reads</h2>
+    <ul>
+      <li><a href="/beta/k12/curriculum/glossary.yaml">glossary.yaml</a> — starter canonical terms</li>
+      <li><a href="/beta/k12/curriculum/locales/README.md">locales/README.md</a> — Weblate or Crowdin, then Kiwix and Kolibri</li>
+      <li>English sources under <code>/beta/k12/curriculum/en/</code></li>
+    </ul>
+
+    <h2>Offline path</h2>
+    <p>These pages are static HTML. A later job can print each lesson and pack one language plus one grade band into a Kiwix <code>.zim</code> file or a Kolibri channel. The 9–12 lesson includes a printed AI claim card so the audit still works with no model and no network.</p>
+    <p><a href="/beta/k12/">Back to the overview</a></p>
+  </main>
+  <footer class="k12-foot">
+    <p>Translation platforms and offline packs are scaffolded here. They are not connected in this beta.</p>
+  </footer>
+</body>
+</html>

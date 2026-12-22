@@ -1,0 +1,92 @@
+# Starter canonical glossary for the K-12 beta.
+# Phase 1 of the framework locks about 150 terms per language.
+# Keep the English lemma stable. Translators add a target-language field later.
+# Example target shape:
+#   algorithm:
+#     en: algorithm
+#     es: algoritmo
+#     ar: خوارزمية
+
+meta:
+  source_locale: en
+  status: starter
+  note: >
+    Use these lemmas in every grade band so a Grade 2 lesson and a college
+    bridge lesson name the same idea with the same word.
+
+terms:
+  accuracy:
+    en: accuracy
+    definition: The share of test examples that received the correct label.
+  ai_mode:
+    en: AI mode
+    definition: A tag that says whether a lesson uses no AI, AI after the learner's own work, or AI as the object of study.
+  audit:
+    en: audit
+    definition: A check of a claim against a calculation, a measurement, and a written record.
+  bias:
+    en: bias
+    definition: A systematic error, often caused by one-sided examples.
+  classify:
+    en: classify
+    definition: To place an example into a named group by a rule.
+  debug:
+    en: debug
+    definition: To find a wrong or missing step and repair it.
+  decision_tree:
+    en: decision tree
+    definition: A short chain of yes-or-no questions that ends in a label.
+  fair_test:
+    en: fair test
+    definition: A test that changes one variable and keeps the other conditions the same.
+  feature:
+    en: feature
+    definition: A clue that can be checked, such as the presence of a link.
+  free_fall:
+    en: free fall
+    definition: Falling motion in the ideal model that ignores air drag.
+  frequency:
+    en: frequency
+    definition: How many vibrations happen in one second.
+  gravity:
+    en: gravity
+    definition: The acceleration of a falling object near Earth, about 9.81 m/s^2 in the ideal model.
+  instruction:
+    en: instruction
+    definition: One exact step that a person or a machine can follow without guessing.
+  length:
+    en: length
+    definition: A measured distance. Canonical unit in these lessons is the centimetre or the metre.
+  mastery_check:
+    en: mastery check
+    definition: An observable task that shows whether the learner can do the skill without hints.
+  mean:
+    en: mean
+    definition: The sum of the trial values divided by the number of trials.
+  pitch:
+    en: pitch
+    definition: How high or low a sound is heard.
+  range:
+    en: range
+    definition: The difference between the largest and smallest trial values.
+  resonance:
+    en: resonance
+    definition: A louder sound that occurs when a box or air column vibrates with the source.
+  rule:
+    en: rule
+    definition: A statement that decides which items belong together or which label to assign.
+  tension:
+    en: tension
+    definition: How tightly a string or band is pulled.
+  test_set:
+    en: test set
+    definition: Examples kept hidden while rules are written, then used for scoring.
+  training_data:
+    en: training data
+    definition: Examples used to write or adjust the rules.
+  trial:
+    en: trial
+    definition: One recorded run of the same measurement.
+  variable:
+    en: variable
+    definition: A condition that can change, such as length or height.

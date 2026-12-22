@@ -23,7 +23,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://learn.sandiegotech.org"
-SKIP_DIRS = {".git", "dist", "account", "infra", "node_modules", "partials", "scripts", ".github", ".vscode", "my-work"}
+# `beta/` is the unlisted K–12 preview. The polish pass skips it so those pages
+# keep their own noindex tags, and the sitemap walker never publishes them.
+SKIP_DIRS = {".git", "dist", "account", "infra", "node_modules", "partials", "scripts", ".github", ".vscode", "my-work", "beta"}
 
 HEAD_MARK = "<!-- sdit:head -->"
 HEAD = (HEAD_MARK + "\n"
