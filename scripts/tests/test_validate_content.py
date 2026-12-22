@@ -70,6 +70,15 @@ def test_spanish_week1_hash_matches_english():
     assert meta["source_sha256"] == vc.sha256_file(en)
 
 
+def test_polish_skips_unlisted_content_labs():
+    import site_polish
+
+    pages = {p.relative_to(ROOT).as_posix() for p in site_polish.pages(ROOT)}
+    assert not any(path.startswith("content/") for path in pages)
+    sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    assert "content/courses/phys-110/labs/" not in sitemap
+
+
 def test_labs_are_offline_and_under_15kb():
     labs = ROOT / "content" / "courses" / "phys-110" / "labs"
     files = sorted(labs.glob("*.html"))

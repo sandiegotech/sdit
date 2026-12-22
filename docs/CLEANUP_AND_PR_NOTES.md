@@ -22,7 +22,7 @@ This branch does not edit those paths. PHYS 110 pilot files live under `content/
 
 ## Files skipped to avoid colliding with PR #33
 
-PR #33 (`cursor/k12-beta-program-5813`) adds `beta/k12/` and edits `scripts/site_polish.py`. This branch does not touch those paths. The K–12 program manifest here is a list of course ids under `content/programs/k12-bridge.yaml`.
+PR #33 (`cursor/k12-beta-program-5813`) adds `beta/k12/` and edits `scripts/site_polish.py`. This branch now also edits `scripts/site_polish.py`, only to add `content` to `SKIP_DIRS`. Without that skip, the polish pass rewrites the offline lab HTML and lists those unlisted labs in `sitemap.xml`, which PR #32 already edits. After both PRs land, `SKIP_DIRS` should contain both `beta` and `content`. The K–12 program manifest here is a list of course ids under `content/programs/k12-bridge.yaml`.
 
 ## Stale comments and docs cleaned on this branch
 
@@ -42,7 +42,7 @@ Spotted, not edited, because those PRs own the files:
 - `AUTHORING.md` (PR #32): day-authoring rules; after merge, link the Markdown + YAML lesson contract.
 - `courses/PHYS-110/` (PR #32): live day pages. Keep them aligned with `content/courses/phys-110/` when Weeks 1–3 of the new tree are adopted.
 - `scripts/validate.py` and `scripts/tests/test_validate.py` (PR #32): catalog validator. After merge, CI can call both validators.
-- `scripts/site_polish.py` (PR #33): `SKIP_DIRS` gains `beta`. If `content/` later publishes HTML, decide whether polish should skip it.
+- `scripts/site_polish.py` (PR #33): `SKIP_DIRS` gains `beta`. This branch adds `content` so the offline labs stay unlisted. Merge both names.
 - `beta/k12/curriculum/README.md` (PR #33): K–12 sources. After merge, point the Grade 11–12 bridge at `content/programs/k12-bridge.yaml` without forking lessons.
 
 ## CI

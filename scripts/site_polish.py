@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://learn.sandiegotech.org"
-SKIP_DIRS = {".git", "dist", "account", "infra", "node_modules", "partials", "scripts", ".github", ".vscode", "my-work"}
+SKIP_DIRS = {".git", "dist", "account", "infra", "node_modules", "partials", "scripts", ".github", ".vscode", "my-work", "content"}
 
 HEAD_MARK = "<!-- sdit:head -->"
 HEAD = (HEAD_MARK + "\n"
