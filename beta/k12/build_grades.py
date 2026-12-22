@@ -135,7 +135,8 @@ def program_menu(locale: str) -> str:
           <summary aria-label="اختيار البرنامج"><span>معاينة الروضة–١٢</span>{CARET}</summary>
           <div class="program-panel">
             <span aria-current="page">معاينة الروضة–١٢</span>
-            <a href="https://learn.sandiegotech.org/">البكالوريوس في التقنية — learn.sandiegotech.org ↗</a>
+            <a href="https://learn.sandiegotech.org/">البكالوريوس في التقنية ↗</a>
+            <a href="https://sandiegotech.org/">الموقع الرئيسي — sandiegotech.org ↗</a>
           </div>
         </details>'''
     return f'''        <details class="program-menu">
@@ -143,6 +144,7 @@ def program_menu(locale: str) -> str:
           <div class="program-panel">
             <span aria-current="page">K–12 preview</span>
             <a href="https://learn.sandiegotech.org/">BA in Technology ↗</a>
+            <a href="https://sandiegotech.org/">SDIT home ↗</a>
           </div>
         </details>'''
 

@@ -159,10 +159,11 @@ html[dir="rtl"] .wordmark {
   text-decoration: none;
 }
 
-.wordmark > a {
-  color: inherit;
+.wordmark a {
+  color: var(--ink);
   text-decoration: none;
 }
+.wordmark a:hover { color: var(--marine); }
 
 .wordmark small,
 .program-menu summary {
