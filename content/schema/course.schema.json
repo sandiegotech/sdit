@@ -49,7 +49,7 @@
       "additionalProperties": false,
       "required": ["content", "code", "trademark_notice"],
       "properties": {
-        "content": { "type": "string", "const": "CC BY 4.0" },
+        "content": { "type": "string", "const": "CC BY-NC 4.0" },
         "code": { "type": "string", "const": "MIT" },
         "trademark_notice": { "type": "string", "minLength": 1 }
       }

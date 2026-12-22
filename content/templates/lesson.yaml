@@ -27,9 +27,9 @@ sources:
     rights: public domain
     url: https://example.org/source
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
-  trademark: SDIT names are excluded from both licenses.
+  trademark: The SDIT name, logo, and certificates are not licensed.
 translation:
   source_sha256: "0000000000000000000000000000000000000000000000000000000000000000"
   status: source

@@ -88,6 +88,7 @@ def test_labs_are_offline_and_under_15kb():
         assert len(data) < 15 * 1024, path.name
         text = data.decode("utf-8")
         assert "http://" not in text and "https://" not in text
+        assert '<meta name="robots" content="noindex, nofollow">' in text
         assert 'dir="rtl"' in text or "rtl" in text
         assert 'direction="ltr"' in text or path.name == "measurement-bridge.html"
         assert '<bdi dir="ltr">' in text

@@ -15,11 +15,12 @@ made_thing: The inspectable artifact this course ends in.
 catalog_register: Transfer-legible catalog description.
 teaching_frame: Physical-before-formal teaching frame.
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
   trademark_notice: >
-    The names SDIT, San Diego Institute of Technology, Lectio, and Lectio Edition
-    identify the Institute. Neither license grants trademark rights.
+    The SDIT name, logo, and certificates are not licensed. The names SDIT,
+    San Diego Institute of Technology, Lectio, and Lectio Edition identify the
+    Institute. Neither license grants trademark rights.
 modules:
   - {week: 1, id: course-id.w01.lesson, title: Week 1 title, hours: 12, status: skeleton}
   - {week: 2, id: course-id.w02.lesson, title: Week 2 title, hours: 12, status: skeleton}

@@ -140,12 +140,12 @@
       "additionalProperties": false,
       "required": ["content", "code", "trademark"],
       "properties": {
-        "content": { "type": "string", "const": "CC BY 4.0" },
+        "content": { "type": "string", "const": "CC BY-NC 4.0" },
         "code": { "type": "string", "const": "MIT" },
         "trademark": {
           "type": "string",
           "minLength": 1,
-          "description": "SDIT names are excluded from both licenses."
+          "description": "SDIT name, logo, and certificates are not licensed."
         }
       }
     },

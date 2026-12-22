@@ -36,9 +36,9 @@ sources:
     rights: CC BY-SA
     url: https://en.wikipedia.org/wiki/Wind_wave
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
-  trademark: SDIT names are excluded from both licenses.
+  trademark: The SDIT name, logo, and certificates are not licensed.
 translation:
   source_sha256: ab7a99728cd35c06a9393e6796519cd97a655470bfb1b15290c37ee8a7d041ad
   status: source

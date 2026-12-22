@@ -29,9 +29,9 @@ sources:
     rights: Motte translation (1729), public domain
     url: https://archive.org/details/newtonspmathema00newtrich
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
-  trademark: SDIT names are excluded from both licenses.
+  trademark: The SDIT name, logo, and certificates are not licensed.
 translation:
   source_sha256: 5f3a31ab0695a831c42b53882b0f2142d33fa78b4fcc062ad9ff42a00b7d2054
   status: source

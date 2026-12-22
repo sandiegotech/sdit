@@ -15,7 +15,7 @@ Week 01 looking can use `waves.svg` for the circular-to-transverse sketch of a t
 
 ## Offline interactive labs
 
-Each lab is under 15 KB, runs offline, and needs no student account.
+Each lab is under 15 KB, runs offline, needs no student account, and carries `noindex, nofollow`.
 
 - `content/courses/phys-110/labs/measurement-bridge.html` — Grade 11–12 bridge into Week 01: distance, time, average speed, uncertainty
 - `content/courses/phys-110/labs/motion.html` — Weeks 2–3 kinematics

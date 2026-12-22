@@ -26,6 +26,26 @@ content/
 
 K–12 stays unlisted and uses zero student accounts. The four-band framework is preserved. Grade 11–12 is the first bridge.
 
+PHYS 110 is 4 semester units: 180 hours over 15 weeks, 12 hours each week (3 instruction, 3 studio or laboratory, 6 independent).
+
+## Optional K–12 profile
+
+After PR #33 merges, K–12 lessons can move onto this same Markdown + YAML contract without editing `beta/` in this PR. Keep the college fields (`id`, `version`, `outcomes`, `hours`, `assessment`, `ai_mode`, `license`, `translation`) and add an optional `k12` mapping:
+
+```yaml
+k12:
+  grade_band: "9-12"          # K-2, 3-5, 6-8, or 9-12
+  pillars: [matter-energy]
+  estimated_time_min: 40
+  college_bridge: [PHYS-110]
+  tech_required: none
+  materials_cost: zero
+  unlisted: true
+  zero_student_accounts: true
+```
+
+The four grade bands stay K–2, 3–5, 6–8, and 9–12. Grade 11–12 remains the first college bridge. Prerequisites stay mastery ids, not ages. Do not fork a second lesson tree for K–12.
+
 ## Commands
 
 ```bash
@@ -51,4 +71,4 @@ python3 -c "import hashlib, pathlib; print(hashlib.sha256(pathlib.Path('content/
 
 ## License on this tree
 
-Lesson and course YAML on this tree record CC BY 4.0 for content and MIT for code. SDIT trademarks are excluded. `LICENSE.md` on `main` still states CC BY-NC 4.0 for curriculum until that file is updated. See `docs/BPPE_OPEN_COURSEWARE_NOTICE.md`.
+Lesson and course YAML on this tree record CC BY-NC 4.0 for content and MIT for code, matching `LICENSE.md`. The SDIT name, logo, and certificates are not licensed. See `docs/BPPE_OPEN_COURSEWARE_NOTICE.md`.

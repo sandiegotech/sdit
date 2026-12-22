@@ -33,9 +33,9 @@ sources:
     rights: Crew and de Salvio translation (1914), public domain
     url: https://archive.org/details/dialoguesconcern00galiuoft
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
-  trademark: SDIT names are excluded from both licenses.
+  trademark: The SDIT name, logo, and certificates are not licensed.
 translation:
   source_sha256: 078632efa091ba844e8748ca88aac7da778a89d3153f10f4108e8d78032bcc85
   status: source

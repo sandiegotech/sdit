@@ -12,13 +12,20 @@ The San Diego Institute of Technology is in its founding phase. It is not yet au
 
 Free general-interest courseware can be published before BPPE approval. Until authorization, the honest invitation is to take the courses because they are worth taking.
 
-## California BPPE five-year accreditation timeline
+## California BPPE provisional approval and accreditation timeline
 
-After BPPE approval to operate, California requires a degree-granting institution to become accredited within five years, or to show good cause for more time under the Bureau's rules. Accreditation is a later gate than approval to operate. The Institute's public road remains BPPE approval, then WSCUC eligibility, candidacy, and initial accreditation. The founding documents estimate 7–10 years from founding to initial accreditation. Counsel should confirm the current Education Code and BPPE regulations before any public catalog uses this paragraph.
+The current degree-program path is Education Code section 94885(b) and section 94885.5:
+
+- An unaccredited institution that offers a degree needs either recognized accreditation covering its degree programs, or a bureau-approved accreditation plan and a provisional approval to operate degree programs.
+- During provisional approval, the institution may offer no more than two degree programs.
+- The accreditation plan must show candidacy or preaccreditation within two years of provisional approval, and full accreditation within five years.
+- The institution must give evidence of candidacy or preaccreditation within two years, and evidence of accreditation within five years, covering at least one degree program.
+
+Accreditation is a later gate than approval to operate. The Institute's public road remains BPPE approval, then WSCUC eligibility, candidacy, and initial accreditation. The founding documents estimate 7–10 years from founding to initial accreditation. Counsel should confirm the current Education Code and BPPE regulations before any public catalog uses this paragraph.
 
 ## Trademark
 
-The names "SDIT", "San Diego Institute of Technology", "Lectio", and "Lectio Edition" identify the Institute and its work. No content license and no MIT license grants the right to use those names to mark derivative or third-party work.
+The SDIT name, logo, and certificates are not licensed. The names "SDIT", "San Diego Institute of Technology", "Lectio", and "Lectio Edition" identify the Institute and its work. No content license and no MIT license grants the right to use those names, the logo, or certificates to mark derivative or third-party work.
 
 ## Official translation
 
@@ -30,8 +37,8 @@ Linked videos, papers, photographs, and books keep their own rights. Public-doma
 
 ## Lectio license caveat
 
-Lectio editions, where they exist, are Institute editions of public-domain works. A Lectio edition's notes, apparatus, and design are Institute work. The underlying historical text may be public domain while the edition is not. Do not treat a Lectio volume as CC BY 4.0 unless `LICENSE.md` and the volume itself say so.
+Lectio editions, where they exist, are Institute editions of public-domain works. A Lectio edition's notes, apparatus, and design are Institute work. The underlying historical text may be public domain while the edition is not. Do not treat a Lectio volume as CC BY-NC 4.0 unless `LICENSE.md` and the volume itself say so.
 
 ## License note for this content tree
 
-The new `content/` contract records CC BY 4.0 for lesson content and MIT for code, with trademarks excluded. `LICENSE.md` on `main` still states CC BY-NC 4.0 for curriculum. Counsel and the founder should reconcile those two statements before the new tree is treated as the public license.
+The `content/` contract records CC BY-NC 4.0 for lesson content and MIT for code, matching `LICENSE.md`. The SDIT name, logo, and certificates are not licensed.

@@ -38,7 +38,7 @@ Untouched files on `main` with obvious drift:
 Spotted, not edited, because those PRs own the files:
 
 - `README.md` (PR #32): still describes only `courses/` day files. After #32 lands, add a short pointer to `content/` and `python3 scripts/validate_content.py`.
-- `LICENSE.md` (PR #32): still CC BY-NC 4.0 for curriculum. The new content contract records CC BY 4.0 pending founder and counsel sign-off.
+- `LICENSE.md` (PR #32): CC BY-NC 4.0 for curriculum. This branch now records the same license on the content contract.
 - `AUTHORING.md` (PR #32): day-authoring rules; after merge, link the Markdown + YAML lesson contract.
 - `courses/PHYS-110/` (PR #32): live day pages. Keep them aligned with `content/courses/phys-110/` when Weeks 1–3 of the new tree are adopted.
 - `scripts/validate.py` and `scripts/tests/test_validate.py` (PR #32): catalog validator. After merge, CI can call both validators.

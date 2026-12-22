@@ -23,11 +23,12 @@ teaching_frame: >
   The ocean and the board — forces on a rail, pumping a transition, bottom turns,
   lean angle. Lab on the sand and in the water.
 license:
-  content: CC BY 4.0
+  content: CC BY-NC 4.0
   code: MIT
   trademark_notice: >
-    The names SDIT, San Diego Institute of Technology, Lectio, and Lectio Edition
-    identify the Institute. CC BY 4.0 and MIT do not grant trademark rights.
+    The SDIT name, logo, and certificates are not licensed. The names SDIT,
+    San Diego Institute of Technology, Lectio, and Lectio Edition identify the
+    Institute. CC BY-NC 4.0 and MIT do not grant trademark rights.
     Open courseware. SDIT does not currently grant degrees or credit.
 modules:
   - {week: 1, id: phys-110.w01.lesson, title: The Wave Is a Lecture, hours: 12, status: complete}
