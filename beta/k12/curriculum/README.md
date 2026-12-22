@@ -25,3 +25,21 @@ Authoring rules:
 
 The college site builder (`scripts/build_site.py`) does not compile this tree.
 That keeps the public catalog and the K–12 beta on separate paths.
+
+Arabic (`ar`, `dir="rtl"`) is the first translation pilot. Preview pages live at
+`/beta/k12/ar/`. A matching Markdown source for the K–2 lesson is under
+`curriculum/ar/k2/`.
+
+## Why this curriculum / sources
+
+The five pillars, grade-band progression, mastery checks, and zero-cost
+household materials come from the founding K–12 framework. The evidence base
+named there is:
+
+- UNESCO, *AI Competency Framework for Students* (2024, rev. January 2026): human agency and ethics stay coupled to technical skill.
+- Pratham / Teaching at the Right Level: place learners by mastery, not age. Evidence summarized at https://teachingattherightlevel.org/impact-and-learning/tarl-evidence/
+- MIT Scratch: creative computing in Grades 3–5 before text code in Grades 6–8.
+- OpenStax: open lessons with teacher supports that bridge school and college.
+- Learning Equality / Kolibri and Kiwix: offline-first packaging for low-bandwidth and no-network settings.
+
+Every lesson ends in a made thing, matching the BA rule that each course finishes with inspectable work. Household materials come first so a learner can start without a kit.

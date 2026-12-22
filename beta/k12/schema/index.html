@@ -11,16 +11,23 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <p class="beta-banner">Private Beta · Unlisted Preview</p>
-  <header class="k12-head">
-    <p class="brand">San Diego Institute of Technology<small>Global K–12 to College · English source</small></p>
-    <nav class="k12-nav" aria-label="K-12 beta">
-      <a href="/beta/k12/">Overview</a>
-      <a href="/beta/k12/lessons/">Sample lessons</a>
-      <a href="/beta/k12/schema/" aria-current="page">Lesson schema</a>
-      <a href="/beta/k12/languages/">Languages &amp; offline</a>
-    </nav>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="/beta/k12/">
+        <img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="36" height="36" />
+        <span>San Diego Institute of Technology<small>K–12 preview</small></span>
+      </a>
+      <nav class="toc" aria-label="K-12 beta">
+        <a href="/beta/k12/">Overview</a>
+        <a href="/beta/k12/lessons/">Sample lessons</a>
+        <a href="/beta/k12/schema/" aria-current="page">Lesson schema</a>
+        <a href="/beta/k12/languages/">Languages &amp; offline</a>
+      </nav>
+      <p class="lang-switch"><a href="/beta/k12/" lang="en" aria-current="page">English</a><a href="/beta/k12/ar/" lang="ar">العربية</a></p>
+    </div>
   </header>
   <main id="main">
+    <p class="eyebrow">K–12 preview</p>
     <h1>Lesson schema and author template</h1>
     <p class="lede">One lesson is one Markdown file with YAML front matter. Translators copy the file, change <code>locale</code>, and translate the prose. Keys, ids, units, and diagram numbers stay stable.</p>
     <p>Machine-readable schema: <a href="/beta/k12/curriculum/schema.yaml">schema.yaml</a>. Blank lesson: <a href="/beta/k12/curriculum/template.md">template.md</a>. Source notes: <a href="/beta/k12/curriculum/README.md">curriculum/README.md</a>.</p>
@@ -78,7 +85,7 @@ translator_notes: "What a localizer may swap"</pre>
     </div>
     <p><a href="/beta/k12/curriculum/template.md">Open the author template</a></p>
   </main>
-  <footer class="k12-foot">
+  <footer class="colophon">
     <p>Schema files live under <code>/beta/k12/curriculum/</code> so a later translation pipeline can read them without scraping HTML.</p>
   </footer>
 </body>

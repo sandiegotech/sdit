@@ -1,7 +1,9 @@
 # Locales, translation platforms, and offline packs
 
 This folder is the plug-in point for languages other than English.
-The beta currently ships only the English source (`locale: en`).
+The beta ships the English source (`locale: en`) and an Arabic preview
+(`locale: ar`) for the overview and the K–2 lesson. Arabic is the first
+translation pilot.
 
 ## Directory plan
 
@@ -26,8 +28,8 @@ target language or as stable keys, the same SI units, and a new `locale`.
    are intact, `dir="rtl"` is set for Arabic, Hebrew, Urdu, and Persian, and no
    source English sentence remains in a file marked complete.
 
-Suggested first pair for a pipeline stress test: Spanish (`es`, LTR) and
-Arabic (`ar`, RTL).
+The chosen first pilot is Arabic (`ar`, RTL). Spanish (`es`, LTR) remains a
+useful later pair for a two-script pipeline test.
 
 ## Layout contract for a translated HTML page
 

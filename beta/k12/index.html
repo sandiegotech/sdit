@@ -11,16 +11,23 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <p class="beta-banner">Private Beta · Unlisted Preview</p>
-  <header class="k12-head">
-    <p class="brand">San Diego Institute of Technology<small>Global K–12 to College · English source</small></p>
-    <nav class="k12-nav" aria-label="K-12 beta">
-      <a href="/beta/k12/" aria-current="page">Overview</a>
-      <a href="/beta/k12/lessons/">Sample lessons</a>
-      <a href="/beta/k12/schema/">Lesson schema</a>
-      <a href="/beta/k12/languages/">Languages &amp; offline</a>
-    </nav>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="wordmark" href="/beta/k12/">
+        <img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="36" height="36" />
+        <span>San Diego Institute of Technology<small>K–12 preview</small></span>
+      </a>
+      <nav class="toc" aria-label="K-12 beta">
+        <a href="/beta/k12/" aria-current="page">Overview</a>
+        <a href="/beta/k12/lessons/">Sample lessons</a>
+        <a href="/beta/k12/schema/">Lesson schema</a>
+        <a href="/beta/k12/languages/">Languages &amp; offline</a>
+      </nav>
+      <p class="lang-switch"><a href="/beta/k12/" lang="en" aria-current="page">English</a><a href="/beta/k12/ar/" lang="ar">العربية</a></p>
+    </div>
   </header>
   <main id="main">
+    <p class="eyebrow">K–12 preview</p>
     <h1>A K–12 on-ramp into the BA in Technology</h1>
     <p class="lede">This unlisted preview holds the first spine of a free, mastery-based pathway from early childhood through Grade 12. Every lesson ends in a made thing. Grade bands describe depth, and a short mastery check places the learner.</p>
     <p>The live college catalog stays the public site. These pages are a testbed for Brandon and invited reviewers. They are not linked from the homepage, the header, or the course list.</p>
@@ -158,10 +165,21 @@
     </ul>
 
     <h2>Authoring and translation</h2>
-    <p>Lessons are Markdown with YAML front matter. The <a href="/beta/k12/schema/">schema and author template</a> set Controlled Global English, SI units, a <code>locale</code> key, and translator notes. The <a href="/beta/k12/languages/">languages page</a> shows how a glossary, Weblate or Crowdin, and offline Kiwix or Kolibri exports can plug in later.</p>
+    <p>Lessons are Markdown with YAML front matter. The <a href="/beta/k12/schema/">schema and author template</a> set Controlled Global English, SI units, a <code>locale</code> key, and translator notes. Arabic is the first translation pilot: open the <a href="/beta/k12/ar/" lang="ar">Arabic overview</a> or the <a href="/beta/k12/ar/lessons/k2-exact-instructions.html" lang="ar">Arabic K–2 lesson</a> to check right-to-left layout. The <a href="/beta/k12/languages/">languages page</a> shows how a glossary, Weblate or Crowdin, and offline Kiwix or Kolibri exports can plug in later.</p>
+
+    <h2>Why this curriculum / sources</h2>
+    <p>The five pillars, the four grade bands, and the zero-cost household-materials rule come from the founding K–12 framework. That framework borrows working methods from six public efforts:</p>
+    <ul class="sources">
+      <li><strong>UNESCO AI Competency Framework for Students</strong> (2024, revised January 2026). AI literacy stays tied to human agency and ethics at every band. <a href="https://www.unesco.org/en/articles/ai-competency-framework-students">UNESCO</a></li>
+      <li><strong>Pratham / Teaching at the Right Level.</strong> Learners are placed by mastery, not by age. The framework cites randomized evaluations with J-PAL and a “Great Buy” rating from the Global Education Evidence Advisory Panel. <a href="https://teachingattherightlevel.org/impact-and-learning/tarl-evidence/">TaRL evidence</a></li>
+      <li><strong>MIT Scratch.</strong> Grades 3–5 use creative, project-based computing before text code in Grades 6–8. <a href="https://scratch.mit.edu/annual-report/">Scratch annual report</a></li>
+      <li><strong>OpenStax.</strong> Open lessons ship with a teacher or parent facilitation guide, as a bridge from school into college. <a href="https://openstax.org/k12">OpenStax K–12</a></li>
+      <li><strong>Learning Equality / Kolibri</strong> and <strong>Kiwix.</strong> Pages stay static and light so a lesson can later travel offline, including where a phone or a printed sheet is the classroom. <a href="https://learningequality.org/kolibri/about-kolibri/">Kolibri</a> · <a href="https://kiwix.org/en/">Kiwix</a></li>
+    </ul>
+    <p>Every lesson ends in a made thing, matching the BA habit that every course finishes with work a person can inspect. Household materials come first so a learner can start without a kit or a paid app.</p>
     <p class="note">License note: the founding framework targets CC BY 4.0 for a future K–12 library. Text in this repository is currently CC BY-NC 4.0. This beta does not change that license.</p>
   </main>
-  <footer class="k12-foot">
+  <footer class="colophon">
     <p>Unlisted preview for internal review. Direct URL: <code>/beta/k12/</code></p>
   </footer>
 </body>
