@@ -4,11 +4,12 @@ title: "Day 02 — The First Program Was Written by Hand"
 day: 2
 course: CS 110 — Programming Fundamentals
 question: "What is the smallest useful thing you could tell a machine to do for you every day?"
+ai_mode: mode-2
 ---
 
 # Day 02 — The First Program Was Written by Hand
 
-Ten minutes on the page. One table from 1843, your first three lines, and the first entry in a log you will keep all semester.
+Ten minutes on the page. One table from 1843, your first three lines, and the first entry in a log you will keep all semester. Mode 2: tools open, every line verified.
 
 ---
 

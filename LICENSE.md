@@ -29,10 +29,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## Text, curriculum, editions, and artwork — CC BY-NC 4.0
+## Text, curriculum, editions, diagrams, and artwork — CC BY-NC 4.0
 
-Everything in this repository that is prose, curriculum, edition text, annotation,
-or artwork is licensed under the Creative Commons
+Everything in this repository that is prose, curriculum, lesson guides, diagrams,
+edition text, annotation, or artwork is licensed under the Creative Commons
 Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0):
 
   https://creativecommons.org/licenses/by-nc/4.0/

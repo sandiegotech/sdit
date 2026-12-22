@@ -47,6 +47,8 @@ There is no magic anywhere in the stack. Between your finger and the page you ar
 
 The teaching frame is How Machines Think. The default build is simulated, in a free browser-based hardware simulator, chip by chip, each one tested before the next is wired from it; a breadboard door stays open every day for those who want to hold the gates in their hands. The AI assistant is open from Day 2 — it will draft a chip for you — and the rule of the course is that the test script, not the assistant, says whether a chip works. You learn to make the assistant's chip fail before you trust it, and by Day 12 you can say where in the stack the assistant itself lives.
 
+Year 1 continues the verification habit from CS 110. Days 3, 6, and 11 are debugging labs on a wrong chip the assistant drafted. Days 8 and 14 are Mode 0.
+
 One page a week opens the day, about ten minutes to read, and the course ends the way every SDIT course ends: in a made thing. Yours is a computer, built upward from gates, running a program you wrote.
 
 ## The Two Registers
@@ -102,9 +104,10 @@ A working computer built upward from gates — simulated or breadboarded — tha
 
 ## How You're Assessed
 
-- **Weekly builds** — chips written, tested, and wired from the ones before; graded on whether they pass and whether you can explain them.
+- **Weekly builds** — chips written, tested, and wired from the ones before; graded on whether they pass and whether you can explain them. Default mode is Mode 2: the assistant may draft HDL; the test script decides.
 - **The computer and its program**, demonstrated and defended chip by chip.
-- **Unassisted examinations on paper** — drawing a full adder, adding in two's complement, tracing a machine-language program by hand. The institution certifies the human, so part of this course happens with the tools closed.
+- **Unassisted examinations on paper** — Days 8 and 14, Mode 0. Drawing a full adder, adding in two's complement, tracing a machine-language program by hand. The institution certifies the human.
+- **The four pillars:** a chip-by-chip oral defense, a dated build log of tests and failures, at least two Mode 0 checkpoints, and a log of every chip the assistant drafted and how you made it fail.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->
@@ -193,7 +196,7 @@ Publishes Monday, 19 July 2027.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

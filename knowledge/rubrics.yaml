@@ -362,6 +362,39 @@ rubrics:
           - Draws on the Canon, the mathematics, and the Workshop by name.
           - Shows the four years as one argument that ends here.
 
+  - id: ai-resistant-assessment
+    name: The four-pillar assessment (every course)
+    applies_to: The oral defense, the dated process log, the Mode 0 checkpoints, and the AI-use log that show the work is the learner's.
+    criteria:
+      - name: Oral or live defense
+        outcomes: [articulation, judgment]
+        levels:
+          - Cannot yet say what the work claims.
+          - States the claim; a changed assumption knocks it over.
+          - Explains a choice, derives a step, and answers a changed assumption.
+          - Uses the questions to sharpen the claim in the room.
+      - name: Dated process log
+        outcomes: [craft, articulation]
+        levels:
+          - No record, or a record assembled after the fact.
+          - Photographs or commits without dates or notes.
+          - Dated commits, photographs, or measurements, with failures kept.
+          - A stranger could reconstruct the week from the log alone.
+      - name: Mode 0 checkpoints
+        outcomes: [judgment, intelligence]
+        levels:
+          - No hands-only checkpoint was sat.
+          - One checkpoint, incomplete or assisted.
+          - At least two Mode 0 checkpoints, tools closed, completed.
+          - The checkpoints match the quality of the assisted work.
+      - name: AI-use log
+        outcomes: [intelligence, articulation]
+        levels:
+          - Assistance is hidden or denied.
+          - Assistance is named without saying what was checked.
+          - What was asked, what came back, what was wrong, and how it was found.
+          - The log would catch a subtle error a reviewer planted.
+
   - id: unassisted-examination
     name: The unassisted examination (every course)
     applies_to: Periodic examinations in writing, mathematics, and code, with every tool closed.

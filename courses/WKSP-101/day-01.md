@@ -5,11 +5,12 @@ day: 1
 standard: 1
 question: "What did you make, and what did finishing it take?"
 course: WKSP 101 — The Workshop
+ai_mode: mode-0
 ---
 
 # Day 01 — Make Anything
 
-Ten minutes — and for once, only two of them are reading. This is the Workshop. It starts with your hands.
+Ten minutes — and for once, only two of them are reading. This is the Workshop. It starts with your hands. Mode 0: hands only.
 
 ---
 

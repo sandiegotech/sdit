@@ -4,11 +4,12 @@ title: "Day 02 — The Room Has a Master in It"
 day: 2
 course: WKSP 101 — The Workshop
 question: "Who is the nearest person who could show you a tool you don't know how to use?"
+ai_mode: mode-0
 ---
 
 # Day 02 — The Room Has a Master in It
 
-Ten minutes on the page. One cup from a foundry, one honest fact about this course, one person to find.
+Ten minutes on the page. One cup from a foundry, one honest fact about this course, one person to find. Mode 0: hands only.
 
 ---
 

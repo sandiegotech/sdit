@@ -54,6 +54,8 @@ Taught as **How Things Move**: the ocean and the board first, Newton second. A w
 
 One page a week opens the day, about ten minutes to read, building toward real measurement, honest uncertainty, and a lab artifact you can defend.
 
+Day 14 is the empirical replication lab. You reproduce a classic measurement — the La Jolla tide, predicted against observed, or a drop timed ten times — and you quantify the error. A fluent prediction is a hypothesis. The measurement decides.
+
 ## The Two Registers
 
 - **Catalog register:** Classical mechanics — kinematics, forces, energy, momentum, rotation; laboratory. Transfer-legible introductory mechanics.
@@ -111,9 +113,10 @@ A defended lab artifact: a measurement of something real — a wave, a ramp, a w
 
 ## How You're Assessed
 
-- **Lab work and notebooks** — measurement, uncertainty, and reproducibility are graded, not just answers.
+- **Lab work and notebooks** — measurement, uncertainty, and reproducibility are graded, not just answers. Day 14 is the replication lab: predicted against observed, with the error named.
 - **The lab artifact**, presented and defended.
-- **Unassisted written examinations** — the laws, applied with the tools closed.
+- **Unassisted written examinations** — the laws, applied with the tools closed. Mode 0.
+- **The four pillars:** a short oral defense of the force analysis, a dated lab notebook, at least two Mode 0 checkpoints, and a log of any AI used to draft a calculation or a caption.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->
@@ -139,7 +142,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — The Wave Is a Lecture
 
-Ten minutes. One woodblock print, one physicist with a flower, one question.
+Ten minutes. One woodblock print, one physicist with a flower, one question. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 
@@ -205,7 +208,7 @@ Publishes Monday, 5 April 2027.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

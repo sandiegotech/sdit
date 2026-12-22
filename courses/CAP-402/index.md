@@ -57,6 +57,8 @@ This is not a subject course. The fifteen days are fifteen weekly checkpoints on
 
 The course ends the way the degree ends: in a made thing, defended out loud, in public, and in a portfolio that is the actual credential.
 
+The [public-artifact brief](public-artifact.html) from CAP 401 is updated here: what is frozen, what a stranger can inspect, and who the outside examiner is. If a partner commissioned the work, the [partner brief](partner-brief.html) names what they may keep confidential.
+
 ## The Two Registers
 
 - **Catalog register:** Capstone II — completion and public defense of the original work before faculty and outside examiners.
@@ -118,6 +120,7 @@ By the end of this course you can:
 - **The claim in 300 words**, written **unaided** in Week 6 — one sitting, tools closed — and read beside the account's abstract; the unaided one is the one examined.
 - **The frozen work and account**, versioned and archived in Week 9, delivered to the examiners in Week 10. Nothing is sent after.
 - **The public defense** in Week 13 — no notes beyond the slides, no device on the table, questions unseen. The institution certifies the human, so the human is observed alone.
+- **The four pillars:** the public defense, the frozen dated record, the unaided claim, and the account of what machine intelligence did.
 - **The examiners' report** — pass, pass with corrections, or not yet — and your **corrections**, completed and signed off; unanswered questions answered in writing, unaided, within a week.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the final gate. The portfolio is the credential; the transcript is its interface.
 
@@ -207,7 +210,7 @@ Publishes Monday, 9 April 2029.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

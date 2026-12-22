@@ -141,7 +141,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — Make Anything
 
-Ten minutes — and for once, only two of them are reading. This is the Workshop. It starts with your hands.
+Ten minutes — and for once, only two of them are reading. This is the Workshop. It starts with your hands. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 
@@ -207,7 +207,7 @@ Publishes Monday, 5 April 2027.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

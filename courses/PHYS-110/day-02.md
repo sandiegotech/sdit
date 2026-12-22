@@ -4,11 +4,12 @@ title: "Day 02 — The Hammer and the Feather"
 day: 2
 course: PHYS 110 — Mechanics
 question: "Drop two different things together today and watch which lands first. Then ask why."
+ai_mode: mode-0
 ---
 
 # Day 02 — The Hammer and the Feather
 
-Ten minutes on the page. One astronaut, two objects, one experiment you repeat in your kitchen.
+Ten minutes on the page. One astronaut, two objects, one experiment you repeat in your kitchen. Mode 0: hands only.
 
 ---
 

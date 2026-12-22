@@ -49,6 +49,8 @@ Code is the most literal language ever invented — the machine does exactly wha
 
 Taught **AI-native from the first hour**. The tools stay open on the table — instrumented, critiqued, never hidden — because pretending they don't exist would be training you for a world that's gone. The skill this course actually grades is **direction and verification**: telling the machine precisely what you want, and proving to yourself that what came back is right. That second skill is the one that survives every model release.
 
+This is also the Year-1 AI verification module. You do not wait until CS 320. From Day 2 you keep a verification log. Day 11 is specification. Day 13 is a debugging lab on a subtly broken AI-generated program. Days 8 and 14 are Mode 0.
+
 One page a week opens the day, about ten minutes to read, hands on the keys from Day 1, building toward a small program that does something you genuinely wanted done.
 
 ## The Two Registers
@@ -105,9 +107,11 @@ A small working program that does something you actually wanted done — written
 
 ## How You're Assessed
 
-- **Weekly builds** — small programs, graded on whether they work and whether you can explain them.
-- **The shipped program**, demonstrated and defended.
-- **Unassisted examinations in code** — reading, writing, and debugging with the tools closed. The institution certifies the human.
+- **Weekly builds** — small programs, graded on whether they work and whether you can explain them. Default mode is Mode 2: tools open, every line verified.
+- **The verification log**, kept from Day 2: what you asked, what came back, what was wrong, how you found out.
+- **The shipped program**, demonstrated and defended line by line.
+- **Unassisted examinations in code** — Days 8 and 14, Mode 0, tools closed. The institution certifies the human.
+- **The four pillars**, on every course: a short oral defense of the made thing, a dated Git log, at least two Mode 0 checkpoints, and the AI-use log.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->
@@ -132,7 +136,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — The Very Fast, Very Literal Apprentice
 
-Ten minutes. One machine made of junk, one idea, one question. You will not install anything today.
+Ten minutes. One machine made of junk, one idea, one question. You will not install anything today. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 
@@ -198,7 +202,7 @@ Publishes Monday, 5 April 2027.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).
