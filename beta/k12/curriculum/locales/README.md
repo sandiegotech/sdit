@@ -6,13 +6,16 @@ This folder is the plug-in point for languages other than English.
 
 - English source lessons (`locale: en`) under `curriculum/en/`.
 - Arabic (`ar`, RTL) is the first translation pilot.
-  - HTML preview: `/beta/k12/ar/` and `/beta/k12/ar/lessons/k2-exact-instructions.html`
+  - HTML preview: `/beta/k12/ar/`, the Arabic grade pages under `/beta/k12/ar/grades/`, and `/beta/k12/ar/lessons/k2-exact-instructions.html`
   - Markdown source: `curriculum/ar/k2/k2-p3-u01-l01.md`
 - The Arabic K–2 Markdown file is an abridged pilot translation. It keeps the
   lesson id, grade band, and mastery goal, and it shortens some facilitation
   detail that the Arabic HTML page still carries in full.
 - Spanish (`es`, LTR) is the planned next pilot, after the Arabic RTL check.
-  No Spanish lesson files are committed yet.
+  No Spanish lesson files or grade pages are committed yet.
+- Arabic grade pages are outlines generated from `catalog.json`. Only the K–2
+  pilot lesson has a full Arabic lesson page. Later Arabic grade pages link to
+  the English pilot lesson and say the Arabic lesson translation is not published yet.
 
 ## Directory plan
 

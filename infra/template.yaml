@@ -135,7 +135,7 @@ Resources:
             // college directories. Lesson files under beta/ keep their .html.
             var isDir = DIRS.indexOf(key) !== -1 || /^courses\/[A-Z]+-\d+$/.test(key) ||
                         /^gates\/semester-[1-8]$/.test(key) ||
-                        /^beta\/k12(?:\/(?:ar|languages|lessons|schema))?$/.test(key);
+                        /^beta\/k12(?:\/(?:languages|lessons|schema|bridge|grades(?:\/(?:k|grade-(?:0[1-9]|1[0-2])))?|ar(?:\/(?:lessons|bridge|grades(?:\/(?:k|grade-(?:0[1-9]|1[0-2])))?))?))?$/.test(key);
 
             // Redirect rather than serve, matching what GitHub Pages does.
             // Serving index.html at both /courses and /courses/ would make one

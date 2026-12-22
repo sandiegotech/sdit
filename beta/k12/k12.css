@@ -190,10 +190,14 @@ html[dir="rtl"] .wordmark {
 }
 
 main {
-  max-inline-size: var(--measure);
+  max-inline-size: var(--max);
   margin-inline: auto;
   padding-block: 2.4rem 4.5rem;
   padding-inline: 1.5rem;
+}
+
+main > p, main > ul, main > ol, main > .lede {
+  max-inline-size: var(--measure);
 }
 
 .eyebrow {
@@ -300,6 +304,52 @@ html[dir="rtl"] .tags li { letter-spacing: 0; font-family: var(--font-arabic); }
 
 .grid { display: grid; gap: 0.85rem; }
 
+.year-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-block-end: 1.2rem;
+}
+
+.year-card, .bridge-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-block: 0.95rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--hairline);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+.year-card:hover, .bridge-card:hover { border-color: var(--marine); }
+.year-kicker, .year-status {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.year-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+.year-theme { color: var(--muted); font-size: 0.92rem; }
+.bridge-card { margin-block: 0.4rem 1.4rem; background: var(--surface-soft); }
+.crumb { color: var(--muted); font-size: 0.92rem; }
+.year-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  margin-block-start: 1.4rem;
+  padding-block-start: 0.9rem;
+  border-block-start: 1px solid var(--hairline);
+}
+html[dir="rtl"] .year-kicker,
+html[dir="rtl"] .year-status { letter-spacing: 0; text-transform: none; font-family: var(--font-arabic); }
+html[dir="rtl"] .year-title { font-family: var(--font-arabic); font-weight: 700; }
+
 .pillar, .panel {
   border: 1px solid var(--hairline);
   background: var(--surface);
@@ -387,6 +437,14 @@ html[dir="rtl"] .colophon { font-family: var(--font-arabic); }
 
 @media (min-width: 40rem) {
   .grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 52rem) {
+  .year-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 40rem) {
+  .year-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 40rem) {
