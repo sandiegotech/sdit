@@ -398,6 +398,12 @@ def validate_syllabi(courses: list, courses_root: Path, errors: list, rubric_ids
                 err(f"material {m['title']!r} needs a cost (0 when open, library, or provided)")
             elif m.get("access") in ("open", "library", "provided") and cost:
                 err(f"material {m['title']!r} is {m.get('access')} but costs {cost}")
+            for key in ("url", "local_url"):
+                val = m.get(key)
+                if val is None or val == "":
+                    continue
+                if not isinstance(val, str) or not (val.startswith("https://") or val.startswith("http://") or val.startswith("/")):
+                    err(f"material {m['title']!r} has invalid `{key}` {val!r}")
 
         rows = b.get("assessment") or []
         try:

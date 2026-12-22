@@ -16,13 +16,13 @@ syllabus:
     studio_or_lab: 3
     independent: 7
   materials:
-    - {title: "Python 3", author: "Python Software Foundation", edition: "current release, python.org", access: open, cost: 0}
-    - {title: "An AI assistant of the learner's choice", access: open, cost: 0}
-    - {title: "This Too Shall Pass (Rube Goldberg Machine)", author: "OK Go", edition: "official channel", access: open, cost: 0}
-    - {title: "Mountain Interval", author: "Robert Frost", edition: "Project Gutenberg #29345", access: open, cost: 0}
-    - {title: "The Boston Cooking-School Cook Book", author: "Fannie Merritt Farmer", edition: "1896, Project Gutenberg #65061", access: open, cost: 0}
-    - {title: "The Iliad, Book 2", author: "Homer", edition: "Lectio edition", access: open, cost: 0}
-    - {title: "The Mythical Man-Month", author: "Frederick P. Brooks Jr.", access: library, cost: 0}
+    - {title: "Python 3", author: "Python Software Foundation", edition: "current release", access: open, cost: 0, url: "https://www.python.org/downloads/", license: "PSF License", source: "python.org", note: "Official tutorial: [docs.python.org/3/tutorial](https://docs.python.org/3/tutorial/). Installer stays on python.org; this site does not host it."}
+    - {title: "An AI assistant of the learner's choice", access: open, cost: 0, url: "https://chatgpt.com/", license: "Free tier; account terms belong to the provider", source: "learner’s choice", note: "Any one free assistant is enough. Other working options: [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/), [Ollama](https://ollama.com/)."}
+    - {title: "This Too Shall Pass (Rube Goldberg Machine)", author: "OK Go", edition: "official video", access: open, cost: 0, url: "https://www.youtube.com/watch?v=qybUFnY7Y8w", license: "Copyrighted video; linked, not hosted", source: "OK Go official YouTube"}
+    - {title: "Mountain Interval", author: "Robert Frost", edition: "1916", access: open, cost: 0, url: "https://www.gutenberg.org/ebooks/29345", local_url: "/courses/CS-110/resources/mountain-interval.txt", license: "Unrestricted by U.S. copyright", source: "Project Gutenberg #29345; local copy is the book text only"}
+    - {title: "The Boston Cooking-School Cook Book", author: "Fannie Merritt Farmer", edition: "1896", access: open, cost: 0, url: "https://www.gutenberg.org/ebooks/65061", local_url: "/courses/CS-110/resources/boston-cooking-school-cook-book.txt", license: "Unrestricted by U.S. copyright", source: "Project Gutenberg #65061; local copy is the book text only"}
+    - {title: "The Iliad, Book 2", author: "Homer", edition: "Lectio edition", access: open, cost: 0, url: "https://sandiegotech.org/lectio/iliad/book-2/", local_url: "/courses/CS-110/resources/iliad-book-2-butler.txt", license: "Lectio edition CC BY-NC 4.0; Butler 1898 local copy unrestricted by U.S. copyright", source: "sandiegotech.org/lectio; Butler text from Project Gutenberg #2199"}
+    - {title: "The Mythical Man-Month", author: "Frederick P. Brooks Jr.", access: library, cost: 0, url: "https://openlibrary.org/books/OL1110870M/The_Mythical_Man-Month", license: "In copyright; do not copy", source: "Open Library catalog record", note: "Find a library copy on [WorldCat](https://search.worldcat.org/search?q=The+Mythical+Man-Month+Brooks). No free full text is hosted here."}
   assessment:
     - {component: "Weekly builds, graded on whether they work and whether you can explain them", weight: 25}
     - {component: "Verification log, kept from Day 2", weight: 10}
@@ -78,13 +78,13 @@ One page a week opens the day, about ten minutes to read, hands on the keys from
 
 **Required materials**
 
-- *Python 3*, Python Software Foundation — current release, python.org · open, free
-- *An AI assistant of the learner's choice* · open, free
-- *This Too Shall Pass (Rube Goldberg Machine)*, OK Go — official channel · open, free
-- *Mountain Interval*, Robert Frost — Project Gutenberg #29345 · open, free
-- *The Boston Cooking-School Cook Book*, Fannie Merritt Farmer — 1896, Project Gutenberg #65061 · open, free
-- *The Iliad, Book 2*, Homer — Lectio edition · open, free
-- *The Mythical Man-Month*, Frederick P. Brooks Jr. · public library, free
+- [*Python 3*](https://www.python.org/downloads/), Python Software Foundation — current release · open, free; PSF License; python.org; official tutorial: [docs.python.org/3/tutorial](https://docs.python.org/3/tutorial/). Installer stays on python.org; this site does not host it
+- [*An AI assistant of the learner's choice*](https://chatgpt.com/) · open, free; Free tier; account terms belong to the provider; learner’s choice; any one free assistant is enough. Other working options: [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/), [Ollama](https://ollama.com/)
+- [*This Too Shall Pass (Rube Goldberg Machine)*](https://www.youtube.com/watch?v=qybUFnY7Y8w), OK Go — official video · open, free; Copyrighted video; linked, not hosted; OK Go official YouTube
+- [*Mountain Interval*](https://www.gutenberg.org/ebooks/29345), Robert Frost — 1916 · open, free; [local copy](/courses/CS-110/resources/mountain-interval.txt); Unrestricted by U.S. copyright; Project Gutenberg #29345; local copy is the book text only
+- [*The Boston Cooking-School Cook Book*](https://www.gutenberg.org/ebooks/65061), Fannie Merritt Farmer — 1896 · open, free; [local copy](/courses/CS-110/resources/boston-cooking-school-cook-book.txt); Unrestricted by U.S. copyright; Project Gutenberg #65061; local copy is the book text only
+- [*The Iliad, Book 2*](https://sandiegotech.org/lectio/iliad/book-2/), Homer — Lectio edition · open, free; [local copy](/courses/CS-110/resources/iliad-book-2-butler.txt); Lectio edition CC BY-NC 4.0; Butler 1898 local copy unrestricted by U.S. copyright; sandiegotech.org/lectio; Butler text from Project Gutenberg #2199
+- [*The Mythical Man-Month*](https://openlibrary.org/books/OL1110870M/The_Mythical_Man-Month), Frederick P. Brooks Jr. · public library, free; In copyright; do not copy; Open Library catalog record; find a library copy on [WorldCat](https://search.worldcat.org/search?q=The+Mythical+Man-Month+Brooks). No free full text is hosted here
 
 Required materials cost: nothing. Every item is open, borrowable from a public library, or provided in the room.
 <!-- sdit:info:end -->
@@ -207,6 +207,28 @@ Publishes Monday, 5 April 2027.
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).
 <!-- sdit:policies:end -->
+
+## Resources & Sources
+
+Every book, document, video, tool, and image used on this page and on Days 01–02. A local copy is kept only when the copyright status allows it.
+
+| Item | Used on | Where it came from | License / status | Hosted here? |
+|---|---|---|---|---|
+| Python 3 | Course requirement; Day 02 | [python.org downloads](https://www.python.org/downloads/) and the [official tutorial](https://docs.python.org/3/tutorial/) | PSF License; linked, not redistributed | Linked only |
+| AI assistant | Course requirement; Day 02 | [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/), [Ollama](https://ollama.com/) | Free-tier services; learner’s choice | Linked only |
+| *This Too Shall Pass* | Day 01; course requirement | [OK Go on YouTube](https://www.youtube.com/watch?v=qybUFnY7Y8w), embedded from youtube-nocookie.com | Copyrighted video | Linked / embedded only |
+| Rube Goldberg machines | Day 01 door | [Wikipedia](https://en.wikipedia.org/wiki/Rube_Goldberg_machine) | Wikipedia text, CC BY-SA | Linked only |
+| Max Richter, *On the Nature of Daylight* | Day 01 door | [YouTube](https://www.youtube.com/watch?v=rVN1B-tUpgs) | In copyright | Linked only |
+| *Mountain Interval* | Course requirement; Day 05 reading | [Project Gutenberg #29345](https://www.gutenberg.org/ebooks/29345) | Unrestricted by U.S. copyright | [Local copy](/courses/CS-110/resources/mountain-interval.txt), 71 KB |
+| *The Boston Cooking-School Cook Book* | Course requirement; Day 06 reading | [Project Gutenberg #65061](https://www.gutenberg.org/ebooks/65061) | Unrestricted by U.S. copyright | [Local copy](/courses/CS-110/resources/boston-cooking-school-cook-book.txt), 1.3 MB |
+| *The Iliad*, Book 2 | Course requirement; Day 09 reading | [Lectio edition, Book 2](https://sandiegotech.org/lectio/iliad/book-2/) | Lectio edition, CC BY-NC 4.0, beta | Linked; Lectio text is not copied here |
+| *The Iliad*, Book 2, Butler translation | Public-domain fallback for Book 2 | [Project Gutenberg #2199](https://www.gutenberg.org/ebooks/2199) | Butler 1898, unrestricted by U.S. copyright | [Local copy](/courses/CS-110/resources/iliad-book-2-butler.txt), 48 KB |
+| *The Mythical Man-Month* | Course requirement; Day 11 door | [Open Library](https://openlibrary.org/books/OL1110870M/The_Mythical_Man-Month) and [WorldCat](https://search.worldcat.org/search?q=The+Mythical+Man-Month+Brooks) | In copyright | Linked only; not hosted |
+| Note G, Ada Lovelace, 1843 | Day 02 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg) | Public domain | [Local copy](/courses/CS-110/resources/note-g-lovelace-1843.jpg), 324 KB |
+| Lovelace’s Notes, including Note G | Day 02 door | [Fourmilab transcription](https://www.fourmilab.ch/babbage/sketch.html) | 1843 text; linked | Linked only |
+| Ben Eater, logic gates from transistors | Day 02 door | [YouTube](https://www.youtube.com/watch?v=sTu3LwpF6XI) | Linked video | Linked only |
+
+Project Gutenberg headers, trademarks, and licenses were removed from the local text copies. The source links above are the acknowledgements.
 
 ---
 

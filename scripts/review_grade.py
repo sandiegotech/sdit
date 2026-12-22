@@ -121,7 +121,10 @@ def course_information(course: dict, block: dict) -> str:
     out += ["", "**Required materials**", ""]
     cost = 0
     for m in mats:
-        bits = [f"*{m.get('title', '')}*"]
+        title = str(m.get("title", ""))
+        url = str(m.get("url") or "").strip()
+        title_md = f"[*{title}*]({url})" if url else f"*{title}*"
+        bits = [title_md]
         if m.get("author"):
             bits.append(str(m["author"]))
         line = ", ".join(bits)
@@ -131,6 +134,13 @@ def course_information(course: dict, block: dict) -> str:
         price = m.get("cost") or 0
         cost += price if isinstance(price, (int, float)) else 0
         tail = access if not price else f"{access}, about ${price}"
+        local = str(m.get("local_url") or "").strip()
+        if local:
+            tail += f"; [local copy]({local})"
+        if m.get("license"):
+            tail += f"; {m['license']}"
+        if m.get("source"):
+            tail += f"; {m['source']}"
         if m.get("note"):
             note = str(m["note"]).strip().rstrip(".")
             if len(note) > 1 and note[0].isupper() and note[1].islower():
