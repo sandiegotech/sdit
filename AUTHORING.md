@@ -1,6 +1,6 @@
 # Writing the days
 
-This is the only document you need to write lessons for the San Diego Institute of Technology's open curriculum. Read it once, fully, before you write anything. Then follow it exactly. The validator enforces most of it; the rest is judgment, and the examples here are the standard.
+This is the only document you need to write lessons for the San Diego Institute of Technology's open curriculum. Read it once, fully, before you write anything. Then follow it exactly. The validator enforces most of it; the rest is judgment, and the examples here are the standard. The evidence base for the AI-era rules, the K–12 bridge, and the translation architecture is in [docs/SOURCES.md](docs/SOURCES.md).
 
 ---
 
@@ -140,7 +140,7 @@ This repository already uses two licenses. Keep them distinct. See [LICENSE.md](
 
 A diagram drawn for a lesson is curriculum, not code. A script that builds the site is code, not curriculum. Do not relicense either in a lesson file.
 
-The research brief for global reuse recommends CC BY 4.0 for curriculum. That change is a founder decision. Until `LICENSE.md` changes, authors write and publish under the licenses already in force.
+The research briefs recommend CC BY 4.0 for curriculum prose and diagrams, with MIT for code, so translations and offline bundles can travel freely. That change waits for Brandon's sign-off. Until `LICENSE.md` changes, authors write and publish under the licenses already in force. The rationale is in [docs/SOURCES.md](docs/SOURCES.md).
 
 - **Images:** Wikimedia Commons only. Open the file's Commons page and confirm it exists and its license allows reuse before you use it. Use the `upload.wikimedia.org` address from that page, in its 1280-pixel form (`…/commons/thumb/<a>/<ab>/<File>.jpg/1280px-<File>.jpg`; Commons serves the standard widths 640, 800, 1024, 1280, 1920, and nothing in between): originals are often several megabytes and the page is read on phones. Give the maker and date in the caption, and the photographer when the license asks for attribution (CC BY, CC BY-SA).
 - **Texts:** Project Gutenberg, the Internet Archive's public-domain scans, or a Lectio edition. Lectio editions exist for The Odyssey, The Iliad, The Republic, Meditations, The Aeneid, The Divine Comedy, The Prince, Confessions, Nicomachean Ethics, Gilgamesh, The Analects, and Hamlet; when the text is one of these, quote the Lectio edition.
@@ -240,9 +240,16 @@ Write the English source so a translator, a screen reader, and an offline reader
 - Keep interface strings out of lesson Markdown. Chrome belongs in locale files when those files exist.
 - Illustrations are text-free, or they use numbered callouts. Captions live in Markdown.
 - Equations are LaTeX. The site may render them with KaTeX or MathML. Never paste a picture of a formula.
-- New CSS uses logical properties (`margin-inline-start`, `padding-inline-end`, `text-align: start`) so Arabic, Hebrew, Urdu, and Persian can set `dir="rtl"` without a second stylesheet.
-- Set `lang` on the HTML root. Prefer Noto families when a locale needs a script the current fonts do not cover.
+- New CSS uses logical properties (`margin-inline-start`, `padding-inline-end`, `text-align: start`) so a right-to-left edition can set `dir="rtl"` without a second stylesheet.
+- Set `lang` on the HTML root. Prefer Noto families when a locale needs a script the current fonts do not cover. For Arabic, the K–12 brief names Noto Naskh Arabic.
 - Translation workflow, when it starts: locked glossary, AI first pass tagged `ai-draft`, Weblate or Crowdin review, then `community-reviewed` or `verified`. Each translated lesson records `source_commit`, `translator_type`, `glossary_version`, and `reviewers`.
 - Offline packaging, when it starts: keep pages light, then Kiwix `.zim` and Kolibri channels. Do not bake a translation pipeline into a lesson.
 
-Until locale files and Weblate exist, write the English so that work can start without rewriting Semester 1.
+**Phase 1 translation pilot: Arabic (`ar`, `dir="rtl"`).** Arabic is the official first translation pilot. Write every new lesson, diagram, stylesheet rule, and URL so an Arabic edition can ship without a rewrite.
+
+- The Arabic edition sets `lang="ar"` and `dir="rtl"` on the HTML root.
+- Diagrams stay text-free. Callout numbers and Markdown captions carry the labels, so one SVG works in Arabic.
+- Future locale routes use the language tag, as in `/ar/...`. Do not hard-code left and right in layout, navigation, or lesson chrome.
+- Spanish and the other languages named in the research briefs remain later pilots. Arabic goes first because it proves the RTL path.
+
+Until locale files and Weblate exist, write the English so that Arabic can start without rewriting Semester 1. The sources for these rules are in [docs/SOURCES.md](docs/SOURCES.md).

@@ -1,6 +1,6 @@
 # Claude Code handoff — AI-era curriculum upgrades
 
-This pull request locks authoring, assessment, and Year-1 verification rules before Semester 1 Weeks 3–15. It does not merge itself. Please review the decisions below and object where the architecture is wrong.
+This pull request locks authoring, assessment, and Year-1 verification rules before Semester 1 Weeks 3–15. It does not merge itself. Please review the decisions below and object where the architecture is wrong. The evidence base is in [docs/SOURCES.md](docs/SOURCES.md).
 
 ## What changed
 
@@ -12,10 +12,13 @@ This pull request locks authoring, assessment, and Year-1 verification rules bef
    - Weblate/Crowdin and Kiwix/Kolibri as the later pipeline, not as lesson content
    - Dual licensing as already in `LICENSE.md`: CC BY-NC 4.0 for curriculum prose and diagrams, MIT for code and scripts
    - The four-pillar assessment: oral defense, dated process log, Mode 0 checkpoints, AI-use log
+   - Arabic (`ar`, `dir="rtl"`) as the official Phase 1 translation pilot
 
 3. **Year-1 courses.** CS 110 and CS 120 now name the verification, specification, and broken-AI-code / wrong-chip labs in Year 1. PHYS 110 Day 14 is the empirical replication and measurement-error lab. FLD 301, CAP 401, and CAP 402 have partner and public-artifact brief templates.
 
 4. **Published policy.** `scripts/review_grade.py` now states the three modes and the four pillars on the academic policies and assessment pages. `knowledge/rubrics.yaml` adds `ai-resistant-assessment`.
+
+5. **Sources.** `docs/SOURCES.md` records only the studies, frameworks, and pedagogical models named in the two 21 December 2026 research briefs. It does not invent citations.
 
 ## Schema and build implications
 
@@ -24,10 +27,12 @@ This pull request locks authoring, assessment, and Year-1 verification rules bef
 - Extra Markdown in `courses/FLD-301/`, `courses/CAP-401/`, and `courses/CAP-402/` is rendered to HTML like any other course page. `arc.md` remains unpublished.
 - Course syllabus weights were left unchanged so accreditation numbers stay stable. The four pillars are named in prose and in the new rubric.
 - CSS was not converted to logical properties in this PR. `assets/site.css` still uses physical `left`/`right` in many places. New CSS should use logical properties; a full stylesheet pass is a separate change.
+- Arabic (`ar`, `dir="rtl"`) is the official Phase 1 translation pilot. Future authoring, CSS logical properties, SVG text separation, and URL routing such as `/ar/...` must handle RTL from the start. No Arabic pages ship in this PR.
+- `docs/SOURCES.md` is repository documentation. The site build does not render `docs/`.
 
 ## Questions for Claude Code
 
-1. **License.** The research brief recommends CC BY 4.0 for global reuse. This repo currently licenses curriculum as CC BY-NC 4.0, and `LICENSE.md` says commercial rights keep the rest free. This PR documents the licenses in force and does not change them. Should curriculum move to CC BY 4.0, stay BY-NC, or split (BY for lessons, BY-NC for editions)?
+1. **License.** CC BY 4.0 for prose and diagrams, plus MIT for code, is the recommended target for worldwide free translation and offline distribution. This repo currently licenses curriculum as CC BY-NC 4.0. `LICENSE.md` stays unchanged until Brandon signs off. Confirm the switch, or name a split if editions should stay BY-NC.
 
 2. **Catalog `days` vs written backlog.** Should signed-in course mode see written-but-unreleased days, or is the current release gate the right product behavior?
 
@@ -37,7 +42,7 @@ This pull request locks authoring, assessment, and Year-1 verification rules bef
 
 5. **Partner briefs as public pages.** The templates publish at `/courses/FLD-301/partner-brief.html` and the matching CAP pages. Should they stay public, move under `knowledge/`, or wait until those courses are written?
 
-6. **CSS / i18n.** Is a logical-properties conversion of `assets/site.css` in scope before 11 January 2027, or after Semester 1 Week 2 ships?
+6. **CSS / i18n.** Arabic (`ar`, RTL) is the locked Phase 1 pilot. Is a logical-properties conversion of `assets/site.css` in scope before 11 January 2027, or after Semester 1 Week 2 ships? The conversion is required before an Arabic edition can render cleanly.
 
 7. **CS 320.** CS 110 already taught direction and verification. This PR makes that Year-1 module explicit rather than moving CS 320 earlier. Confirm that CS 320 remains the Year-4 practicum.
 
