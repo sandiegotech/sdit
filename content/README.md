@@ -11,9 +11,11 @@ content/
   schema/           JSON Schema for lesson, course, and program files
   templates/        course.yaml, lesson.yaml, en.md, rubric.md, interactive-lab.md
   courses/phys-110/ PHYS 110 pilot: 15-week skeleton, Weeks 1–3 complete
+  courses/phys-110/diagrams/  text-free SVG figures with numbered callouts
+  courses/phys-110/labs/      offline HTML labs under 15 KB, en/es/ar UI
   programs/         lists of course ids (not forked trees)
   i18n/             minimal UI labels for en, es, ar
-  glossary/         15 core physics terms; SI symbols marked LTR
+  glossary/         15 core physics terms plus extras; SI symbols marked LTR
 ```
 
 ## Locked build order

@@ -1,22 +1,29 @@
 # Week 01 asset slots — PHYS 110
 
-Placeholder markers for figures and labs. Exact drawings wait on the design pass. Do not bake English into any SVG.
+Week 01 still uses numbered, text-free figures. Captions stay in Markdown. The shared PHYS 110 diagrams and labs now live beside this week.
 
-## Text-free SVG slots
+## Diagrams
 
-- `slot:svg:w01-wave-circular-motion` — water particles moving in circles; energy moving forward. Numbered callouts only. Caption lives in Markdown.
-- `slot:svg:w01-look-two-instants` — one moving object drawn at two instants, no force arrows yet.
-- `slot:svg:w01-period-count` — eight crests along a time axis marked in seconds. Numerals and SI symbols only.
+Text-free, `viewBox="0 0 400 240"`, numbered callouts only. Axes, vectors, and waves stay LTR on Arabic pages.
 
-## Offline interactive lab slots
+- `content/courses/phys-110/diagrams/motion.svg` — linear motion and kinematics
+- `content/courses/phys-110/diagrams/forces.svg` — Newtonian force balance
+- `content/courses/phys-110/diagrams/energy.svg` — inclined plane and height
+- `content/courses/phys-110/diagrams/waves.svg` — transverse wave, wavelength, amplitude
 
-Each lab must stay under 15 KB, run offline after first load, and require no student account.
+Week 01 looking can use `waves.svg` for the circular-to-transverse sketch of a traveling wave. Force arrows wait until Week 03, which uses `forces.svg`.
 
-- `slot:lab:w01-period-timer` — tap once per crest; the page reports a period in seconds. Size budget: 15 KB.
-- `slot:lab:w01-two-instants` — drag a marker between two frames of a simple motion sketch. Size budget: 15 KB.
+## Offline interactive labs
+
+Each lab is under 15 KB, runs offline, and needs no student account.
+
+- `content/courses/phys-110/labs/measurement-bridge.html` — Grade 11–12 bridge into Week 01: distance, time, average speed, uncertainty
+- `content/courses/phys-110/labs/motion.html` — Weeks 2–3 kinematics
+- `content/courses/phys-110/labs/waves.html` — Weeks 12–14 wave relation
 
 ## Rules
 
 - Captions and instructions stay in `en.md`, `es.md`, and `ar.md`.
 - SI symbols and numerals stay LTR inside Arabic pages, isolated with `<bdi dir="ltr">`.
+- Lab SVG stays `direction="ltr"` even when the Arabic UI sets `dir="rtl"`.
 - No remote API. No analytics. No login.

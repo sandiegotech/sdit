@@ -25,6 +25,23 @@ DEAD_CODE_RE = re.compile(
     re.M,
 )
 SHA_RE = re.compile(r"^[a-f0-9]{64}$")
+CORE_GLOSSARY_IDS = (
+    "physics",
+    "measurement",
+    "distance",
+    "displacement",
+    "position",
+    "velocity",
+    "acceleration",
+    "force",
+    "mass",
+    "inertia",
+    "work",
+    "energy",
+    "momentum",
+    "frequency",
+    "wavelength",
+)
 FRONT_MATTER_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 
 
@@ -478,9 +495,13 @@ def _check_glossary(content: Path, report: Report) -> None:
         if data is None:
             continue
         terms = data.get("terms")
-        if not isinstance(terms, list) or len(terms) != 15:
-            report.fail(f"{path.relative_to(ROOT)}: expected 15 core terms")
+        if not isinstance(terms, list):
+            report.fail(f"{path.relative_to(ROOT)}: terms must be a list")
             continue
+        ids = {term.get("id") for term in terms if isinstance(term, dict)}
+        missing = [term_id for term_id in CORE_GLOSSARY_IDS if term_id not in ids]
+        if missing:
+            report.fail(f"{path.relative_to(ROOT)}: missing core terms {', '.join(missing)}")
         for term in terms:
             if not isinstance(term, dict):
                 report.fail(f"{path.relative_to(ROOT)}: term is not a mapping")

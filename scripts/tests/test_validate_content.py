@@ -68,3 +68,36 @@ def test_spanish_week1_hash_matches_english():
     meta, _body = vc.parse_front_matter(path.read_text(encoding="utf-8"))
     en = ROOT / "content" / "courses" / "phys-110" / "w01" / "en.md"
     assert meta["source_sha256"] == vc.sha256_file(en)
+
+
+def test_labs_are_offline_and_under_15kb():
+    labs = ROOT / "content" / "courses" / "phys-110" / "labs"
+    files = sorted(labs.glob("*.html"))
+    assert {p.name for p in files} == {"motion.html", "waves.html", "measurement-bridge.html"}
+    for path in files:
+        data = path.read_bytes()
+        assert len(data) < 15 * 1024, path.name
+        text = data.decode("utf-8")
+        assert "http://" not in text and "https://" not in text
+        assert 'dir="rtl"' in text or "rtl" in text
+        assert 'direction="ltr"' in text or path.name == "measurement-bridge.html"
+        assert '<bdi dir="ltr">' in text
+
+
+def test_diagrams_have_viewbox_and_no_english_words():
+    import re
+
+    diagrams = ROOT / "content" / "courses" / "phys-110" / "diagrams"
+    files = sorted(diagrams.glob("*.svg"))
+    assert {p.name for p in files} == {"motion.svg", "forces.svg", "energy.svg", "waves.svg"}
+    word = re.compile(r"[A-Za-z]{2,}")
+    for path in files:
+        text = path.read_text(encoding="utf-8")
+        assert 'viewBox="0 0 400 240"' in text
+        texts = re.findall(r"<text\b[^>]*>(.*?)</text>", text, flags=re.S)
+        assert texts, path.name
+        for chunk in texts:
+            assert not word.search(chunk), f"{path.name} text {chunk!r}"
+            assert chunk.strip().isdigit()
+        assert 'direction="ltr"' in text
+        assert 'unicode-bidi="isolate"' in text
