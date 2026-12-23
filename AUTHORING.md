@@ -1,6 +1,6 @@
 # Writing the days
 
-This is the only document you need to write lessons for the San Diego Institute of Technology's open curriculum. Read it once, fully, before you write anything. Then follow it exactly. The validator enforces most of it; the rest is judgment, and the examples here are the standard.
+This is the only document you need to write lessons for the San Diego Institute of Technology's open curriculum. Read it once, fully, before you write anything. Then follow it exactly. The validator enforces most of it; the rest is judgment, and the examples here are the standard. The evidence base for the AI-era rules, the K–12 bridge, and the translation architecture is in [docs/SOURCES.md](docs/SOURCES.md).
 
 ---
 
@@ -58,6 +58,7 @@ title: "Day 02 — My Name Is Nobody"
 day: 2
 course: HUM 101 — The Ancient World
 question: "When did needing credit for something cost you more than the thing was worth?"
+ai_mode: mode-0
 ---
 
 # Day 02 — My Name Is Nobody
@@ -105,7 +106,7 @@ Three doors. Open one, or none — they'll be here tomorrow too.
 
 ## 5. The checklist (the validator enforces every item marked ✓)
 
-- ✓ Front matter has `id`, `title`, `day`, `course`, `question`.
+- ✓ Front matter has `id`, `title`, `day`, `course`, `question`, and `ai_mode` (`mode-0`, `mode-1`, or `mode-2`).
 - ✓ The H1 is the title, exactly.
 - ✓ The title is the arc's title for that day. If the day truly needs a different title, change the arc's row in the same commit.
 - ✓ Exactly one of Look, Watch, Listen, Read; then One idea; then the question section; and `## If you're still curious` last. No other sections.
@@ -122,10 +123,24 @@ Three doors. Open one, or none — they'll be here tomorrow too.
 - Physical before formal: the first appearance of any concept is a thing you can see, hear, or feel.
 - One idea. If you can name two, cut one.
 - The catalog register (the formal course content, from the course page) is named once, so a transcript reader can place the day.
+- The day's `ai_mode` is named in the dek or the first paragraph of the work the day asks for, in the words Mode 0, Mode 1, or Mode 2.
+- Global English: short sentences, active voice, no untranslated slang. A California image (vert, lineup, pocket) is defined in one physical sentence the first time it appears.
+- Measurements in SI units. A customary unit may follow in parentheses when the workshop actually uses it.
+- Diagrams carry no baked-in English. Use a text-free figure or numbered callouts explained in the caption.
+- Math is LaTeX, never a screenshot of an equation.
 
-## 6. Rights
+## 6. Rights and the two licenses
 
 The thing on the page must be **public domain, openly licensed, or embeddable by its publisher**. Never invent a source.
+
+This repository already uses two licenses. Keep them distinct. See [LICENSE.md](LICENSE.md).
+
+- **Curriculum prose, lesson guides, diagrams, editions, and artwork:** Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0). Credit the Institute. Commercial use stays with the Institute.
+- **Code, simulations, build scripts, validators, and the account worker:** MIT.
+
+A diagram drawn for a lesson is curriculum, not code. A script that builds the site is code, not curriculum. Do not relicense either in a lesson file.
+
+Curriculum stays on CC BY-NC 4.0, matching `LICENSE.md`. CC BY-NC 4.0 does not license the SDIT name, logo, or certificates. The rationale is in [docs/SOURCES.md](docs/SOURCES.md).
 
 - **Images:** Wikimedia Commons only. Open the file's Commons page and confirm it exists and its license allows reuse before you use it. Use the `upload.wikimedia.org` address from that page, in its 1280-pixel form (`…/commons/thumb/<a>/<ab>/<File>.jpg/1280px-<File>.jpg`; Commons serves the standard widths 640, 800, 1024, 1280, 1920, and nothing in between): originals are often several megabytes and the page is read on phones. Give the maker and date in the caption, and the photographer when the license asks for attribution (CC BY, CC BY-SA).
 - **Texts:** Project Gutenberg, the Internet Archive's public-domain scans, or a Lectio edition. Lectio editions exist for The Odyssey, The Iliad, The Republic, Meditations, The Aeneid, The Divine Comedy, The Prince, Confessions, Nicomachean Ethics, Gilgamesh, The Analects, and Hamlet; when the text is one of these, quote the Lectio edition.
@@ -188,3 +203,53 @@ Committing a week does not publish it. The release gate in `knowledge/calendar.y
 ## 9. Writing a course's syllabus block
 
 Every course page already carries a `syllabus:` block in its front matter; the build generates Course Information, the assessment weights, and Policies from it. If a course's plan changes (a material, a weight, the exam), change the block, never the generated sections. The rules: weekly hours sum to units × 3; weights are integers summing to 100 and include an "Unassisted" component; prerequisites are real course codes from earlier semesters; every material has `access` (open, library, purchase, provided) and `cost`; every core competency claimed appears on a learning-outcome line. `validate.py` checks all of it. The full specification is in `PLAN.md`, section 13.
+
+The catalog status `day1` means at least one day file exists. It does not mean only Day 1 exists. `live` means every planned day exists. `assets/catalog.json` is generated from the day files, `knowledge/catalog.yaml`, and the release gate in `knowledge/calendar.yaml`. A written day after `released_through` stays out of the catalog's `days` list until its week. Its title still appears under `planned`, with `publishes: null` once the file exists. Rebuild with `python3 scripts/build_site.py --out .` after any day is written. The validator fails if `assets/catalog.json` disagrees with that generator.
+
+## 10. AI modes
+
+Every exercise and assignment carries one mode. The mode is a rule for that piece of work, not a mood.
+
+| Tag | Name | What the learner may do | What is graded |
+|---|---|---|---|
+| `mode-0` | Hands-only | No AI. No generated draft, hint, or debug. | The unaided work itself. |
+| `mode-1` | Socratic / audit | AI may question, explain, or critique. It may not write the submitted work. | What the learner kept, what they rejected, and why. |
+| `mode-2` | AI-native studio | Full tools, with disclosure. | Specification, verification, the made thing, and the oral defense of every decision. |
+
+Put the tag in the day file's front matter as `ai_mode`. Name it on the page. A course page names the default mode for weekly work and names every Mode 0 checkpoint.
+
+Mode 0 is how the Institute certifies the human. Mode 2 is how the Institute trains direction and verification. Mode 1 sits between them: the tool may talk; the hand still writes.
+
+## 11. The four-pillar assessment
+
+Every course uses the same four pillars. Course rubrics still judge the made thing. These pillars judge whether the work is the learner's.
+
+1. **Oral or live defense.** The course capstone includes a 3–5 minute recorded or live defense. The learner explains a choice, derives a step, or answers a changed assumption.
+2. **Dated process log.** Git commits, dated photographs, lab measurements, failed attempts, and a short note of what pushed back. The log is written the day the work happens.
+3. **Mode 0 checkpoints.** At least two hands-only checkpoints each semester. Tools closed. The institution watches the human.
+4. **Transparent AI-use log.** What was asked, what came back, what was wrong, and how the learner found out. A missing log is a missing assignment.
+
+The published form of this protocol is the rubric `ai-resistant-assessment` in `knowledge/rubrics.yaml`.
+
+## 12. Global English and translation
+
+Write the English source so a translator, a screen reader, and an offline reader can carry it.
+
+- Sentences stay short. Prefer 15–22 words. Use active voice.
+- No US slang, sports idioms, or jokes that die in translation. If a local image earns its place, define the physical thing in one sentence.
+- Keep interface strings out of lesson Markdown. Chrome belongs in locale files when those files exist.
+- Illustrations are text-free, or they use numbered callouts. Captions live in Markdown.
+- Equations are LaTeX. The site may render them with KaTeX or MathML. Never paste a picture of a formula.
+- New CSS uses logical properties (`margin-inline-start`, `padding-inline-end`, `text-align: start`) so a right-to-left edition can set `dir="rtl"` without a second stylesheet.
+- Set `lang` on the HTML root. Prefer Noto families when a locale needs a script the current fonts do not cover. For Arabic, the K–12 brief names Noto Naskh Arabic.
+- Translation workflow, when it starts: locked glossary, AI first pass tagged `ai-draft`, Weblate or Crowdin review, then `community-reviewed` or `verified`. Each translated lesson records `source_commit`, `translator_type`, `glossary_version`, and `reviewers`.
+- Offline packaging, when it starts: keep pages light, then Kiwix `.zim` and Kolibri channels. Do not bake a translation pipeline into a lesson.
+
+**Phase 1 translation pilot: Arabic (`ar`, `dir="rtl"`).** Arabic is the official first translation pilot. Write every new lesson, diagram, stylesheet rule, and URL so an Arabic edition can ship without a rewrite.
+
+- The Arabic edition sets `lang="ar"` and `dir="rtl"` on the HTML root.
+- Diagrams stay text-free. Callout numbers and Markdown captions carry the labels, so one SVG works in Arabic.
+- Future locale routes use the language tag, as in `/ar/...`. Do not hard-code left and right in layout, navigation, or lesson chrome.
+- Spanish and the other languages named in the research briefs remain later pilots. Arabic goes first because it proves the RTL path.
+
+Until locale files and Weblate exist, write the English so that Arabic can start without rewriting Semester 1. The sources for these rules are in [docs/SOURCES.md](docs/SOURCES.md).

@@ -4,11 +4,12 @@ title: "Day 02 — My Name Is Nobody"
 day: 2
 course: HUM 101 — The Ancient World
 question: "When did needing credit for something cost you more than the thing was worth?"
+ai_mode: mode-0
 ---
 
 # Day 02 — My Name Is Nobody
 
-Ten minutes on the page. One cave, one lie that works, one shout that undoes it.
+Ten minutes on the page. One cave, one lie that works, one shout that undoes it. Mode 0: hands only.
 
 ---
 

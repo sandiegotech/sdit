@@ -30,6 +30,7 @@ title: "Day {nn} — {title}"
 day: {n}
 course: {course}
 question: "{question}"
+ai_mode: WRITE_AI_MODE
 ---
 
 # Day {nn} — {title}

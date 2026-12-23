@@ -50,6 +50,8 @@ A full term inside a working organization — an engineering firm, a lab, a stud
 
 This is not a subject course, and the page does not pretend to be the teacher. The fifteen days prepare you to walk in well (Days 1 to 4: what an apprentice adds, who has to say yes, what the agreement must say), then hand you one field-journal prompt a week for eight weeks while you are in the building, then make you ask for the mentor's evaluation and write the report. Each day still gives you one thing to experience — Franklin arriving in Philadelphia with three rolls, the apprentice's angel in Verrocchio's painting, Leonardo's list of people to ask, Orville's thirty-two-word telegram — and one question to carry into the work.
 
+The placement is a partner brief, not a résumé line. Use the [partner brief](partner-brief.html) and the [public-artifact brief](public-artifact.html). A local lab, nonprofit, hardware shop, or SDIT archive project can be the partner. An external reviewer reads the work beside the mentor.
+
 Semester 6 is lighter on purpose. This is why. The course ends the way every SDIT course ends: in a made thing — here, three of them, assessed together, and the report defended out loud.
 
 ## The Two Registers
@@ -108,7 +110,8 @@ Three things, assessed together: the **mentor evaluation** — a one-page form o
 
 ## How You're Assessed
 
-- **The placement agreement**, signed by student, mentor, and adviser before Week 1. No agreement, no placement.
+- **The partner brief and the placement agreement**, signed by student, mentor, and adviser before Week 1. No agreement, no placement.
+- **The four pillars:** the report defense, the dated field journal, the unaided section as a Mode 0 checkpoint, and a log of any AI used on the machine-assisted sections.
 - **The weekly field journal** — eight entries, under a page each, written the week they happened, read by the adviser at two check-ins (Weeks 5 and 10).
 - **The mentor evaluation**, on the five outcomes, read beside the work, never alone.
 - **The portfolio of field work**, confirmed by the mentor.
@@ -200,7 +203,7 @@ Publishes Monday, 11 September 2028.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

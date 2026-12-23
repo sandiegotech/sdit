@@ -5,11 +5,12 @@ day: 1
 standard: 1
 question: "Find one thing that's changing — your speed, the light, the tide, your mood — and ask: changing how fast, right now?"
 course: MATH 110 — Calculus I
+ai_mode: mode-0
 ---
 
 # Day 01 — Zoom In Until It's Straight
 
-Ten minutes. One video, one trick, one question. No equations today.
+Ten minutes. One video, one trick, one question. No equations today. Mode 0: hands only.
 
 ---
 

@@ -29,7 +29,11 @@ Twice, tools closed, on paper. **Day 8:** draw a full adder from gates, add two 
 
 **Day 15:** the CPU and Computer chips built from your own parts, your program running on them, the account written, the demonstration given.
 
-**How the AI tools are used:** open from Day 2. The assistant may draft HDL, explain a failing test line, or propose a program. The rule of the course is that the test script, not the assistant, says whether a chip works — and every day the assistant drafts something, you must make it fail on a case you chose before you trust it. Days 3, 6, and 11 ask you to find the assistant's wrong chip; Day 12 asks what the assistant is, in terms of the layers you built. **How the human is examined unaided:** Days 8 and 14, as above, plus the standing rule: any chip in your computer may be explained from the chips below it, on request.
+**How the AI tools are used:** open from Day 2. The assistant may draft HDL, explain a failing test line, or propose a program. The rule of the course is that the test script, not the assistant, says whether a chip works — and every day the assistant drafts something, you must make it fail on a case you chose before you trust it. Days 3, 6, and 11 are debugging labs: find the assistant's wrong chip, including a subtly broken draft, and show the failing test. Day 12 asks what the assistant is, in terms of the layers you built. **How the human is examined unaided:** Days 8 and 14, Mode 0, as above, plus the standing rule: any chip in your computer may be explained from the chips below it, on request.
+
+**AI modes.** Days 8 and 14 are Mode 0. Days that ask you to check an explanation against the chip are Mode 1. Days that allow drafted HDL, with the test script as judge, are Mode 2.
+
+**The four pillars.** Day 15 is the oral defense, chip by chip. The test history is the dated process log. Days 8 and 14 are the Mode 0 checkpoints. The record of drafted chips and failing tests is the AI-use log.
 
 ## The fifteen days
 

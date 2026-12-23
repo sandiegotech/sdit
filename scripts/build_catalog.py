@@ -68,7 +68,8 @@ def build_catalog() -> dict:
             })
         courses[dir_name] = {
             "code": c.get("code", dir_name),
-            "name": c.get("display") or c.get("name") or c.get("code", dir_name),
+            "name": c.get("name") or c.get("code", dir_name),
+            "units": c.get("units"),
             "thread": c.get("thread", ""),
             "semester": c.get("semester"),
             "status": c.get("status", ""),

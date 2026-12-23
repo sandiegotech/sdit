@@ -81,6 +81,7 @@ downloads/         Generated PDFs (degree map, the Nine Laws)
 assets/            Styles (site.css, charter design system) and JavaScript
 partials/          Shared masthead header and colophon footer (loaded dynamically)
 scripts/           Build & scaffold scripts (build_site.py, scaffold_catalog.py, validate.py)
+docs/              Curriculum sources and rationale (SOURCES.md)
 serve.py           Local development server with student response saving
 ```
 
@@ -149,10 +150,14 @@ Open an issue or start a discussion on GitHub.
 
 ## Rights
 
-The curriculum — courses, knowledge files, and everything written — is
+The curriculum — courses, knowledge files, diagrams, and everything written — is
 CC BY-NC 4.0: free to read, share, teach from, and adapt with credit to the
 San Diego Institute of Technology; commercial use reserved to the Institute.
+CC BY-NC 4.0 does not license the SDIT name, logo, or certificates.
 The scripts and the account worker are MIT. See [LICENSE.md](LICENSE.md).
+Lesson authors follow [AUTHORING.md](AUTHORING.md), including AI modes, the
+four-pillar assessment, and Global English. The evidence base is in
+[docs/SOURCES.md](docs/SOURCES.md).
 
 
 ---

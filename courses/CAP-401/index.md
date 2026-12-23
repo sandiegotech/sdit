@@ -60,6 +60,8 @@ This is not a subject course. Nothing here is taught. The fifteen days are fifte
 
 The course ends the way every SDIT course ends: in a made thing — an accepted proposal, and the first working piece of the thing itself, shown to peers and adviser in Week 14.
 
+Where the work has a partner, fill the [partner brief](partner-brief.html). Every form also fills the [public-artifact brief](public-artifact.html): what a stranger can see, run, or read without you in the room.
+
 ## The Two Registers
 
 - **Catalog register:** Capstone I — proposal and scoping of an original work; execution begins under faculty advising.
@@ -125,6 +127,7 @@ An **accepted capstone proposal** — one page naming the form, the claim or nee
 - **The delegation log** — what machine intelligence did, what you checked, what it got wrong.
 - **The midterm state of the work**, one page, unaided, followed by the adviser's cut-or-keep review.
 - **The first working piece**, demonstrated to peers and adviser in Week 14, with written feedback kept in the record.
+- **The four pillars:** the oral scoping conversation, the dated record, the unaided proposal page, and the delegation log.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->
@@ -213,7 +216,7 @@ Publishes Monday, 25 December 2028.
 
 <!-- sdit:policies:begin -->
 - **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work).

@@ -48,6 +48,8 @@ Day 7, Week 7: the proposal's one page is written in one sitting with the tools 
 | 14 | The piece, shown | The first working piece demonstrated to peers and adviser; written feedback kept. |
 | 15 | The handoff to spring | The plan for CAP 402 revised; the three texts the work will be argued against in HUM 402 named; the break's work scheduled. |
 
+**The partner and the public artifact.** A thesis, a system, or a venture is stronger when someone outside the Institute needs it or will review it. The partner brief names that person or organization. The public-artifact brief names what will be shown: the chapter, the running system, or the venture's first user. Confidential work still produces a public account of method and limits.
+
 **The learner alone online.** You have no adviser assigned and no section to meet. Run the capstone as a self-set work with a found examiner. The forms are the same three; pick one and hold yourself to its definition of "exists." Find an adviser by Week 4: one person with a body of work in your form's field who will read a page a week — a former teacher, someone from a meetup or a forum who has done the thing, a working professional who answers email. Pay them if you can; most will do it for the page. Find your second reader by Week 7. Write the proposal, send it, and have the scoping conversation on a call. Record it. Keep the calendar: the defense date is a real date on a real calendar, and CAP 402 explains how the examiners are found and the defense is held. The unaided pages are written on paper or in a plain editor with the network off, and you say so on them. The standard is the same: a page that is accepted, a piece that exists.
 
 ## The fifteen days

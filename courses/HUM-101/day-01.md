@@ -5,11 +5,12 @@ day: 1
 standard: 1
 question: "What's the Siren in your life — and what would tying yourself to the mast look like?"
 course: HUM 101 — The Ancient World
+ai_mode: mode-0
 ---
 
 # Day 01 — The Oldest Story Is About You
 
-Ten minutes. One painted cup, eight lines of poetry, one question.
+Ten minutes. One painted cup, eight lines of poetry, one question. Mode 0: hands only.
 
 ## Look
 

@@ -95,7 +95,7 @@ def _data(course):
 def _day(n: int, question: str = "Why?", marker: bool = True, bold: bool = True) -> str:
     """A minimal day held to the core rules only (standard: 1)."""
     asked = f"**{question}**" if bold else question
-    return (f'---\nid: x\ntitle: "Day {n:02d} — T"\nday: {n}\ncourse: X 101 — Thing\nstandard: 1\nquestion: "{question}"\n---\n\n'
+    return (f'---\nid: x\ntitle: "Day {n:02d} — T"\nday: {n}\ncourse: X 101 — Thing\nstandard: 1\nquestion: "{question}"\nai_mode: mode-0\n---\n\n'
             f"# Day {n:02d} — T\n\ndek\n\n"
             f"## Carry the question\n\n{asked}\n\n" + ("<!-- sdit:answer -->\n\n" if marker else "")
             + f"That's it. **Day {n} is done.**\n")
@@ -240,7 +240,8 @@ def test_day_must_ask_its_question_and_keep_the_answer():
     c = _course(status="day1")
     for text, expect in ((_day(1, marker=False), "has no answer field"),
                          (_day(1, bold=False), "does not ask its front-matter question"),
-                         (_day(1).replace('question: "Why?"\n', ""), "has no `question`")):
+                         (_day(1).replace('question: "Why?"\n', ""), "has no `question`"),
+                         (_day(1).replace("ai_mode: mode-0\n", ""), "has no `ai_mode`")):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             _write_course(root, c, 1)
@@ -321,6 +322,7 @@ title: "Day 02 — T"
 day: 2
 course: X 101 — Thing
 question: "Why?"
+ai_mode: mode-0
 ---
 
 # Day 02 — T
@@ -404,5 +406,6 @@ def test_a_fresh_scaffold_cannot_publish():
     import scaffold_day
     text = scaffold_day.TEMPLATE.format(id="x", nn="02", n=2, course="X 101", title="T",
                                         question="Why?", thing="", idea="", doors="")
+    assert "WRITE_AI_MODE" in text
     errs = _v2_errors(text)
     assert any("scaffold placeholder" in e for e in errs), errs

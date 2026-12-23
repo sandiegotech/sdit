@@ -5,11 +5,12 @@ day: 1
 standard: 1
 question: "Watch one thing move — anything — and ask: what is pushing it, and what is slowing it down?"
 course: PHYS 110 — Mechanics
+ai_mode: mode-0
 ---
 
 # Day 01 — The Wave Is a Lecture
 
-Ten minutes. One woodblock print, one physicist with a flower, one question.
+Ten minutes. One woodblock print, one physicist with a flower, one question. Mode 0: hands only.
 
 ---
 

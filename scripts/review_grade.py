@@ -121,7 +121,10 @@ def course_information(course: dict, block: dict) -> str:
     out += ["", "**Required materials**", ""]
     cost = 0
     for m in mats:
-        bits = [f"*{m.get('title', '')}*"]
+        title = str(m.get("title", ""))
+        url = str(m.get("url") or "").strip()
+        title_md = f"[*{title}*]({url})" if url else f"*{title}*"
+        bits = [title_md]
         if m.get("author"):
             bits.append(str(m["author"]))
         line = ", ".join(bits)
@@ -131,6 +134,13 @@ def course_information(course: dict, block: dict) -> str:
         price = m.get("cost") or 0
         cost += price if isinstance(price, (int, float)) else 0
         tail = access if not price else f"{access}, about ${price}"
+        local = str(m.get("local_url") or "").strip()
+        if local:
+            tail += f"; [local copy]({local})"
+        if m.get("license"):
+            tail += f"; {m['license']}"
+        if m.get("source"):
+            tail += f"; {m['source']}"
         if m.get("note"):
             note = str(m["note"]).strip().rstrip(".")
             if len(note) > 1 and note[0].isupper() and note[1].islower():
@@ -154,7 +164,7 @@ def weights_table(block: dict) -> str:
 
 
 POLICY_LINES = """- **Attendance and participation.** See [attendance](/curriculum/policies.html#attendance).
-- **AI use.** Tools are open in every course, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
+- **AI use.** Every assignment names Mode 0, Mode 1, or Mode 2. Tools stay open where the mode allows, and the human is examined unaided. See [the AI policy](/curriculum/policies.html#ai).
 - **Academic integrity.** See [academic integrity](/curriculum/policies.html#integrity).
 - **Accommodations.** See [accommodations](/curriculum/policies.html#accommodations).
 - **Late work.** See [late work](/curriculum/policies.html#late-work)."""
@@ -302,8 +312,18 @@ BREADTH = [
     ("Quantitative reasoning", ["MATH 110", "MATH 120", "MATH 210", "MATH 220"], "Calculus, linear algebra, and probability and statistics, each taught physical before formal."),
     ("Natural science with laboratory", ["PHYS 110", "PHYS 120"], "Mechanics and waves, with laboratory work on the sand, in the water, and at the bench."),
     ("Arts and humanities", ["HUM 101", "HUM 102", "HUM 201", "HUM 202", "HUM 301", "HUM 302", "HUM 401", "HUM 402"], "The Canon, every semester: text, film, and album as one conversation."),
-    ("Social and behavioral sciences", ["HUM 201", "RHET 210", "SIG 301"], "Political and economic philosophy, epistemics and propaganda, and the sociology of scenes. Thin by conventional standards; stated here rather than stretched."),
-    ("Computation", ["CS 110", "CS 120", "CS 210", "CS 220"], "Programming, machine organization, algorithms, and machine learning."),
+    ("Social and behavioral sciences", ["HUM 201", "RHET 210", "SIG 301"], "Political and economic philosophy, epistemics and propaganda, and the sociology of scenes. About 7 units. The 44-course plan stays as it is. A dedicated social or behavioral science course is planned for a future catalog revision, before BPPE provisional approval."),
+    ("Computation", ["CS 110", "CS 120", "CS 210", "CS 220"], "Programming, machine organization, algorithms, and machine learning. Computation supports the major; it is listed here and is not counted inside the 52-unit general-education set."),
+]
+
+# The designated general-education set: 52 units. BPPE 5 CCR §71850(a) requires
+# at least 25 percent of a bachelor's degree, 30 units of 120, in general education.
+GE_SET = [
+    ("Arts and humanities — the Canon", ["HUM 101", "HUM 102", "HUM 201", "HUM 202", "HUM 301", "HUM 302", "HUM 401", "HUM 402"]),
+    ("Mathematics", ["MATH 110", "MATH 120", "MATH 210", "MATH 220"]),
+    ("Natural science — physics", ["PHYS 110", "PHYS 120"]),
+    ("Rhetoric", ["RHET 110", "RHET 210"]),
+    ("Culture and Signal", ["SIG 101", "SIG 201", "SIG 301", "SIG 401"]),
 ]
 
 
@@ -314,13 +334,34 @@ def page_breadth(rows) -> str:
         u = sum(units.get(c, 0) for c in codes)
         listed = ", ".join(f'<a href="/courses/{code_to_dir(c)}/index.html">{_e(c)}</a>' for c in codes) or "—"
         out.append(f"<tr><th>{_e(area)}</th><td>{listed}</td><td>{u}</td><td>{_e(note)}</td></tr>")
-    inner = ('          <p>The Foundation set against the breadth areas general education is conventionally measured by. '
-             'A course can serve more than one area; units are counted once per area, so the column does not sum to the degree.</p>\n'
+    ge_rows, ge_total = [], 0
+    for area, codes in GE_SET:
+        u = sum(units.get(c, 0) for c in codes)
+        ge_total += u
+        listed = ", ".join(f'<a href="/courses/{code_to_dir(c)}/index.html">{_e(c)}</a>' for c in codes)
+        ge_rows.append(f"<tr><th>{_e(area)}</th><td>{listed}</td><td>{u}</td></tr>")
+    ge_rows.append(f"<tr><th>General-education set</th><td>Canon, mathematics, physics, rhetoric, and Signal</td><td>{ge_total}</td></tr>")
+    oral = sum(1 for _, b in rows if (b.get("core_competencies") or {}).get("oral-communication"))
+    info = sum(1 for _, b in rows if (b.get("core_competencies") or {}).get("information-literacy"))
+    inner = ('          <p>SDIT designates a 52-unit general-education set: the Canon, mathematics, physics, rhetoric, and Culture and Signal. '
+             'BPPE 5 CCR §71850(a) requires at least 25 percent of a bachelor\'s degree — 30 of 120 semester units — in general education, '
+             'and requires the institution to name the subject-area distribution. This set is 52 units, above that minimum.</p>\n'
+             '          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>Subject area</th><th>Courses</th><th>Units</th></tr></thead>'
+             f'<tbody>{"".join(ge_rows)}</tbody></table></div>\n'
+             '          <p>The Foundation set against the breadth areas general education is conventionally measured by. '
+             'A course can serve more than one area; units are counted once per area, so the column does not sum to the degree. '
+             'HUM 201 is counted in the Canon set and also serves social and behavioral sciences.</p>\n'
              '          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>Area</th><th>Courses</th><th>Units</th><th>How</th></tr></thead>'
-             f'<tbody>{"".join(out)}</tbody></table></div>')
+             f'<tbody>{"".join(out)}</tbody></table></div>\n'
+             f'          <p><strong>Oral communication.</strong> Assessed in {oral} courses, and in the defense or oral examination that closes every made thing. '
+             'There is no standalone speech course. CAP 402\'s public defense is the graduation-level assessment. See the <a href="/curriculum/assessment.html">assessment plan</a>.</p>\n'
+             f'          <p><strong>Information literacy.</strong> Assessed in {info} courses, including RHET 210 and HUM 402. Students find, judge, and cite sources, and the capstone requires a precedent survey a stranger can check.</p>\n'
+             '          <p><strong>Library and research resources.</strong> Degree work requires research that uses a library and other learning resources (BPPE 5 CCR §71710(a)(4); library resources, §71740). '
+             'Required readings are open, library-held, or provided. Learners use public-library copies, Project Gutenberg, Lectio editions, and the course pages themselves. '
+             'The Institute does not yet operate a campus library. Before degree enrollment, it will publish the library arrangement, including access to a professional librarian or information specialist where the collection is not its own.</p>')
     return _shell("General Education", "For Reviewers", "General <em>education</em>.",
-                  "the Foundation against the conventional breadth areas",
-                  "How the shared Foundation covers the conventional general-education breadth areas, with units per area and where it is thin.",
+                  "52 units · Canon, mathematics, physics, rhetoric, Signal",
+                  "SDIT's 52-unit general-education set, the BPPE 30-unit minimum, and the breadth areas where coverage is thin.",
                   _section("Breadth", "Units by area", inner))
 
 
@@ -332,6 +373,8 @@ def page_requirements(rows) -> str:
     table = "".join(f"<tr><th>{_e(k)}</th><td>{v}</td></tr>" for k, v in t)
     facts = [
         f"Lower division: {u['lower']} units. Upper division: {u['upper']} units (the minimum is 40).",
+        "The 4-unit Open Studio elective is upper-division. It is taken in Year 4 from the rotating practitioner-taught slate. It is not a numbered course in the 44-course catalog.",
+        "General education: 52 units in the Canon, mathematics, physics, rhetoric, and Signal. BPPE 5 CCR §71850(a) requires at least 30 units. See the general-education page.",
         "Concentration declared at the end of Year 2 (the Declaration): Media, Design, or Engineering.",
         "Field Term (FLD 301), one placed term in Year 3, 4 units.",
         "Capstone (CAP 401–402), a defended original work in Year 4, 4 units across two semesters.",
@@ -353,7 +396,7 @@ POLICIES_HTML = [
     ("credit-hour", "The Credit Hour", """<p>One semester unit is about 45 hours of a student's work over a 15-week term: one hour of instruction and two of preparation each week, or the equivalent in laboratory, studio, or placement hours. Every course page states its hours by week. The fifteen ten-minute days published for each course are its open spine, not the course; the rest of the hours are the reading behind the doors, the seminar or laboratory, the making, and the writing.</p>"""),
     ("grading", "Grading", """<p>Letter grades A, B, C, D, and F, with plus and minus from A− to D−, on a 4.0 scale (A 4.0, A− 3.7, B+ 3.3, B 3.0, B− 2.7, C+ 2.3, C 2.0, C− 1.7, D+ 1.3, D 1.0, D− 0.7, F 0). Each course page lists its graded components and their weights. Transcripts require grades; the portfolio is the primary artifact, and it is what the annual gate reads.</p>"""),
     ("attendance", "Attendance and Participation", """<p>Seminars, laboratories, and studios meet in person; attendance is expected and counts where a course weights participation. A learner taking the open curriculum alone has no attendance requirement and earns no credit until the Institute is authorized to award it.</p>"""),
-    ("ai", "AI Use", """<p>AI-native, not AI-dependent. Tools are open in every course and studied as a medium: what was delegated, how it was checked, and why the judgment calls were the student's. And every course examines the human unaided, in writing, mathematics, or code, because the Institute certifies the human and must observe the human without the tools.</p>"""),
+    ("ai", "AI Use", """<p>AI-native, not AI-dependent. Every exercise names one mode. <strong>Mode 0</strong> is hands-only: no AI. <strong>Mode 1</strong> lets AI question, explain, or critique; it may not write the submitted work. <strong>Mode 2</strong> allows full tools, with disclosure, and grades specification, verification, and the defense of every decision. Tools are studied as a medium: what was delegated, how it was checked, and why the judgment calls were the student's. Every course also examines the human unaided, because the Institute certifies the human and must observe the human without the tools. The four pillars that hold this in place are the oral defense, the dated process log, at least two Mode 0 checkpoints each semester, and the AI-use log. See the <a href="/curriculum/rubrics.html#ai-resistant-assessment">four-pillar assessment rubric</a>.</p>"""),
     ("unassisted", "Unassisted Examinations", """<p>Every course names its unassisted examination on its page: when, how long, and what. They are sat with every tool closed and graded against the <a href="/curriculum/rubrics.html#unassisted-examination">unassisted examination rubric</a>.</p>"""),
     ("integrity", "Academic Integrity", """<p>Work submitted as a student's own is their own; sources are named, and machine assistance is disclosed in the account the course asks for. Presenting another's work, or a machine's, as unassisted work is a violation. A first violation is addressed by the instructor and recorded; a second goes to the academic standards committee.</p>"""),
     ("accommodations", "Accommodations", """<p>Students with a documented disability receive reasonable accommodations in every course, including the unassisted examinations, arranged before the term begins. The open curriculum is readable without an account, and its pages are built to work with assistive technology.</p>"""),
@@ -391,7 +434,7 @@ def page_assessment(rows) -> str:
               f'<tbody>{oc}</tbody></table></div>\n'
               '          <div class="evidence-table-wrap"><table class="evidence-table"><thead><tr><th>Core competency</th><th>Assessed in</th><th>Mastery assessed in</th></tr></thead>'
               f'<tbody>{cc}</tbody></table></div>')
-    inner2 = ('          <p>Every made thing is judged against a published rubric, and every course sits an unassisted examination against its own. Levels run beginning, developing, proficient, mastered.</p>\n'
+    inner2 = ('          <p>Every made thing is judged against a published rubric, and every course sits an unassisted examination against its own. Every course also uses the four-pillar assessment: oral defense, dated process log, Mode 0 checkpoints, and AI-use log. Levels run beginning, developing, proficient, mastered.</p>\n'
               f'          <ul>{rubs}</ul>')
     inner3 = ('          <p>The portfolio is the primary evidence. At each annual gate the faculty read every student\'s portfolio against the five outcomes and record a level for each. Each year the levels are aggregated by outcome and by course; a course whose students fall short on an outcome it claims is revised before the next year, and the revision is recorded with the reason. This is the program-review loop, and it is the same loop the gates run for each student.</p>')
     body = (_section("Where It Is Assessed", "Outcomes and competencies", inner1)

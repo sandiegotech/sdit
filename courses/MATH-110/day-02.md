@@ -4,11 +4,12 @@ title: "Day 02 — Right Now Is Two Frames Apart"
 day: 2
 course: MATH 110 — Calculus I
 question: "Watch anything move and ask: how close would two photographs have to be before I could call it “now”?"
+ai_mode: mode-0
 ---
 
 # Day 02 — Right Now Is Two Frames Apart
 
-Ten minutes on the page. Twelve photographs of a horse, one word taken apart, one question.
+Ten minutes on the page. Twelve photographs of a horse, one word taken apart, one question. Mode 0: hands only.
 
 ---
 

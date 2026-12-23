@@ -57,7 +57,7 @@ threads:
   - { id: workshop,      name: The Workshop (Bottega),             units: 16, structure: "2 units/semester x 8", method: "Every semester on a project team that ships; external clients from Year 2; portfolio review + public exhibition" }
   - { id: depth,         name: Concentration Depth,                units: 16, structure: "Four 4-unit depth studios in the declared concentration, Years 3-4" }
   - { id: crossing,      name: The Crossing,                       units: 4,  structure: "One depth studio from outside the declared concentration — required of everyone" }
-  - { id: open-studio,   name: Open Studio Elective,               units: 4,  structure: "One course from the rotating practitioner-taught slate, Year 4", method: "Visiting Masters, Language & Abroad, Deep Cuts, Cross-Concentration; how the curriculum absorbs the new without rewriting the core" }
+  - { id: open-studio,   name: Open Studio Elective,               units: 4,  structure: "One upper-division course from the rotating practitioner-taught slate, Year 4; not a numbered course in the 44-course catalog", method: "Visiting Masters, Language & Abroad, Deep Cuts, Cross-Concentration; how the curriculum absorbs the new without rewriting the core" }
   - { id: field-term,    name: Field Term,                         units: 4,  structure: "FLD 301 — one placed term, Year 3, embedded in a partner organization" }
   - { id: capstone,      name: Thesis / Venture Capstone,          units: 4,  structure: "CAP 401-402, Year 4; defended original work: research thesis, an engineered system that works, or a venture that exists" }
 

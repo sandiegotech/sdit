@@ -11,6 +11,8 @@ checked course by course:
   - the course directory and its index.md exist
   - published days are contiguous from day 1 and never exceed days_planned
   - each day file's front-matter `day:` matches its filename
+  - each day file names `ai_mode` as mode-0, mode-1, or mode-2
+  - assets/catalog.json matches the generator (day files, registry, release gate)
   - status agrees with the files on disk:
         planned / syllabus  -> no day files
         building            -> no day files (being written, none published)
@@ -64,7 +66,8 @@ QUESTION_SECTIONS = ("Carry the question", "Now make something")   # the latter:
 CURIOUS = "If you're still curious"
 MIN_WORDS, MAX_WORDS = 200, 550     # measured on the published days (273-315)
 BANNED = re.compile(r"\b(revolutionary|disruptive|game-changing|incredible|amazing|unlock\w*|delve\w*|dive into|journey)\b", re.I)
-PLACEHOLDERS = ("DEK:", "WRITE THE", "IMAGE-URL", "Title goes here", "The question goes here", "Why it matters today, in a paragraph", "The idea, plainly")
+PLACEHOLDERS = ("DEK:", "WRITE THE", "WRITE_AI_MODE", "IMAGE-URL", "Title goes here", "The question goes here", "Why it matters today, in a paragraph", "The idea, plainly")
+AI_MODES = {"mode-0", "mode-1", "mode-2"}
 
 
 def _h2s(body: str) -> list[str]:
@@ -95,6 +98,9 @@ def validate_day_text(meta: dict, body: str, n: int, course_dir: str) -> list[st
     for k in ("id", "course"):
         if not meta.get(k):
             out.append(f"has no `{k}` in its front matter")
+    mode = str(meta.get("ai_mode") or "").strip()
+    if mode not in AI_MODES:
+        out.append("has no `ai_mode` in its front matter (want mode-0, mode-1, or mode-2)")
     if not re.search(rf"\*\*Day {n} is done\.?\*\*", body):
         out.append(f"has no done line (\"That's it. **Day {n} is done.**\")")
     for ph in PLACEHOLDERS:
@@ -392,6 +398,12 @@ def validate_syllabi(courses: list, courses_root: Path, errors: list, rubric_ids
                 err(f"material {m['title']!r} needs a cost (0 when open, library, or provided)")
             elif m.get("access") in ("open", "library", "provided") and cost:
                 err(f"material {m['title']!r} is {m.get('access')} but costs {cost}")
+            for key in ("url", "local_url"):
+                val = m.get(key)
+                if val is None or val == "":
+                    continue
+                if not isinstance(val, str) or not (val.startswith("https://") or val.startswith("http://") or val.startswith("/")):
+                    err(f"material {m['title']!r} has invalid `{key}` {val!r}")
 
         rows = b.get("assessment") or []
         try:
@@ -510,11 +522,33 @@ def validate_calendar(errors, data: dict | None = None):
         errors.append("calendar.yaml: every semester has 15 weeks (days_planned is 15 everywhere)")
 
 
+def validate_browser_catalog(errors: list[str]) -> None:
+    """assets/catalog.json is generated. It must match the day files, the
+    registry, and the release gate, or the signed-in course mode lies."""
+    import json
+    import build_catalog
+
+    path = ROOT / "assets" / "catalog.json"
+    if not path.exists():
+        errors.append("assets/catalog.json is missing (run scripts/build_site.py --out .)")
+        return
+    try:
+        actual = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        errors.append(f"assets/catalog.json is not valid JSON: {e}")
+        return
+    expected = build_catalog.build_catalog()
+    if actual != expected:
+        errors.append("assets/catalog.json is out of date with the day files, the registry, "
+                      "or the release gate (run scripts/build_site.py --out .)")
+
+
 def main() -> int:
     errors: list[str] = []
     validate_yaml_files(errors)
     validate_calendar(errors)
     validate_catalog(errors)
+    validate_browser_catalog(errors)
     # The Studio Fundamentals: each taught by name on a Year 1 or 2 day whose
     # arc still carries it (knowledge/fundamentals.yaml).
     import fundamentals
