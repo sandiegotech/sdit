@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="How the K-12 beta is prepared for translation, right-to-left layout, and offline Kiwix or Kolibri export." />
+  <title>Languages and offline · K–12 beta — SDIT</title>
+  <link rel="stylesheet" href="/beta/k12/k12.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="beta-banner">Private Beta · Unlisted Preview</p>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="wordmark">
+        <a href="/beta/k12/"><img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="42" height="42" /></a>
+        <span><a href="/beta/k12/">San Diego Institute of Technology</a>
+        <details class="program-menu">
+          <summary aria-label="Choose program"><span>K–12 preview</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+          <div class="program-panel">
+            <span aria-current="page">K–12 preview</span>
+            <a href="https://learn.sandiegotech.org/">BA in Technology ↗</a>
+            <a href="https://sandiegotech.org/">SDIT home ↗</a>
+          </div>
+        </details>
+        </span>
+      </div>
+      <nav class="toc" aria-label="K-12 beta">
+        <a href="/beta/k12/">Overview</a>
+        <a href="/beta/k12/grades/k/">Years</a>
+        <a href="/beta/k12/lessons/">Lessons</a>
+        <a href="/beta/k12/schema/">Schema</a>
+        <a href="/beta/k12/languages/" aria-current="page">Languages</a>
+      </nav>
+      <details class="lang-menu">
+        <summary aria-label="Choose language"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c1.8 1.8 2.7 3.9 2.7 6.2S9.8 12.4 8 14.2C6.2 12.4 5.3 10.3 5.3 8S6.2 3.6 8 1.8z"/></svg><span>EN</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="lang-panel">
+          <a href="/beta/k12/languages/" lang="en" aria-current="page">English</a>
+          <a href="/beta/k12/ar/" lang="ar">العربية</a>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <p class="eyebrow">K–12 preview</p>
+    <h1>Built so another language can take the same page</h1>
+    <p class="lede">English is the source locale. Arabic is the first translation pilot. Open the Arabic overview or the Arabic K–2 lesson to test right-to-left rendering now.</p>
+    <p><a href="/beta/k12/ar/" lang="ar">العربية · نظرة عامة</a> · <a href="/beta/k12/ar/lessons/k2-exact-instructions.html" lang="ar">درس التعليمات الدقيقة</a></p>
+
+    <h2>What is already in place</h2>
+    <ul>
+      <li>CSS logical properties: <code>margin-inline</code>, <code>padding-inline</code>, <code>text-align: start</code>, <code>inset-inline-start</code>.</li>
+      <li>Pages declare <code>lang="en"</code> and <code>dir="ltr"</code>. A translated page sets <code>lang</code> and <code>dir="rtl"</code> for Arabic, Hebrew, Urdu, or Persian.</li>
+      <li>English pages use the Institute’s IBM Plex and EB Garamond files. Arabic pages use Noto Naskh Arabic, then Noto Sans Arabic and system Arabic fonts.</li>
+      <li>Each lesson page is a small HTML file plus one shared stylesheet. No framework script is required.</li>
+      <li>Diagrams on the lesson pages use numbered marks. Captions live in text.</li>
+    </ul>
+
+    <h2>Arabic RTL check</h2>
+    <p>The Arabic preview sets <code>lang="ar"</code> and <code>dir="rtl"</code>. Navigation, lists, tables, and the gold callout rule should mirror. Use the language switch in the masthead to move between English and Arabic.</p>
+    <div class="callout" dir="rtl" lang="ar">
+      <p>هذه معاينة عربية حقيقية للاتجاه من اليمين إلى اليسار. الخط المعتمد هو Noto Naskh Arabic ثم خطوط النظام العربية.</p>
+    </div>
+
+    <h2>Files a translation workflow reads</h2>
+    <ul>
+      <li><a href="/beta/k12/curriculum/glossary.yaml">glossary.yaml</a> — starter canonical terms</li>
+      <li><a href="/beta/k12/curriculum/locales/README.md">locales/README.md</a> — Weblate or Crowdin, then Kiwix and Kolibri</li>
+      <li>English sources under <code>/beta/k12/curriculum/en/</code></li>
+    </ul>
+
+    <h2>Offline path</h2>
+    <p>These pages are static HTML. A later job can print each lesson and pack one language plus one grade band into a Kiwix <code>.zim</code> file or a Kolibri channel. The 9–12 lesson includes a printed AI claim card so the audit still works with no model and no network.</p>
+    <p><a href="/beta/k12/">Back to the overview</a></p>
+  </main>
+  <footer class="colophon">
+    <p>Free open courseware. Not a K–12 school. No credit, transcripts, or diplomas.</p>
+    <p>CC BY-NC 4.0. Non-commercial sharing and translation are welcome. The SDIT name, logo, and certificates are reserved.</p>
+    <p>Static pages: no scripts, forms, accounts, or tracking. Keyboard skip link and visible focus.</p>
+  </footer>
+</body>
+</html>

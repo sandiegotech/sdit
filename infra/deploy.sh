@@ -71,7 +71,8 @@ UNKNOWN=$(cd "$SITE_ROOT" && find . -name index.html \
   | grep -v '^index\.html$' \
   | grep -vE '^(courses|curriculum|begin|portfolio|notebook|programs/Bachelor-Liberal-Arts)$' \
   | grep -vE '^courses/[A-Z]+-[0-9]+$' \
-  | grep -vE '^gates/semester-[1-8]$' || true)
+  | grep -vE '^gates/semester-[1-8]$' \
+  | grep -vE '^beta/k12(/(languages|lessons|schema|bridge|grades(/(k|grade-0[1-9]|grade-1[0-2]))?|ar(/(lessons|bridge|grades(/(k|grade-0[1-9]|grade-1[0-2]))?))?))?$' || true)
 
 if [ -n "$UNKNOWN" ]; then
   echo "error: directories unknown to the edge function in template.yaml:" >&2

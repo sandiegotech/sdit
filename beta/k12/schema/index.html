@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="YAML front matter schema and author template for translatable SDIT K-12 lessons." />
+  <title>Lesson schema · K–12 beta — SDIT</title>
+  <link rel="stylesheet" href="/beta/k12/k12.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="beta-banner">Private Beta · Unlisted Preview</p>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="wordmark">
+        <a href="/beta/k12/"><img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="42" height="42" /></a>
+        <span><a href="/beta/k12/">San Diego Institute of Technology</a>
+        <details class="program-menu">
+          <summary aria-label="Choose program"><span>K–12 preview</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+          <div class="program-panel">
+            <span aria-current="page">K–12 preview</span>
+            <a href="https://learn.sandiegotech.org/">BA in Technology ↗</a>
+            <a href="https://sandiegotech.org/">SDIT home ↗</a>
+          </div>
+        </details>
+        </span>
+      </div>
+      <nav class="toc" aria-label="K-12 beta">
+        <a href="/beta/k12/">Overview</a>
+        <a href="/beta/k12/grades/k/">Years</a>
+        <a href="/beta/k12/lessons/">Lessons</a>
+        <a href="/beta/k12/schema/" aria-current="page">Schema</a>
+        <a href="/beta/k12/languages/">Languages</a>
+      </nav>
+      <details class="lang-menu">
+        <summary aria-label="Choose language"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c1.8 1.8 2.7 3.9 2.7 6.2S9.8 12.4 8 14.2C6.2 12.4 5.3 10.3 5.3 8S6.2 3.6 8 1.8z"/></svg><span>EN</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="lang-panel">
+          <a href="/beta/k12/schema/" lang="en" aria-current="page">English</a>
+          <a href="/beta/k12/ar/" lang="ar">العربية</a>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <p class="eyebrow">K–12 preview</p>
+    <h1>Lesson schema and author template</h1>
+    <p class="lede">One lesson is one Markdown file with YAML front matter. Translators copy the file, change <code>locale</code>, and translate the prose. Keys, ids, units, and diagram numbers stay stable.</p>
+    <p>Machine-readable schema: <a href="/beta/k12/curriculum/schema.yaml">schema.yaml</a>. Blank lesson: <a href="/beta/k12/curriculum/template.md">template.md</a>. Source notes: <a href="/beta/k12/curriculum/README.md">curriculum/README.md</a>.</p>
+
+    <h2>Required front matter</h2>
+    <pre>id: "band-pillar-unit-lesson"
+title: "Short, idiom-free title"
+locale: "en"
+grade_band: "K-2"
+pillars: ["code-systems", "language-reasoning"]
+estimated_time_min: 45
+ai_mode: 0
+college_bridge: ["CS-110"]
+prerequisites: []
+tech_required: "none"
+materials_cost: "zero"
+license: "CC-BY-NC-4.0"
+made_thing: "What the learner finishes"
+translator_notes: "What a localizer may swap"</pre>
+
+    <h2>Required body sections</h2>
+    <ol>
+      <li>Learning goal</li>
+      <li>Materials</li>
+      <li>Warm-up</li>
+      <li>Core activity</li>
+      <li>Guided reflection</li>
+      <li>Mastery check</li>
+      <li>Facilitation guide</li>
+      <li>Localization notes</li>
+    </ol>
+
+    <h2>Authoring rules</h2>
+    <ul>
+      <li>Write Controlled Global English: short sentences, active voice, concrete verbs, no idioms.</li>
+      <li>Use SI units as the canonical measure: cm, m, g, s, °C.</li>
+      <li>Keep diagrams free of baked-in words. Use numbered callouts and captions in the Markdown.</li>
+      <li>Tag swappable examples: foods, instruments, names, coins, local message styles.</li>
+      <li>Set <code>ai_mode</code> to 0, 1, or 2 as defined on the overview.</li>
+      <li>Place the learner by the mastery check. Age is a hint.</li>
+    </ul>
+
+    <h2>Pillar keys</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Key</th><th>Pillar</th></tr></thead>
+      <tbody>
+        <tr><td><code>sense-measure</code></td><td>Sense &amp; Measure</td></tr>
+        <tr><td><code>language-reasoning</code></td><td>Language &amp; Reasoning</td></tr>
+        <tr><td><code>code-systems</code></td><td>Code &amp; Systems</td></tr>
+        <tr><td><code>matter-energy</code></td><td>Matter &amp; Energy</td></tr>
+        <tr><td><code>craft-civic</code></td><td>Craft &amp; Civic Stewardship</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p><a href="/beta/k12/curriculum/template.md">Open the author template</a></p>
+  </main>
+  <footer class="colophon">
+    <p>Free open courseware. Not a K–12 school. No credit, transcripts, or diplomas.</p>
+    <p>CC BY-NC 4.0. Non-commercial sharing and translation are welcome. The SDIT name, logo, and certificates are reserved.</p>
+    <p>Static pages: no scripts, forms, accounts, or tracking. Keyboard skip link and visible focus.</p>
+  </footer>
+</body>
+</html>

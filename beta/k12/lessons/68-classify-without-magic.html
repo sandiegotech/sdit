@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Grades 6-8 lesson: build a paper decision-tree classifier, score it on hidden test cards, and find how biased examples cause errors." />
+  <title>6–8 · Classify without magic · K–12 beta — SDIT</title>
+  <link rel="stylesheet" href="/beta/k12/k12.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="beta-banner">Private Beta · Unlisted Preview</p>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="wordmark">
+        <a href="/beta/k12/"><img class="masthead-crest" src="/assets/brand/sdit-shield-gold.svg" alt="" width="42" height="42" /></a>
+        <span><a href="/beta/k12/">San Diego Institute of Technology</a>
+        <details class="program-menu">
+          <summary aria-label="Choose program"><span>K–12 preview</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+          <div class="program-panel">
+            <span aria-current="page">K–12 preview</span>
+            <a href="https://learn.sandiegotech.org/">BA in Technology ↗</a>
+            <a href="https://sandiegotech.org/">SDIT home ↗</a>
+          </div>
+        </details>
+        </span>
+      </div>
+      <nav class="toc" aria-label="K-12 beta">
+        <a href="/beta/k12/">Overview</a>
+        <a href="/beta/k12/grades/k/">Years</a>
+        <a href="/beta/k12/lessons/" aria-current="page">Lessons</a>
+        <a href="/beta/k12/schema/">Schema</a>
+        <a href="/beta/k12/languages/">Languages</a>
+      </nav>
+      <details class="lang-menu">
+        <summary aria-label="Choose language"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.2"/><path d="M1.8 8h12.4M8 1.8c1.8 1.8 2.7 3.9 2.7 6.2S9.8 12.4 8 14.2C6.2 12.4 5.3 10.3 5.3 8S6.2 3.6 8 1.8z"/></svg><span>EN</span><svg viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></summary>
+        <div class="lang-panel">
+          <a href="/beta/k12/lessons/68-classify-without-magic.html" lang="en" aria-current="page">English</a>
+          <a href="/beta/k12/ar/" lang="ar">العربية</a>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="main">
+    <p class="eyebrow">K–12 preview</p>
+    <p class="meta">68-p3-u01-l01 · locale en · <a href="/beta/k12/curriculum/en/68/68-p3-u01-l01.md">Markdown source</a></p>
+    <h1>How a machine learns to classify, without magic</h1>
+    <ul class="tags">
+      <li>6–8</li>
+      <li>60 min</li>
+      <li>Mode 0 core</li>
+      <li>Mode 1 optional after the tree works</li>
+      <li>Bridge: CS-120, CS-220</li>
+    </ul>
+    <p>Pillars: Code &amp; Systems, Sense &amp; Measure, Craft &amp; Civic Stewardship.</p>
+
+    <h2>Learning goal</h2>
+    <p>The learner builds a hand-made decision tree from a small set of examples, scores it on cards that stayed hidden, and names how missing or one-sided examples cause errors.</p>
+    <p>Made thing: a 2-step decision tree, an accuracy score, and one adversarial card that fools the tree.</p>
+
+    <h2>Materials</h2>
+    <ul>
+      <li>Paper and a pen, or 16 small cards.</li>
+      <li>Optional: any browser that can run a short Python or JavaScript function.</li>
+    </ul>
+
+    <h2>Warm-up (10 minutes)</h2>
+    <p>Ask: “How does a phone flag a scam message or a cat photo? Does it understand the message, or does it measure patterns from examples?”</p>
+    <p>Define three terms in plain words:</p>
+    <ul>
+      <li><strong>Feature:</strong> a clue you can check, such as “contains a link.”</li>
+      <li><strong>Training data:</strong> the examples used to write the rules.</li>
+      <li><strong>Test data:</strong> new examples kept hidden until scoring.</li>
+    </ul>
+
+    <h2>Core activity (30 minutes)</h2>
+    <ol>
+      <li><strong>Create the dataset (10 minutes).</strong> Write 12 short message cards: 6 ordinary messages and 6 scam messages. Use features that a person can check: Does it contain “FREE” or “URGENT”? Does it contain a link? Does it use the reader’s real name? Is it longer than 15 words? Set 4 cards aside face down. That is the test set. Do not look at them while writing rules.</li>
+      <li><strong>Train the model (10 minutes).</strong> Using only the 8 training cards, draw a 2-step tree. Example: Step 1, does it ask the reader to open an unknown link? If yes, label it scam. If no, go to Step 2.</li>
+      <li><strong>Test and score (10 minutes).</strong> Run the 4 hidden cards through the tree by the written rules only. Accuracy is correct labels divided by 4. Then invent 1 adversarial card designed to fool this tree, such as a scam that uses the reader’s real name and never says “URGENT.”</li>
+    </ol>
+    <figure class="diagram">
+      <svg viewBox="0 0 320 140" role="img" aria-labelledby="tree-cap">
+        <rect x="110" y="8" width="100" height="28" fill="none" stroke="#234e70" stroke-width="2"/>
+        <text x="160" y="27" text-anchor="middle" font-size="13" fill="#101c2c">1</text>
+        <path d="M160 36 V52 H70 V68" fill="none" stroke="#234e70" stroke-width="2"/>
+        <path d="M160 52 H250 V68" fill="none" stroke="#234e70" stroke-width="2"/>
+        <rect x="20" y="68" width="100" height="28" fill="none" stroke="#234e70" stroke-width="2"/>
+        <text x="70" y="87" text-anchor="middle" font-size="13" fill="#101c2c">2</text>
+        <rect x="200" y="68" width="100" height="28" fill="none" stroke="#234e70" stroke-width="2"/>
+        <text x="250" y="87" text-anchor="middle" font-size="13" fill="#101c2c">3</text>
+        <text x="70" y="122" text-anchor="middle" font-size="13" fill="#101c2c">4</text>
+        <text x="250" y="122" text-anchor="middle" font-size="13" fill="#101c2c">5</text>
+      </svg>
+      <figcaption id="tree-cap">1 first question. 2 and 3 are the two branches. 4 and 5 are the labels the rules assign. Write the real questions in the lesson text.</figcaption>
+    </figure>
+    <div class="callout">
+      <p><strong>Optional code extension (15 minutes).</strong> After the paper tree works, translate the 2 steps into a short <code>if / else</code> function and run it on 10 sample messages. This remains Mode 0 if the learner writes the code. It becomes Mode 1 only if an AI tool is asked to comment on code the learner already wrote.</p>
+    </div>
+
+    <h2>Guided reflection (10 minutes)</h2>
+    <ul>
+      <li>Why hide 4 cards before writing the rules? A score on the training cards can hide a tree that only memorized those cards.</li>
+      <li>What happens if a real system is trained mostly on messages from one country, one language, or one group of people?</li>
+    </ul>
+
+    <h2>Mastery check (10 minutes)</h2>
+    <p>The learner explains, in 3 or 4 sentences, the difference between training data and test data. The learner also proposes one concrete fix that would reduce false alarms or bias in this classifier. Pass means both parts are present and tied to the cards on the table.</p>
+
+    <h2>Facilitation guide</h2>
+    <ul>
+      <li>Say plainly that a large neural network runs a bigger version of the same loop: features, rules, error on unseen data, then an update.</li>
+      <li>Self-learner: use 12 weather days or local leaves if message cards feel abstract. Keep the same split: some examples for rules, some held back for scoring.</li>
+      <li>Scale down: use 2 features and 8 cards, with 2 cards hidden.</li>
+      <li>Scale up: add a third question to the tree and rescore.</li>
+      <li>Common snag: the learner peeks at the test cards. Restart the score with 4 new hidden cards.</li>
+      <li>Mode 1 rule: an AI tool may be used only after the paper score is written down, and only to compare with the learner’s own tree.</li>
+    </ul>
+    <p>College bridge: CS-120 and CS-220 ask how machines classify and how to test them.</p>
+
+    <h2>Localization notes</h2>
+    <ul>
+      <li>Replace the sample messages with realistic local SMS or chat examples.</li>
+      <li>Keep the glossary terms stable: feature, training data, test set, accuracy, bias.</li>
+      <li>If “FREE” is not a local scam cue, swap in a local cue and record that swap in the translator notes.</li>
+    </ul>
+    <p><a href="/beta/k12/lessons/35-high-and-low-sounds.html">Previous: 3–5 sounds</a> · <a href="/beta/k12/lessons/912-audit-an-ai-claim.html">Next: 9–12 audit</a></p>
+  </main>
+  <footer class="colophon">
+    <p>Free open courseware. Not a K–12 school. No credit, transcripts, or diplomas.</p>
+    <p>CC BY-NC 4.0. Non-commercial sharing and translation are welcome. The SDIT name, logo, and certificates are reserved.</p>
+    <p>Static pages: no scripts, forms, accounts, or tracking. Keyboard skip link and visible focus.</p>
+  </footer>
+</body>
+</html>
