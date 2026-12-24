@@ -30,7 +30,7 @@ struct CourseDetailView: View {
                     .font(.display(34, relativeTo: .largeTitle))
                     .foregroundStyle(Brand.ink)
                     .fixedSize(horizontal: false, vertical: true)
-                Text("\(course.code) · \(course.units) \(course.units == 1 ? "unit" : "units") · Year \(course.year), Semester \(course.semester)")
+                Text(facts(course))
                     .font(.subheadline)
                     .foregroundStyle(Brand.muted)
             }
@@ -75,6 +75,15 @@ struct CourseDetailView: View {
         }
         .padding(.horizontal, 18)
         .padding(.vertical, 24)
+    }
+
+    /// "HUM 101 · 2 units · Year 1, Semester 1". Units are left out when the
+    /// catalog does not carry them.
+    private func facts(_ course: Course) -> String {
+        var parts = [course.code]
+        if course.units > 0 { parts.append("\(course.units) \(course.units == 1 ? "unit" : "units")") }
+        parts.append("Year \(course.year), Semester \(course.semester)")
+        return parts.joined(separator: " · ")
     }
 
     @ViewBuilder
