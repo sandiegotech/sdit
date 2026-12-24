@@ -1,0 +1,153 @@
+name: iOS app
+# Builds and tests the app in app/ on every change to it, and keeps screenshots
+# of each screen. Run by hand with "testflight" ticked, it also archives the app
+# and uploads the build to TestFlight (see app/README.md for the three secrets).
+on:
+  push:
+    paths:
+      - 'app/**'
+      - 'assets/catalog.json'
+      - '.github/workflows/ios.yml'
+  workflow_dispatch:
+    inputs:
+      testflight:
+        description: Upload this build to TestFlight
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -version
+
+      - name: Pick a simulator
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c "
+          import json, sys
+          devices = json.load(sys.stdin)['devices']
+          phones = [d for runtime, ds in sorted(devices.items()) if 'iOS' in runtime for d in ds if d['name'].startswith('iPhone')]
+          plain = [d for d in phones if 'Pro' not in d['name'] and 'SE' not in d['name'] and 'Air' not in d['name'] and 'e' != d['name'][-1]]
+          print((plain or phones)[-1]['udid'])")
+          xcrun simctl list devices available | grep "$UDID"
+          echo "UDID=$UDID" >> "$GITHUB_ENV"
+
+      - name: Build and test
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project Learn.xcodeproj -scheme Learn \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO \
+            | xcbeautify --renderer github-actions
+
+      - name: Screenshots
+        run: |
+          mkdir -p shots
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install "$UDID" build/Build/Products/Debug-iphonesimulator/Learn.app
+          xcrun simctl status_bar "$UDID" override --time "9:41" --batteryState charged --batteryLevel 100 || true
+          shot() {  # name, seconds to settle, then KEY=VALUE debug hooks
+            local name=$1 wait=$2; shift 2
+            xcrun simctl terminate "$UDID" org.sandiegotech.Learn 2>/dev/null || true
+            env "$@" xcrun simctl launch "$UDID" org.sandiegotech.Learn
+            sleep "$wait"
+            xcrun simctl io "$UDID" screenshot "shots/$name.png"
+          }
+          # simctl passes SIMCTL_CHILD_* variables into the app's environment.
+          shot 01-today-signed-out 14 SIMCTL_CHILD_LEARN_DEBUG_NONE=1
+          shot 02-today-signed-in 8 SIMCTL_CHILD_LEARN_DEBUG_STUB=1
+          shot 03-courses 8 SIMCTL_CHILD_LEARN_DEBUG_TAB=courses SIMCTL_CHILD_LEARN_DEBUG_STUB=1
+          shot 04-course 8 SIMCTL_CHILD_LEARN_DEBUG_COURSE=HUM-101
+          shot 05-lesson 16 SIMCTL_CHILD_LEARN_DEBUG_OPEN=/courses/HUM-101/day-01.html
+          shot 06-portfolio 16 SIMCTL_CHILD_LEARN_DEBUG_TAB=portfolio
+          shot 07-card-signed-in 8 SIMCTL_CHILD_LEARN_DEBUG_TAB=card SIMCTL_CHILD_LEARN_DEBUG_STUB=1
+          shot 08-sign-in 8 SIMCTL_CHILD_LEARN_DEBUG_SIGNIN=1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: app/shots
+          if-no-files-found: ignore
+
+  testflight:
+    if: github.event_name == 'workflow_dispatch' && inputs.testflight
+    needs: build
+    runs-on: macos-26
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: app
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: App Store Connect key
+        env:
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          if [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ] || [ -z "$ASC_KEY_P8" ]; then
+            echo "::error::Add the ASC_KEY_ID, ASC_ISSUER_ID and ASC_KEY_P8 repository secrets first (app/README.md)."
+            exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
+          chmod 600 "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
+
+      # The run number is the build number, so every upload is newer than the last.
+      - name: Archive
+        run: |
+          set -o pipefail
+          xcodebuild archive \
+            -project Learn.xcodeproj -scheme Learn \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/Learn.xcarchive \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            | xcbeautify --renderer github-actions
+
+      - name: Upload to TestFlight
+        run: |
+          set -o pipefail
+          xcodebuild -exportArchive \
+            -archivePath build/Learn.xcarchive \
+            -exportOptionsPlist ExportOptions.plist \
+            -exportPath build/export \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            | xcbeautify --renderer github-actions
+
+      - name: Remove the key
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/keys"
