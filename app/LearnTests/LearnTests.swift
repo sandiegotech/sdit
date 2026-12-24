@@ -104,7 +104,14 @@ final class WebSessionTests: XCTestCase {
         XCTAssertEqual(cookie.path, "/")
         XCTAssertTrue(cookie.isSecure)
         XCTAssertTrue(cookie.isHTTPOnly)
-        XCTAssertEqual(cookie.expiresDate, Date(timeIntervalSince1970: 2_000_000_000))
+        // iOS caps a cookie's life at 400 days, so it may lapse before the token.
+        let expires = try XCTUnwrap(cookie.expiresDate)
+        XCTAssertGreaterThan(expires, Date())
+        XCTAssertLessThanOrEqual(expires, Date(timeIntervalSince1970: 2_000_000_000))
+    }
+
+    func testExpiryReadsTheTokensClaim() {
+        XCTAssertEqual(WebSession.expiry(of: token), Date(timeIntervalSince1970: 2_000_000_000))
     }
 
     func testExpiryOfAMalformedTokenIsNil() {
