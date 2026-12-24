@@ -27,6 +27,7 @@ struct AccountView: View {
         }
         .background(Brand.paper)
         .navigationTitle("Your SDIT Card")
+        .navigationBarTitleDisplayMode(.inline)
         .confirmationDialog("Sign out of this device?", isPresented: $confirmSignOut, titleVisibility: .visible) {
             Button("Sign out", role: .destructive) { Task { await model.signOut() } }
         } message: {

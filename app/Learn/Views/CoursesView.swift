@@ -52,6 +52,7 @@ struct CoursesView: View {
         }
         .background(Brand.paper)
         .navigationTitle("Courses")
+        .navigationBarTitleDisplayMode(.inline)
         .searchable(text: $query, prompt: "Search the catalog")
         .refreshable { await model.start() }
     }

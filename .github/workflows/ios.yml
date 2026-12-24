@@ -84,16 +84,6 @@ jobs:
           shot 07-card-signed-in 8 SIMCTL_CHILD_LEARN_DEBUG_TAB=card SIMCTL_CHILD_LEARN_DEBUG_STUB=1
           shot 08-sign-in 8 SIMCTL_CHILD_LEARN_DEBUG_SIGNIN=1
 
-      - name: TEMP print screenshots
-        run: |
-          for f in shots/*.png; do
-            sips -s format jpeg -s formatOptions 55 -Z 900 "$f" --out "${f%.png}.jpg" >/dev/null
-            echo "BEGIN64 $(basename "${f%.png}")"
-            base64 -i "${f%.png}.jpg" | fold -w 4000
-            echo "END64"
-            rm "${f%.png}.jpg"
-          done
-
       - uses: actions/upload-artifact@v4
         if: always()
         with:
