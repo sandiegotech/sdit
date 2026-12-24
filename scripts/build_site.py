@@ -498,6 +498,9 @@ def main(argv: list[str] | None = None) -> int:
     draw_emblems.write_all()
     import portfolio
     portfolio.write_all(write_file, OUT)
+    # The public profile page, served at /<handle>.
+    import public_profile
+    public_profile.write_all(write_file, OUT)
     # The sample portfolio of a fictional learner, at /portfolio/demo/.
     import demo_portfolio
     demo_portfolio.write_all(write_file, OUT)

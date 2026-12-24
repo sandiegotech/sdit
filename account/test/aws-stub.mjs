@@ -20,6 +20,10 @@ export class CopyObjectCommand extends Command {}
 export class DeleteObjectCommand extends Command {}
 export class ListObjectsV2Command extends Command {}
 export class DeleteObjectsCommand extends Command {}
+export class GetParametersCommand extends Command {}
+
+// SSM Parameter Store: name -> value. Tests put the pass signer's PEMs here.
+export const params = new Map();
 
 // The work bucket: key -> { ContentType, ContentLength }. Tests put objects
 // here directly, standing in for the browser's upload over the signed link.
@@ -39,8 +43,13 @@ function send(cmd) {
     const v = i.ExpressionAttributeValues || {};
     if (/attempts = if_not_exists/.test(i.UpdateExpression)) cur.attempts = (cur.attempts || 0) + 1;
     if (/#r = :role/.test(i.UpdateExpression)) { cur.role = v[':role']; cur.updatedAt = v[':u']; }
+    // The general form updateProfile writes: "SET #a = :a, #b = :b".
+    const names = i.ExpressionAttributeNames || {};
+    for (const m of String(i.UpdateExpression).matchAll(/(#\w+) = (:\w+)/g)) {
+      if (names[m[1]] && m[2] in v) cur[names[m[1]]] = v[m[2]];
+    }
     table.set(k(i.Key), cur);
-    return {};
+    return i.ReturnValues === 'ALL_NEW' ? { Attributes: { ...cur } } : {};
   }
   if (cmd instanceof QueryCommand) {
     const p = i.ExpressionAttributeValues[':p'], s = i.ExpressionAttributeValues[':s'];
@@ -82,6 +91,9 @@ function send(cmd) {
     return { Contents: [...bucket.keys()].filter((key) => key.startsWith(i.Prefix)).map((Key) => ({ Key })), IsTruncated: false };
   }
   if (cmd instanceof DeleteObjectsCommand) { for (const o of i.Delete.Objects) bucket.delete(o.Key); return {}; }
+  if (cmd instanceof GetParametersCommand) {
+    return { Parameters: i.Names.filter((n) => params.has(n)).map((Name) => ({ Name, Value: params.get(Name) })) };
+  }
   throw new Error('unstubbed command');
 }
 
@@ -89,6 +101,7 @@ export class DynamoDBClient { constructor() {} }
 export const DynamoDBDocumentClient = { from: () => ({ send: async (c) => send(c) }) };
 export class SESClient { async send(c) { return send(c); } }
 export class S3Client { async send(c) { return send(c); } }
+export class SSMClient { async send(c) { return send(c); } }
 // A "signed" link: the key is in the query so a test can see what it points at.
 export async function getSignedUrl(_client, cmd, opts) {
   const verb = cmd instanceof PutObjectCommand ? 'put' : 'get';
