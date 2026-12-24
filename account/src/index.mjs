@@ -7,6 +7,9 @@
  *   POST /auth/verify    { email, code }      → { token, profile } + session cookie
  *   POST /auth/signout                        → clears the session cookie
  *   GET  /me                                  → { profile }            (Bearer)
+ *   PUT  /me             { name?, handle?, public? }  → { profile }    the Card's own details
+ *   GET  /pass                                → the Card as an Apple Wallet pass (.pkpass)   (session)
+ *   GET  /profile/<handle>                    → { handle, name, role, since, lessons, courses }  (public, opt-in)
  *   GET  /work?lesson=<path>                  → { responses: {heading: content}, updatedAt: {heading: iso} }
  *   PUT  /work           { lesson, heading, content }                  (Bearer)
  *   GET  /work/all                            → { responses: [{lesson, heading, content, updatedAt}] }
@@ -31,6 +34,8 @@ import {
 import { sendCode } from './lib/email.mjs';
 import * as db from './lib/db.mjs';
 import * as files from './lib/files.mjs';
+import * as wallet from './lib/pass.mjs';
+import { daysDone } from './lib/levels.mjs';
 
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const COURSE_RE = /^[A-Z]+-\d+$/;
@@ -61,6 +66,9 @@ function route(method, path, event) {
   if (method === 'POST' && path === '/auth/verify') return authVerify(event);
   if (method === 'POST' && path === '/auth/signout') return authSignout();
   if (method === 'GET' && path === '/me') return me(event);
+  if (method === 'PUT' && path === '/me') return putMe(event);
+  if (method === 'GET' && path === '/pass') return getPass(event);
+  if (method === 'GET' && path.startsWith('/profile/')) return getPublicProfile(path.slice('/profile/'.length));
   if (method === 'GET' && path === '/progress') return getProgress(event);
   if (method === 'GET' && path === '/work/all') return getAllWork(event);
   if (method === 'POST' && path === '/work/upload') return postUpload(event);
@@ -119,7 +127,8 @@ async function authVerify(event) {
   // The token stays in the body for now so existing clients keep working; the
   // cookie is what the browser will actually use once the site is same-origin.
   // Drop the body copy only after nothing reads it.
-  return ok({ token, profile: publicProfile(profile) }, [sessionCookieHeader(token)]);
+  const handle = await db.getHandle(profile.email);
+  return ok({ token, profile: publicProfile(profile, handle) }, [sessionCookieHeader(token)]);
 }
 
 /**
@@ -135,7 +144,50 @@ async function me(event) {
   if (!session) return unauthorized();
   const profile = await db.getProfile(session.sub);
   if (!profile) return unauthorized();
-  return ok({ profile: publicProfile(profile) });
+  return ok({ profile: publicProfile(profile, await db.getHandle(session.sub)) });
+}
+
+/**
+ * The learner's own details on the Card: a name, the address their profile is
+ * at, and whether that page is public. Each is optional; only what is sent
+ * changes. The address is the same handle a published Portfolio uses, so one
+ * learner has one name on the site.
+ */
+async function putMe(event) {
+  const session = sessionFrom(event);
+  if (!session) return unauthorized();
+  const profile = await db.getProfile(session.sub);
+  if (!profile) return unauthorized();
+  const body = parseBody(event);
+  const changes = {};
+
+  if (body.name !== undefined) {
+    const name = String(body.name ?? '').replace(/\s+/g, ' ').trim();
+    if (name.length > MAX_NAME) return bad(`A name is at most ${MAX_NAME} characters`);
+    changes.name = name;
+  }
+  if (body.public !== undefined) changes.publicProfile = body.public === true;
+
+  let handle = await db.getHandle(session.sub);
+  if (body.handle !== undefined) {
+    const h = String(body.handle || '').trim().toLowerCase();
+    const refusal = handleProblem(h);
+    if (refusal) return bad(refusal);
+    if (h !== handle) {
+      // Published files live under the handle; moving them is not built yet.
+      if (handle && (await db.listPublished(session.sub)).length) {
+        return json(409, { error: 'Unpublish your Portfolio editions before changing your address' });
+      }
+      if (!(await db.claimHandle(session.sub, h))) return json(409, { error: 'That address is taken' });
+      handle = h;
+    }
+  }
+  if ((changes.publicProfile ?? !!profile.publicProfile) && !handle) {
+    return bad('Choose an address before making your profile public');
+  }
+
+  const updated = Object.keys(changes).length ? await db.updateProfile(session.sub, changes) : profile;
+  return ok({ profile: publicProfile(updated, handle) });
 }
 
 async function getProgress(event) {
@@ -237,8 +289,23 @@ async function postUnenroll(event) {
 // ── Public portfolios ────────────────────────────────────────────────────────
 
 const HANDLE_RE = /^[a-z0-9](?:[a-z0-9-]{1,28})[a-z0-9]$/;
-const RESERVED = new Set(['api', 'admin', 'view', 'mine', 'demo', 'sample', 'new', 'edit', 'index', 'sdit', 'institute',
-  'portfolio', 'notebook', 'begin', 'gates', 'courses', 'curriculum', 'assets', 'help', 'about', 'support']);
+// A profile is served at /<handle>, so a handle must never be the name of a
+// page or folder at the site's root, now or soon. scripts/tests/test_profile.py
+// fails if the site grows a root name that is missing here.
+export const RESERVED = new Set(['api', 'admin', 'view', 'mine', 'demo', 'sample', 'new', 'edit', 'index', 'sdit', 'institute',
+  'portfolio', 'notebook', 'begin', 'gates', 'courses', 'curriculum', 'assets', 'help', 'about', 'support',
+  '404', 'accreditation', 'account', 'beta', 'dist', 'docs', 'downloads', 'infra', 'knowledge', 'partials', 'scripts',
+  'work', 'profile', 'programs', 'robots', 'sitemap', 'favicon', 'card', 'me', 'you', 'user', 'users', 'login',
+  'signin', 'signup', 'signout', 'settings', 'daily', 'lectio', 'privacy', 'terms', 'apply', 'events', 'search',
+  'k12', 'app', 'static', 'www', 'learn', 'null', 'undefined', 'apple-touch-icon', 'serve', 'site', 'wrangler']);
+const MAX_NAME = 60;
+
+/** Why a handle cannot be used, or '' if it can. */
+function handleProblem(h) {
+  if (!HANDLE_RE.test(h) || h.includes('--')) return 'An address is 3 to 30 lowercase letters, digits, or single dashes';
+  if (RESERVED.has(h)) return 'That address is reserved';
+  return '';
+}
 const EDITION_RE = /^(short|expanded|volume-[1-8])$/;
 const MAX_SNAPSHOT = 300 * 1024;   // DynamoDB items stop at 400 KB
 
@@ -256,6 +323,10 @@ async function putPortfolio(event) {
   const h = String(handle || '').trim().toLowerCase();
   if (!HANDLE_RE.test(h) || h.includes('--')) return bad('A handle is 3 to 30 lowercase letters, digits, or single dashes');
   if (RESERVED.has(h)) return bad('That handle is reserved');
+  const current = await db.getHandle(session.sub);
+  if (current && current !== h && (await db.listPublished(session.sub)).length) {
+    return json(409, { error: 'Unpublish your other editions before changing your handle' });
+  }
   if (!EDITION_RE.test(String(edition || ''))) return bad('Unknown edition');
   if (!snapshot || typeof snapshot !== 'object' || !Array.isArray(snapshot.answers)) return bad('A snapshot is required');
   if (JSON.stringify(snapshot).length > MAX_SNAPSHOT) return bad('That edition is too large to publish; publish a single volume instead');
@@ -291,6 +362,76 @@ async function getPublicPortfolio(raw) {
   return ok({ handle: h, editions });
 }
 
+// ── The Card in Apple Wallet ─────────────────────────────────────────────────
+
+/** The learner's own Card as a signed .pkpass. Binary, so base64 for the gateway. */
+async function getPass(event) {
+  const session = sessionFrom(event);
+  if (!session) return unauthorized();
+  if (!wallet.enabled()) return json(503, { error: 'The Wallet card is not switched on yet' });
+  const profile = await db.getProfile(session.sub);
+  if (!profile) return unauthorized();
+  const [handle, lessons, enrollments] = await Promise.all([
+    db.getHandle(session.sub), db.listProgress(session.sub), db.listEnrollments(session.sub),
+  ]);
+  const started = new Set(enrollments.map((e) => e.courseId));
+  for (const row of lessons) {
+    const m = String(row.lesson || '').match(/\/courses\/([A-Z]+-\d+)\//);
+    if (m) started.add(m[1]);
+  }
+  let bytes;
+  try {
+    bytes = await wallet.build({
+      email: profile.email, name: profile.name || '', role: profile.role, since: profile.createdAt || null,
+      handle, isPublic: !!profile.publicProfile, days: daysDone(lessons), courses: started.size,
+    });
+  } catch (err) {
+    // The certificate is not in Parameter Store yet, or cannot be read.
+    console.error(err);
+    return json(503, { error: 'The Wallet card is not switched on yet' });
+  }
+  return {
+    statusCode: 200,
+    headers: {
+      'content-type': 'application/vnd.apple.pkpass',
+      'content-disposition': 'attachment; filename="sdit-card.pkpass"',
+      'cache-control': 'no-store',
+    },
+    isBase64Encoded: true,
+    body: bytes.toString('base64'),
+  };
+}
+
+// ── Public profiles ──────────────────────────────────────────────────────────
+
+/**
+ * Public, and only once the learner has switched it on: a name, when they
+ * joined, their courses, and which days hold saved work. Never the email,
+ * and never a word of what they wrote; that is what publishing a Portfolio
+ * edition is for.
+ */
+async function getPublicProfile(raw) {
+  let h;
+  try { h = decodeURIComponent(raw || '').toLowerCase(); } catch { return notFound(); }
+  if (!HANDLE_RE.test(h)) return notFound();
+  const owner = await db.handleOwner(h);
+  if (!owner) return notFound();
+  const profile = await db.getProfile(owner);
+  if (!profile || !profile.publicProfile) return notFound();
+  const [lessons, enrollments, published] = await Promise.all([
+    db.listProgress(owner), db.listEnrollments(owner), db.listPublished(owner),
+  ]);
+  return ok({
+    handle: h,
+    name: profile.name || '',
+    role: profile.role,
+    since: profile.createdAt || null,
+    lessons,
+    courses: enrollments.map((e) => e.courseId),
+    portfolio: published.length > 0,
+  });
+}
+
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
 /**
@@ -303,6 +444,11 @@ function sessionFrom(event) {
   return verifySession(sessionCookie(event) || bearer(event));
 }
 
-function publicProfile(p) {
-  return { email: p.email, role: p.role, tester: !!p.tester };
+/** The signed-in learner's own Card. `public` is whether /<handle> shows. */
+function publicProfile(p, handle = null) {
+  return {
+    email: p.email, role: p.role, tester: !!p.tester,
+    name: p.name || '', handle: handle || null, public: !!p.publicProfile,
+    since: p.createdAt || null,
+  };
 }

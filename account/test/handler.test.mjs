@@ -240,3 +240,184 @@ test('/work?lesson= returns when each answer was saved', async () => {
   assert.equal(got.responses['made-thing'], '{"title":"x"}');
   assert.match(got.updatedAt['made-thing'], /^\d{4}-\d{2}-\d{2}T/);
 });
+
+// ── The Card's own details, and the public profile ─────────────────────────
+
+const put = (cookies, body) => handler(ev('PUT', '/me', { cookies, body }));
+const bodyOf = (r) => JSON.parse(r.body);
+
+test('a new Card has no name or address and is private; PUT /me sets them', async () => {
+  const r = await signIn('card1@example.com');
+  const cookies = [cookieOf(r)];
+  const fresh = bodyOf(r).profile;
+  assert.equal(fresh.name, '');
+  assert.equal(fresh.handle, null);
+  assert.equal(fresh.public, false);
+  assert.match(fresh.since, /^\d{4}-/);
+
+  const named = await put(cookies, { name: '  Ana   Reyes ' });
+  assert.equal(named.statusCode, 200);
+  assert.equal(bodyOf(named).profile.name, 'Ana Reyes');
+
+  assert.equal((await put(cookies, { public: true })).statusCode, 400, 'public needs an address first');
+  const set = await put(cookies, { handle: 'Ana-Reyes', public: true });
+  assert.equal(set.statusCode, 200);
+  assert.deepEqual([bodyOf(set).profile.handle, bodyOf(set).profile.public], ['ana-reyes', true]);
+
+  const me = bodyOf(await handler(ev('GET', '/me', { cookies }))).profile;
+  assert.deepEqual([me.name, me.handle, me.public], ['Ana Reyes', 'ana-reyes', true]);
+  assert.equal((await put(undefined, { name: 'x' })).statusCode, 401);
+  assert.equal((await put(cookies, { name: 'x'.repeat(61) })).statusCode, 400);
+});
+
+test('the public profile shows progress and never the email or the answers', async () => {
+  const r = await signIn('card2@example.com');
+  const cookies = [cookieOf(r)];
+  await handler(ev('PUT', '/work', { cookies, body: { lesson: '/courses/HUM-101/day-01', heading: 'q', content: 'a private answer' } }));
+  await handler(ev('POST', '/enroll', { cookies, body: { course: 'HUM-101' } }));
+  await put(cookies, { name: 'Ben Ito', handle: 'ben-ito' });
+  assert.equal((await handler(ev('GET', '/profile/ben-ito'))).statusCode, 404, 'private until switched on');
+
+  await put(cookies, { public: true });
+  const res = await handler(ev('GET', '/profile/ben-ito'));
+  assert.equal(res.statusCode, 200);
+  const p = bodyOf(res);
+  assert.equal(p.name, 'Ben Ito');
+  assert.deepEqual(p.courses, ['HUM-101']);
+  assert.equal(p.lessons[0].lesson, '/courses/HUM-101/day-01');
+  assert.ok(!res.body.includes('card2@example.com'));
+  assert.ok(!res.body.includes('a private answer'));
+
+  await put(cookies, { public: false });
+  assert.equal((await handler(ev('GET', '/profile/ben-ito'))).statusCode, 404);
+  assert.equal((await handler(ev('GET', '/profile/no-such-one'))).statusCode, 404);
+});
+
+test('an address can be changed, frees the old one, and cannot be taken or reserved', async () => {
+  const a = [cookieOf(await signIn('card3@example.com'))];
+  const b = [cookieOf(await signIn('card4@example.com'))];
+  assert.equal((await put(a, { handle: 'first-name', public: true })).statusCode, 200);
+  assert.equal((await put(b, { handle: 'first-name' })).statusCode, 409);
+  for (const h of ['courses', 'accreditation', 'api', 'ab', 'Bad_Handle', 'a--b']) {
+    assert.equal((await put(b, { handle: h })).statusCode, 400, h);
+  }
+  assert.equal((await put(a, { handle: 'second-name' })).statusCode, 200);
+  assert.equal((await handler(ev('GET', '/profile/first-name'))).statusCode, 404);
+  assert.equal((await handler(ev('GET', '/profile/second-name'))).statusCode, 200);
+  assert.equal((await put(b, { handle: 'first-name' })).statusCode, 200, 'the old address is free again');
+});
+
+test('an address with a published Portfolio cannot move until the editions come down', async () => {
+  const cookies = [cookieOf(await signIn('card5@example.com'))];
+  const snapshot = { name: 'P', about: '', answers: [] };
+  assert.equal((await handler(ev('PUT', '/portfolio', { cookies, body: { handle: 'p-five', edition: 'short', snapshot } }))).statusCode, 200);
+  assert.equal((await put(cookies, { handle: 'p-five-b' })).statusCode, 409);
+  await handler(ev('POST', '/portfolio/unpublish', { cookies, body: { edition: 'short' } }));
+  assert.equal((await put(cookies, { handle: 'p-five-b' })).statusCode, 200);
+});
+
+// ── The Card in Apple Wallet ───────────────────────────────────────────────
+
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+
+/** The files of a stored-only zip, by name. */
+function unzip(buf) {
+  const files = {};
+  let at = 0;
+  while (buf.readUInt32LE(at) === 0x04034b50) {
+    const size = buf.readUInt32LE(at + 18), nameLen = buf.readUInt16LE(at + 26), extra = buf.readUInt16LE(at + 28);
+    const name = buf.subarray(at + 30, at + 30 + nameLen).toString('utf8');
+    const start = at + 30 + nameLen + extra;
+    files[name] = buf.subarray(start, start + size);
+    at = start + size;
+  }
+  return files;
+}
+
+/** A throwaway CA and a certificate it issued, standing in for Apple's WWDR and a Pass Type ID certificate. */
+function throwawaySigner() {
+  const dir = mkdtempSync(join(tmpdir(), 'sdit-pass-'));
+  const run = (...args) => execFileSync('openssl', args, { cwd: dir, stdio: 'pipe' });
+  run('req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', 'ca.key', '-out', 'ca.pem', '-days', '2', '-subj', '/CN=Test WWDR');
+  run('req', '-newkey', 'rsa:2048', '-nodes', '-keyout', 'leaf.key', '-out', 'leaf.csr', '-subj', '/CN=Pass Type ID: pass.test.card/OU=TESTTEAM');
+  run('x509', '-req', '-in', 'leaf.csr', '-CA', 'ca.pem', '-CAkey', 'ca.key', '-CAcreateserial', '-out', 'leaf.pem', '-days', '2');
+  return { dir, run, read: (f) => readFileSync(join(dir, f), 'utf8') };
+}
+
+test('GET /pass is refused signed out and says so when it is not switched on', async () => {
+  assert.equal((await handler(ev('GET', '/pass'))).statusCode, 401);
+  const cookies = [cookieOf(await signIn('wallet0@example.com'))];
+  assert.equal((await handler(ev('GET', '/pass', { cookies }))).statusCode, 503);
+});
+
+test('GET /pass is a signed .pkpass of the learner\'s own Card', async (t) => {
+  let pki;
+  try { pki = throwawaySigner(); } catch { return t.skip('openssl is not available'); }
+  process.env.PASS_TYPE_ID = 'pass.test.card';
+  process.env.PASS_PARAMS = '/test/pass';
+  stub.params.set('/test/pass/cert', pki.read('leaf.pem'));
+  stub.params.set('/test/pass/key', pki.read('leaf.key'));
+  stub.params.set('/test/pass/wwdr', pki.read('ca.pem'));
+
+  const cookies = [cookieOf(await signIn('wallet1@example.com'))];
+  await put(cookies, { name: 'Wren Okafor', handle: 'wren-okafor', public: true });
+  for (let d = 1; d <= 15; d++) {
+    const lesson = `/courses/HUM-101/day-${String(d).padStart(2, '0')}`;
+    await handler(ev('PUT', '/work', { cookies, body: { lesson, heading: 'q', content: 'a private answer' } }));
+  }
+  await handler(ev('PUT', '/work', { cookies, body: { lesson: '/courses/CS-110/day-01', heading: 'q', content: 'x' } }));
+
+  const res = await handler(ev('GET', '/pass', { cookies }));
+  assert.equal(res.statusCode, 200);
+  assert.equal(res.headers['content-type'], 'application/vnd.apple.pkpass');
+  assert.equal(res.isBase64Encoded, true);
+  const files = unzip(Buffer.from(res.body, 'base64'));
+
+  // Wallet needs these, and the manifest must name every other file by its SHA-1.
+  for (const name of ['pass.json', 'manifest.json', 'signature', 'icon.png', 'icon@2x.png', 'logo.png', 'thumbnail.png']) {
+    assert.ok(files[name], name);
+  }
+  const manifest = JSON.parse(files['manifest.json']);
+  const others = Object.keys(files).filter((n) => n !== 'manifest.json' && n !== 'signature').sort();
+  assert.deepEqual(Object.keys(manifest).sort(), others);
+  for (const name of others) assert.equal(manifest[name], createHash('sha1').update(files[name]).digest('hex'), name);
+
+  const pass = JSON.parse(files['pass.json']);
+  assert.equal(pass.passTypeIdentifier, 'pass.test.card');
+  assert.equal(pass.teamIdentifier, '926H9QR62L');
+  assert.equal(pass.generic.primaryFields[0].value, 'Wren Okafor');
+  assert.equal(pass.generic.primaryFields[0].label, 'VISITOR');
+  assert.equal(pass.generic.secondaryFields[0].value, 'One Course', '16 days is level 2');
+  assert.equal(pass.generic.secondaryFields[1].value, '16 of 660');
+  assert.equal(pass.backgroundColor, 'rgb(23, 59, 87)');
+  assert.equal(pass.barcodes[0].message, 'https://learn.sandiegotech.org/wren-okafor');
+  assert.ok(!files['pass.json'].includes('a private answer'));
+
+  // The signature is a detached CMS signature of the manifest that OpenSSL
+  // accepts against the throwaway CA, and it carries both certificates.
+  writeFileSync(join(pki.dir, 'manifest.json'), files['manifest.json']);
+  writeFileSync(join(pki.dir, 'signature'), files['signature']);
+  pki.run('smime', '-verify', '-binary', '-inform', 'DER', '-in', 'signature', '-content', 'manifest.json',
+    '-CAfile', 'ca.pem', '-purpose', 'any', '-out', 'verified.json');
+  assert.equal(pki.read('verified.json'), files['manifest.json'].toString());
+  const certs = pki.run('pkcs7', '-inform', 'DER', '-in', 'signature', '-print_certs', '-noout').toString();
+  assert.match(certs, /Test WWDR/);
+  assert.match(certs, /pass\.test\.card/);
+
+  // A tampered manifest must not verify.
+  writeFileSync(join(pki.dir, 'manifest.json'), files['manifest.json'].toString().replace('a', 'b'));
+  assert.throws(() => pki.run('smime', '-verify', '-binary', '-inform', 'DER', '-in', 'signature', '-content', 'manifest.json', '-CAfile', 'ca.pem', '-purpose', 'any', '-out', 'x.json'));
+
+  // macOS reads the archive too.
+  writeFileSync(join(pki.dir, 'card.pkpass'), Buffer.from(res.body, 'base64'));
+  try { execFileSync('unzip', ['-tq', 'card.pkpass'], { cwd: pki.dir, stdio: 'pipe' }); } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
+  }
+
+  delete process.env.PASS_TYPE_ID;
+  delete process.env.PASS_PARAMS;
+});

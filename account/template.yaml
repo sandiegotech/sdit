@@ -26,6 +26,15 @@ Parameters:
       The learn.sandiegotech.org CloudFront distribution (sdit-learn-web stack),
       allowed to read the published prefix of the work bucket at /work/p/*.
 
+  PassTypeId:
+    Type: String
+    Default: ''
+    Description: >
+      The Pass Type ID the Card is issued under in Apple Wallet (e.g.
+      pass.org.sandiegotech.card). Leave blank and GET /pass answers 503. Its
+      certificate, private key and Apple's WWDR certificate are PEM text in SSM
+      Parameter Store at /sdit-account/pass/cert, /key (SecureString) and /wwdr.
+
 Globals:
   Function:
     Runtime: nodejs24.x
@@ -117,6 +126,8 @@ Resources:
           MAIL_FROM: !Ref MailFrom
           ALLOW_ORIGIN: !Ref AllowOrigin
           WORK_BUCKET: !Ref WorkBucket
+          PASS_TYPE_ID: !Ref PassTypeId
+          PASS_PARAMS: /sdit-account/pass
       Policies:
         - DynamoDBCrudPolicy:
             TableName: !Ref AccountTable
@@ -126,6 +137,9 @@ Resources:
             - Effect: Allow
               Action: ['ses:SendEmail']
               Resource: '*'
+            - Effect: Allow
+              Action: ['ssm:GetParameters']
+              Resource: !Sub 'arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter/sdit-account/pass/*'
       Events:
         Any:
           Type: HttpApi

@@ -2159,3 +2159,21 @@ html.sdit-authed .sdit-portal { display: block; }
 @media print { .lhero, .lband { background: none; color: #000; } }
 /* The home page owns full-width bands; the signed-in portal keeps the room the generic main gave it. */
 .start-page .sdit-portal { padding: 3rem 0 6rem; }
+
+/* ── The public profile, /<handle> (scripts/public_profile.py, assets/js/profile.js) ── */
+.profile { max-width: 46rem; padding: 2.5rem 0 5rem; }
+.profile-courses { list-style: none; margin: 0; padding: 0; }
+.profile-course { padding: 1.25rem 0; border-top: 1px solid var(--hairline); }
+.profile-course:last-child { border-bottom: 1px solid var(--hairline); }
+.profile-course__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.9rem; }
+.profile-course__code { font-family: var(--mono, ui-monospace, monospace); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.profile-course__name { font-size: 1.35rem; color: var(--ink); text-decoration: none; }
+.profile-course__name:hover { text-decoration: underline; }
+.profile-bar { display: flex; gap: 3px; margin: 0.8rem 0 0.4rem; }
+.profile-bar span { flex: 1 1 0; height: 8px; background: var(--hairline); }
+.profile-bar span.is-done { background: var(--ink); }
+.profile-course__count { margin: 0; font-size: 0.85rem; color: var(--muted); }
+.profile-more { margin: 2rem 0 0; }
+.profile-note, .profile-empty { margin: 1.5rem 0 0; font-size: 0.85rem; color: var(--muted); }
+/* The header takes the learner's level colour (set by profile.js); on the gold of a finished degree the gold label would vanish. */
+.profile-page .page-header.is-complete .page-header__eyebrow { color: #fff; }
