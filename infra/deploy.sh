@@ -93,7 +93,8 @@ echo "→ Holding back ${#UNRELEASED[@]} unreleased path exclusion(s)"
 echo "→ Syncing site to s3://$BUCKET"
 # --delete keeps the bucket an exact mirror of the repo, so a file removed here
 # disappears from the site. Everything excluded below is source, not site:
-# account/ and infra/ are deploy code, scripts/ is the Python build tooling.
+# account/ and infra/ are deploy code, app/ is the iOS app, scripts/ is the
+# Python build tooling.
 aws s3 sync "$SITE_ROOT" "s3://$BUCKET" \
   --delete \
   --exclude ".git/*" \
@@ -101,6 +102,7 @@ aws s3 sync "$SITE_ROOT" "s3://$BUCKET" \
   --exclude ".vscode/*" \
   --exclude ".DS_Store" \
   --exclude "account/*" \
+  --exclude "app/*" \
   --exclude "infra/*" \
   --exclude "scripts/*" \
   --exclude "dist/*" \
