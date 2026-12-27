@@ -84,22 +84,25 @@
     document.title = name + " — SDIT";
     set("[data-profile-name]", name);
 
-    // Days done per course, and the most recent day of work in each.
-    var done = {}, latest = {}, total = 0;
-    (p.lessons || []).forEach(function (row) {
+    // Days done per course. The API lists days most recently worked first and
+    // sends no dates, so a course's place in that list is how recent it is.
+    var done = {}, recency = {}, total = 0;
+    (p.lessons || []).forEach(function (row, i) {
       var at = parse(row.lesson);
       if (!at) return;
       done[at[0]] = done[at[0]] || {};
       if (!done[at[0]][at[1]]) { done[at[0]][at[1]] = true; total += 1; }
-      if ((row.updatedAt || "") > (latest[at[0]] || "")) latest[at[0]] = row.updatedAt || "";
+      if (recency[at[0]] === undefined) recency[at[0]] = i;
     });
 
     var ids = (p.courses || []).slice();
     Object.keys(done).forEach(function (id) { if (ids.indexOf(id) === -1) ids.push(id); });
     ids = ids.filter(function (id) { return courses[id]; });
+    // Courses with work first, most recent first; then the rest by code.
     ids.sort(function (a, b) {
-      var la = latest[a] || "", lb = latest[b] || "";
-      return la === lb ? (a < b ? -1 : 1) : (la > lb ? -1 : 1);
+      var ra = recency[a] === undefined ? Infinity : recency[a];
+      var rb = recency[b] === undefined ? Infinity : recency[b];
+      return ra === rb ? (a < b ? -1 : 1) : ra - rb;
     });
 
     var finished = ids.filter(function (id) {

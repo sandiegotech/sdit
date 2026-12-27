@@ -9,7 +9,7 @@
  *   GET  /me                                  → { profile }            (Bearer)
  *   PUT  /me             { name?, handle?, public? }  → { profile }    the Card's own details
  *   GET  /pass                                → the Card as an Apple Wallet pass (.pkpass)   (session)
- *   GET  /profile/<handle>                    → { handle, name, role, since, lessons, courses }  (public, opt-in)
+ *   GET  /profile/<handle>                    → { handle, name, role, since, lessons: [{lesson}], courses, portfolio }  (public, opt-in)
  *   GET  /work?lesson=<path>                  → { responses: {heading: content}, updatedAt: {heading: iso} }
  *   PUT  /work           { lesson, heading, content }                  (Bearer)
  *   GET  /work/all                            → { responses: [{lesson, heading, content, updatedAt}] }
@@ -35,7 +35,7 @@ import { sendCode } from './lib/email.mjs';
 import * as db from './lib/db.mjs';
 import * as files from './lib/files.mjs';
 import * as wallet from './lib/pass.mjs';
-import { daysDone } from './lib/levels.mjs';
+import { daysDone, publicDays } from './lib/levels.mjs';
 
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
 const COURSE_RE = /^[A-Z]+-\d+$/;
@@ -406,9 +406,9 @@ async function getPass(event) {
 
 /**
  * Public, and only once the learner has switched it on: a name, when they
- * joined, their courses, and which days hold saved work. Never the email,
- * and never a word of what they wrote; that is what publishing a Portfolio
- * edition is for.
+ * joined, their courses, and which course days hold saved work, most recent
+ * first. Never the email, never when a day was worked, and never a word of
+ * what they wrote; that is what publishing a Portfolio edition is for.
  */
 async function getPublicProfile(raw) {
   let h;
@@ -426,7 +426,7 @@ async function getPublicProfile(raw) {
     name: profile.name || '',
     role: profile.role,
     since: profile.createdAt || null,
-    lessons,
+    lessons: publicDays(lessons),
     courses: enrollments.map((e) => e.courseId),
     portfolio: published.length > 0,
   });

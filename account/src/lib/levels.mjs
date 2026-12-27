@@ -22,11 +22,26 @@ export function levelAt(days) {
   return at;
 }
 
+/**
+ * What a public profile says about a learner's work: which course days hold
+ * any, most recently worked first, and nothing else. listProgress rows also
+ * carry the moment each was last saved and cover pages that are not course
+ * days (Day 0, the gates); neither belongs on a public page.
+ */
+export function publicDays(lessons) {
+  return (lessons || [])
+    .filter((row) => COURSE_DAY.test(String(row.lesson || '')))
+    .sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')))
+    .map((row) => ({ lesson: row.lesson }));
+}
+
+const COURSE_DAY = /\/courses\/([A-Z]+-\d+)\/day-(\d{2})(?:\.html)?$/;
+
 /** Distinct course days that hold saved work, from listProgress rows. */
 export function daysDone(lessons) {
   const seen = new Set();
   for (const row of lessons || []) {
-    const m = String(row.lesson || '').match(/\/courses\/([A-Z]+-\d+)\/day-(\d{2})(?:\.html)?$/);
+    const m = String(row.lesson || '').match(COURSE_DAY);
     if (m) seen.add(`${m[1]}#${m[2]}`);
   }
   return seen.size;

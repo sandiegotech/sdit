@@ -274,6 +274,7 @@ test('the public profile shows progress and never the email or the answers', asy
   const r = await signIn('card2@example.com');
   const cookies = [cookieOf(r)];
   await handler(ev('PUT', '/work', { cookies, body: { lesson: '/courses/HUM-101/day-01', heading: 'q', content: 'a private answer' } }));
+  await handler(ev('PUT', '/work', { cookies, body: { lesson: '/begin', heading: 'q', content: 'a Day 0 answer' } }));
   await handler(ev('POST', '/enroll', { cookies, body: { course: 'HUM-101' } }));
   await put(cookies, { name: 'Ben Ito', handle: 'ben-ito' });
   assert.equal((await handler(ev('GET', '/profile/ben-ito'))).statusCode, 404, 'private until switched on');
@@ -284,7 +285,9 @@ test('the public profile shows progress and never the email or the answers', asy
   const p = bodyOf(res);
   assert.equal(p.name, 'Ben Ito');
   assert.deepEqual(p.courses, ['HUM-101']);
-  assert.equal(p.lessons[0].lesson, '/courses/HUM-101/day-01');
+  // Course days only, and not when they were worked.
+  assert.deepEqual(p.lessons, [{ lesson: '/courses/HUM-101/day-01' }]);
+  assert.ok(!/\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z/.test(JSON.stringify(p.lessons)));
   assert.ok(!res.body.includes('card2@example.com'));
   assert.ok(!res.body.includes('a private answer'));
 
