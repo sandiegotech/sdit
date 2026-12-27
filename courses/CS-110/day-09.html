@@ -36,18 +36,16 @@
 <p>The oldest way to keep many things is a list: things in order, each with a place.</p>
 <p>Homer&rsquo;s list is called the Catalogue of Ships. It holds 1,186 ships, and a poet recited it from memory. Order is how he kept it. The Boeotians come first and the Magnetes come last, every time, so anyone who knew the list could check a recital against it.</p>
 <p>A Python list is the same thing with a number on each place. Here are the first five peoples:</p>
-<pre class="codehilite"><code class="language-python">fleet = [&quot;Boeotians&quot;, &quot;Minyans&quot;, &quot;Phocians&quot;, &quot;Locrians&quot;, &quot;Abantes&quot;]
+<pre><code class="language-python">fleet = [&quot;Boeotians&quot;, &quot;Minyans&quot;, &quot;Phocians&quot;, &quot;Locrians&quot;, &quot;Abantes&quot;]
 
 print(len(fleet))
 print(fleet[0])
 print(fleet[4])
 </code></pre>
-
 <p>It prints <code>5</code>, then <code>Boeotians</code>, then <code>Abantes</code>. <code>len</code> counts the items. The number in square brackets is the place, called the index, and it counts from 0. So the last of five is <code>fleet[4]</code>. Ask for <code>fleet[5]</code> and the machine stops: <code>IndexError: list index out of range</code>. The catalog calls a list a data structure.</p>
 <p>Now yours, by hand, with the assistant closed. Make a plain text file of something real: your tasks, your songs, the rows of a bank export. Put one item on each line, twenty lines or more, and save it as <code>mine.txt</code> beside your program. One line loads it:</p>
-<pre class="codehilite"><code class="language-python">items = open(&quot;mine.txt&quot;).read().splitlines()
+<pre><code class="language-python">items = open(&quot;mine.txt&quot;).read().splitlines()
 </code></pre>
-
 <p>It opens the file, reads it, and cuts it at the end of every line. Ask the list three questions: how many, which first, which longest. The third is your Day 8 function. Write down the three answers you expect, then run it the way you ran Day 2&rsquo;s three lines.</p>
 <p>Then open the assistant. Paste in the same lines, leaving out anything private, and ask the same three questions. Compare its answers with the machine&rsquo;s. A count made by reading is a recital, and a recital can slip. Write entry eight in the verification log: what it answered, what <code>len</code> said, and which you would trust with 1,186 ships.</p>
 <hr />

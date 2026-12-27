@@ -36,7 +36,7 @@
 <p>Debugging is finding the exact place where what you said and what you meant came apart.</p>
 <p>Engineers called small faults bugs long before this moth, and the method is older than the word. It has three steps. Reproduce it: make the fault happen again, on demand. Make it smaller: take things away until almost nothing is left and it is still wrong. Read it: go through what remains, one line at a time.</p>
 <p>Here is Day 6&rsquo;s program with one fault in it:</p>
-<pre class="codehilite"><code class="language-python">def due_today(task):
+<pre><code class="language-python">def due_today(task):
     return &quot;today&quot; in task
 
 tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
@@ -45,7 +45,6 @@ for task in tasks:
     if due_today(tasks):
         print(task)
 </code></pre>
-
 <p>It prints nothing, with no error. Run it again: nothing, every time. That is reproduced. Now cut the list down to <code>["call home today"]</code>. Still nothing, and less to read. Then make the function report what it was handed, with <code>print("handed:", task)</code> as its first line. It prints <code>handed: ['call home today']</code>. The square brackets give it away: the function was handed the whole list, not one task. Look at the <code>if</code> line: <code>tasks</code>, where you meant <code>task</code>. The fault is one letter in one place. The catalog calls this debugging.</p>
 <p>Now yours. Give the assistant your Day 6 program and ask it to plant one bug: the program must still run, and must do the wrong thing. Tell it not to say where. Then hunt with the three steps, and do not ask it for the place. You are done when you can point to it the way the operators did: this line, this word.</p>
 <p>Then ask the assistant to explain the bug it planted, and check the explanation like any other claim. Does it name the line you found? Does its reason match what you saw? Apply its fix and run the program again. An assistant will explain a bug wrongly in the same calm voice it uses when it is right. Write entry seven in the verification log: where the bug was, how you found it, and whether the explanation was true.</p>

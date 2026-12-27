@@ -36,7 +36,7 @@
 <p>A test is a case you chose, with the answer you already know, run against the program.</p>
 <p>Hamilton&rsquo;s team had asked the question before the flight: what should the computer do when it is overloaded? They decided the answer and made the software give it. Day 11 left you a brief. Today every sentence in it becomes a case.</p>
 <p>Python&rsquo;s word is <code>assert</code>. It states one thing that must be true. If it is true, nothing happens. If it is not, the machine stops.</p>
-<pre class="codehilite"><code class="language-python">def total_spent(amounts):
+<pre><code class="language-python">def total_spent(amounts):
     total = 0
     for amount in amounts:
         if amount &gt; 0:
@@ -46,17 +46,14 @@
 assert total_spent([41.5, 12.0]) == 53.5
 assert total_spent([]) == 0
 </code></pre>
-
 <p>Run it. It prints nothing, and silence is a pass. Now the hole from Day 11: a refund. Say the brief was fixed to read that a refund lowers the total. Work the answer by hand first. 41.5 spent and 41.5 returned is 0.</p>
-<pre class="codehilite"><code class="language-python">assert total_spent([41.5, -41.5]) == 0
+<pre><code class="language-python">assert total_spent([41.5, -41.5]) == 0
 </code></pre>
-
 <p>The machine stops: <code>AssertionError</code>. The function skips every negative amount, so it answered 41.5. The test knew the answer before the program did. The catalog calls this testing.</p>
 <p>Now yours. Take your brief. For each sentence choose one small case and work its answer by hand. Write five <code>assert</code> lines at the bottom of your made thing. One of them must come from the sentence about what counts as wrong.</p>
 <p>Then open the assistant and ask it for five more. Read each one. At least one will look like this:</p>
-<pre class="codehilite"><code class="language-python">assert total_spent([41.5]) == total_spent([41.5])
+<pre><code class="language-python">assert total_spent([41.5]) == total_spent([41.5])
 </code></pre>
-
 <p>It compares the program with itself. It passes whatever the function does. Here is how to catch its kind. Break the program on purpose: change the <code>+</code> to a <code>-</code>, and run. A real test stops the machine. A test that stays silent tests nothing. Delete it, and keep the ones that could fail. Then put the <code>+</code> back.</p>
 <p>Write entry twelve in the verification log: the test that tested nothing, and how you caught it. The tests stay in the program. They ship with it on Day 15.</p>
 <hr />

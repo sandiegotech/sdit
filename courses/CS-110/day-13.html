@@ -38,7 +38,7 @@
 <blockquote>
 <p>My list has the swell height in metres for seven mornings. On two mornings the buoy sent nothing, and I wrote 0. Print the average height of the mornings that have a reading.</p>
 </blockquote>
-<pre class="codehilite"><code class="language-python">swell = [1.2, 0, 0.9, 1.5, 0, 0.6, 1.8]
+<pre><code class="language-python">swell = [1.2, 0, 0.9, 1.5, 0, 0.6, 1.8]
 
 total = 0
 for height in swell:
@@ -48,7 +48,6 @@ for height in swell:
 average = total / len(swell)
 print(&quot;average swell:&quot;, round(average, 2), &quot;m&quot;)
 </code></pre>
-
 <p>It runs with no error and prints <code>average swell: 0.86 m</code>. <code>round</code> only trims the number to two decimal places. 0.86 m is a believable swell, and that is the trouble.</p>
 <p>Close the assistant. The method is Day 7&rsquo;s: make it smaller, until you can check it by hand. Change the list to <code>[2, 0, 4]</code>. Two mornings have a reading, 2 and 4, so the average is 3. Write 3 on paper. Then run it.</p>
 <p>It prints <code>2.0</code>. Now you know the program is wrong, and you have a case small enough to read. Read it line by line. One line does something the brief never asked for. Fix it. Run both lists again. The small one must print 3.0. Work out by hand what the seven mornings must print before you look.</p>

@@ -39,19 +39,17 @@
 <p>A loop is one instruction said again, with something different each time.</p>
 <p>Pachelbel wrote the bass line once. In his score it sounds twenty-eight times. Musicians call it a ground bass: the part that repeats while the rest changes. He did not write eight notes twenty-eight times over. He wrote them once and said: again.</p>
 <p>You have something to say again. On Day 3 you made five boxes. Put their names in one list, in square brackets, and do one thing to each:</p>
-<pre class="codehilite"><code class="language-python">day = [&quot;coffee&quot;, &quot;tide&quot;, &quot;tasks&quot;, &quot;sleep&quot;, &quot;surf&quot;]
+<pre><code class="language-python">day = [&quot;coffee&quot;, &quot;tide&quot;, &quot;tasks&quot;, &quot;sleep&quot;, &quot;surf&quot;]
 
 for thing in day:
     print(&quot;checked:&quot;, thing)
 </code></pre>
-
 <p>It prints five lines, <code>checked: coffee</code> down to <code>checked: surf</code>. Read the <code>for</code> line as the bass. The indented line under it is the instruction that repeats. <code>thing</code> is a box that holds a different item on every pass. The instruction is the same; what is in the box is not. The catalog calls this iteration, the first half of control flow.</p>
 <p>Write yours by hand, with the assistant closed. Your list, your one instruction. Say how many lines it will print before you run it.</p>
 <p>Now open the assistant and ask for a loop that counts down from ten. Do not run it yet. Write down the first and last numbers you expect. Here is the kind of answer that comes back:</p>
-<pre class="codehilite"><code class="language-python">for n in range(10, 0, -1):
+<pre><code class="language-python">for n in range(10, 0, -1):
     print(n)
 </code></pre>
-
 <p>It prints 10 down to 1 and never says 0. <code>range</code> stops one short of its second number. Is that wrong? It depends on what you meant, and you did not say. A loop that runs one pass too many or one too few has a name: off-by-one. It is one of the most common mistakes in programming, and it lives at the edges. Check the first pass and the last pass of whatever you were given. Write entry three in the verification log: what you asked, where it stopped, and where you meant it to stop.</p>
 <hr />
 <h2 id="carry-the-question">Carry the question</h2>

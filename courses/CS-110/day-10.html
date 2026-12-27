@@ -36,21 +36,19 @@
 <p>Some data is not a list but a lookup: you ask by name, not by place.</p>
 <p>That is how the Stone was opened. Nobody asked for the fortieth sign. They asked which signs go with <em>Ptolemy</em>. A name on one side, the thing that goes with it on the other: a pair.</p>
 <p>A Python dictionary holds pairs, in curly brackets. The name is called the key, and what goes with it is the value:</p>
-<pre class="codehilite"><code class="language-python">ships = {&quot;Odysseus&quot;: 12, &quot;Agamemnon&quot;: 100, &quot;Achilles&quot;: 50}
+<pre><code class="language-python">ships = {&quot;Odysseus&quot;: 12, &quot;Agamemnon&quot;: 100, &quot;Achilles&quot;: 50}
 
 print(ships[&quot;Achilles&quot;])
 </code></pre>
-
 <p>It prints <code>50</code>. The machine does not count along to a place. It is handed a key and gives back the value. Hand it a key that is not there, <code>ships["Hector"]</code>, and it stops: <code>KeyError: 'Hector'</code>. The catalog calls the dictionary a data structure, the second after Day 9&rsquo;s list.</p>
 <p><strong>A table of the work.</strong> A record of a made thing is a dictionary too:</p>
-<pre class="codehilite"><code class="language-python">made = {
+<pre><code class="language-python">made = {
     &quot;what&quot;: &quot;task filter&quot;,
     &quot;when&quot;: &quot;2027-01-25&quot;,
     &quot;where&quot;: &quot;CS-110/day05.py&quot;,
     &quot;showed&quot;: &quot;a loop and a branch&quot;,
 }
 </code></pre>
-
 <p>Four fields: what, when, where it is, what it showed. The same four every time. Put one record on each row of a spreadsheet, or save a list of them as a CSV file, and you have the smallest database there is. Your Portfolio reads one like it. Start yours today: one row for each thing you have made this semester, in any course.</p>
 <p>Today is also the Day 10 build: the first version of your made thing. Open the assistant and direct it. The program reads real data of yours, Day 9&rsquo;s file or a larger one, into lists and dictionaries. It is divided into named functions. It prints one true thing you did not know before you ran it: an amount by category, a count by sender. Read every line and mark the ones the assistant wrote. Find two places where it was wrong. Those are entries nine and ten in the verification log. Then give the program its own row in the table.</p>
 <hr />

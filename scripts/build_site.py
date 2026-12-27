@@ -48,7 +48,11 @@ def md_to_html(md_text: str) -> str:
         "fenced_code",
         "codehilite",
         "smarty",
-    ])
+    ], extension_configs={
+        # Plain code blocks whether or not Pygments happens to be installed
+        # (pytest pulls it in on CI), so the build is the same everywhere.
+        "codehilite": {"use_pygments": False},
+    })
 
 
 ANSWER_MARKER = "<!-- sdit:answer -->"

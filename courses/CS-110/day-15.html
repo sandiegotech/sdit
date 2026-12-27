@@ -36,12 +36,11 @@
 <p>Shipping means handing your instructions to someone who cannot ask you anything.</p>
 <p>Your write-up is the record cover. It is one page: what the program does, what it needs, how to run it, what a correct run prints, and how you know it works. That last part is your Day 12 tests and your Day 13 hand case.</p>
 <p><strong>Versions and version control.</strong> Never overwrite a draft. Keep every version, dated, so the distance between them can be seen. For code, and for any text that changes, the tool is version control. The common one is Git. In your program&rsquo;s folder:</p>
-<pre class="codehilite"><code>git init
+<pre><code>git init
 git add .
 git commit -m &quot;Say where bank.csv goes&quot;
 git log
 </code></pre>
-
 <p>The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. <code>git log</code> prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read.</p>
 <p>Now ship: the Day 15 build, in three acts.</p>
 <p><strong>The stranger.</strong> Give a classmate or a friend the folder and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.</p>

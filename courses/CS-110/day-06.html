@@ -45,7 +45,7 @@
 <p>A function is a set of steps with a name. Once it has the name, you never write the steps again. You say the name.</p>
 <p>Farmer wrote out how to boil macaroni once. One recipe later she needs it again, and she does not repeat it. &ldquo;Cook as for Boiled Macaroni&rdquo; stands in for the whole paragraph. White Sauce is a second name, with steps of its own.</p>
 <p>A recipe has four parts: a name, the things you hand it, the steps, and the thing that comes back. Here is Day 5&rsquo;s decision with the same four:</p>
-<pre class="codehilite"><code class="language-python">def due_today(task):
+<pre><code class="language-python">def due_today(task):
     return &quot;today&quot; in task
 
 tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
@@ -54,7 +54,6 @@ for task in tasks:
     if due_today(task):
         print(task)
 </code></pre>
-
 <p>It prints Day 5&rsquo;s two lines: <code>call home today</code> and <code>wax the board today</code>. <code>def</code> gives the steps a name. The <code>task</code> in brackets is what you hand in, called a parameter. <code>return</code> is what comes back: yes or no. Further down, <code>due_today(task)</code> is the program saying the name. Read the <code>if</code> line aloud: it is nearly a sentence. The catalog calls this defining and calling a function.</p>
 <p>Write yours by hand, with the assistant closed. Open your Day 5 program and find the decision: the question its <code>if</code> asks. Pull that question out into a function. Give it a name you would say out loud. Run it the way you ran Day 2&rsquo;s three lines. It should print exactly what it printed before.</p>
 <p>Then open the assistant, show it your function, and ask for five other names. Reject the vague ones. <code>check</code>, <code>process</code> and <code>handle</code> fit every function ever written. A good name tells you what comes back. Write entry six in the verification log: the names it offered, the one you kept, and why the others failed.</p>

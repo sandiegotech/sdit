@@ -53,13 +53,12 @@ And that has made all the difference.</p>
 <p>A branch is a decision the program makes without you.</p>
 <p>Frost&rsquo;s traveler decides once. Your program meets the fork every time it runs, and it does not stand there long. You gave it the rule in advance: <code>if</code> this is true, take this road; <code>else</code>, take the other.</p>
 <p>Put the fork inside Day 4&rsquo;s loop and the program decides once for every item:</p>
-<pre class="codehilite"><code class="language-python">tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
+<pre><code class="language-python">tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
 
 for task in tasks:
     if &quot;today&quot; in task:
         print(task)
 </code></pre>
-
 <p>It prints two lines: <code>call home today</code> and <code>wax the board today</code>. The <code>if</code> asks one question of each task, and the answer is only ever yes or no. Yes takes the indented road. No walks past. The catalog calls this selection, the second half of control flow.</p>
 <p>Now look at the rule the way Frost looks back at the road. It checks for a word. A task called &ldquo;not today, maybe never&rdquo; would print too. The program did what the rule said. The rule was not quite what you meant.</p>
 <p>Today is the Day 5 build. Open the assistant and direct it: about twenty lines of Python that loop over something of yours, a list of tasks, a text file, a folder, and make a decision about each item. Run it. Read every line aloud and say what it does. Then choose one item the rule should get wrong and run that. Two entries in the verification log, the request and the test, bring it to five.</p>
