@@ -154,59 +154,87 @@ Ten minutes. One painted cup, eight lines of poetry, one question. Mode 0: hands
 
 ### Day 02 — My Name Is Nobody
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. One cave, one lie that works, one shout that undoes it. Mode 0: hands only.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — Strangers at the Door
 
-Publishes Monday, 11 January 2027.
+Ten minutes. One painting, one supper, one old rule. Mode 0: hands only.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — The Bed Is Nailed to the Floor
 
-Publishes Monday, 18 January 2027.
+Ten minutes. One test, one bed, one thing only its maker knows. Mode 0: hands only.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — It Begins With Rage, Not War
 
-Publishes Monday, 25 January 2027.
+Ten minutes. One opening sentence, one quarrel, one emotion that costs an army. Mode 0: hands only.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — Hector Takes Off the Helmet
 
-Publishes Monday, 1 February 2027.
+Ten minutes. One painting, one frightened baby, one helmet on the ground. Mode 0: hands only.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — Priam Kisses the Hands
 
-Publishes Monday, 8 February 2027.
+Ten minutes. One painting, one old man on his knees, two enemies weeping. Mode 0: hands only.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — Two Laws on the Same Hot Day
 
-Publishes Monday, 15 February 2027.
+Ten minutes. One unburied body, one king, one niece, two laws. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — The First Jury
 
-Publishes Monday, 22 February 2027.
+Ten minutes. One hunted man, twelve citizens, one tied vote. Mode 0: hands only.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — The Strong Do What They Can
 
-Publishes Monday, 1 March 2027.
+Ten minutes. One small island, thirty-eight warships, one sentence about power. Mode 0: hands only.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — The Plague Tells the Truth
 
-Publishes Monday, 8 March 2027.
+Ten minutes. One painting, one proud speech, one epidemic, one examination. Mode 0: hands only.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — The Cave
 
-Publishes Monday, 15 March 2027.
+Ten minutes. One engraving, one cave, one climb back down. Mode 0: hands only.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — The Ring That Makes You Invisible
 
-Publishes Monday, 22 March 2027.
+Ten minutes. One shepherd, one gold ring, one test of your week. Mode 0: hands only.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — What the Music Does to the City
 
-Publishes Monday, 29 March 2027.
+Ten minutes. One marble column, one fifty-second song, one ban. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — Defend It Out Loud
 
-Publishes Monday, 5 April 2027.
+Ten minutes. One painting, one cup, the rules of your defense. Mode 0: hands only.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 

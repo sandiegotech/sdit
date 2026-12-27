@@ -13,6 +13,76 @@
           "n": 1,
           "path": "/courses/HUM-101/day-01",
           "title": "The Oldest Story Is About You"
+        },
+        {
+          "n": 2,
+          "path": "/courses/HUM-101/day-02",
+          "title": "My Name Is Nobody"
+        },
+        {
+          "n": 3,
+          "path": "/courses/HUM-101/day-03",
+          "title": "Strangers at the Door"
+        },
+        {
+          "n": 4,
+          "path": "/courses/HUM-101/day-04",
+          "title": "The Bed Is Nailed to the Floor"
+        },
+        {
+          "n": 5,
+          "path": "/courses/HUM-101/day-05",
+          "title": "It Begins With Rage, Not War"
+        },
+        {
+          "n": 6,
+          "path": "/courses/HUM-101/day-06",
+          "title": "Hector Takes Off the Helmet"
+        },
+        {
+          "n": 7,
+          "path": "/courses/HUM-101/day-07",
+          "title": "Priam Kisses the Hands"
+        },
+        {
+          "n": 8,
+          "path": "/courses/HUM-101/day-08",
+          "title": "Two Laws on the Same Hot Day"
+        },
+        {
+          "n": 9,
+          "path": "/courses/HUM-101/day-09",
+          "title": "The First Jury"
+        },
+        {
+          "n": 10,
+          "path": "/courses/HUM-101/day-10",
+          "title": "The Strong Do What They Can"
+        },
+        {
+          "n": 11,
+          "path": "/courses/HUM-101/day-11",
+          "title": "The Plague Tells the Truth"
+        },
+        {
+          "n": 12,
+          "path": "/courses/HUM-101/day-12",
+          "title": "The Cave"
+        },
+        {
+          "n": 13,
+          "path": "/courses/HUM-101/day-13",
+          "title": "The Ring That Makes You Invisible"
+        },
+        {
+          "n": 14,
+          "path": "/courses/HUM-101/day-14",
+          "title": "What the Music Does to the City"
+        },
+        {
+          "n": 15,
+          "path": "/courses/HUM-101/day-15",
+          "title": "Defend It Out Loud"
         }
       ],
       "planned": [
@@ -835,6 +905,76 @@
           "n": 1,
           "path": "/courses/MATH-110/day-01",
           "title": "Zoom In Until It's Straight"
+        },
+        {
+          "n": 2,
+          "path": "/courses/MATH-110/day-02",
+          "title": "Right Now Is Two Frames Apart"
+        },
+        {
+          "n": 3,
+          "path": "/courses/MATH-110/day-03",
+          "title": "The Closer You Get"
+        },
+        {
+          "n": 4,
+          "path": "/courses/MATH-110/day-04",
+          "title": "The Steepest Part of the Face"
+        },
+        {
+          "n": 5,
+          "path": "/courses/MATH-110/day-05",
+          "title": "A Square Grows by a Strip"
+        },
+        {
+          "n": 6,
+          "path": "/courses/MATH-110/day-06",
+          "title": "Felt in the Knees"
+        },
+        {
+          "n": 7,
+          "path": "/courses/MATH-110/day-07",
+          "title": "Gears Inside Gears"
+        },
+        {
+          "n": 8,
+          "path": "/courses/MATH-110/day-08",
+          "title": "The Buoy Is a Clock"
+        },
+        {
+          "n": 9,
+          "path": "/courses/MATH-110/day-09",
+          "title": "Half of What's Left"
+        },
+        {
+          "n": 10,
+          "path": "/courses/MATH-110/day-10",
+          "title": "The Racing Line"
+        },
+        {
+          "n": 11,
+          "path": "/courses/MATH-110/day-11",
+          "title": "Where the Pocket Becomes the Vert"
+        },
+        {
+          "n": 12,
+          "path": "/courses/MATH-110/day-12",
+          "title": "The Shadow of the Pier"
+        },
+        {
+          "n": 13,
+          "path": "/courses/MATH-110/day-13",
+          "title": "Somewhere You Went Exactly Average"
+        },
+        {
+          "n": 14,
+          "path": "/courses/MATH-110/day-14",
+          "title": "The Glide"
+        },
+        {
+          "n": 15,
+          "path": "/courses/MATH-110/day-15",
+          "title": "The Motion Study"
         }
       ],
       "planned": [
@@ -1045,6 +1185,76 @@
           "n": 1,
           "path": "/courses/PHYS-110/day-01",
           "title": "The Wave Is a Lecture"
+        },
+        {
+          "n": 2,
+          "path": "/courses/PHYS-110/day-02",
+          "title": "The Hammer and the Feather"
+        },
+        {
+          "n": 3,
+          "path": "/courses/PHYS-110/day-03",
+          "title": "Which Way Is the Push"
+        },
+        {
+          "n": 4,
+          "path": "/courses/PHYS-110/day-04",
+          "title": "Nothing Is Pushing"
+        },
+        {
+          "n": 5,
+          "path": "/courses/PHYS-110/day-05",
+          "title": "Twice the Board, Half the Turn"
+        },
+        {
+          "n": 6,
+          "path": "/courses/PHYS-110/day-06",
+          "title": "What Comes Back"
+        },
+        {
+          "n": 7,
+          "path": "/courses/PHYS-110/day-07",
+          "title": "The Rail That Holds"
+        },
+        {
+          "n": 8,
+          "path": "/courses/PHYS-110/day-08",
+          "title": "Lean Angle"
+        },
+        {
+          "n": 9,
+          "path": "/courses/PHYS-110/day-09",
+          "title": "Pumping"
+        },
+        {
+          "n": 10,
+          "path": "/courses/PHYS-110/day-10",
+          "title": "Two Boards in the Lineup"
+        },
+        {
+          "n": 11,
+          "path": "/courses/PHYS-110/day-11",
+          "title": "Where You Carry It"
+        },
+        {
+          "n": 12,
+          "path": "/courses/PHYS-110/day-12",
+          "title": "The Kickflip Has an Axis"
+        },
+        {
+          "n": 13,
+          "path": "/courses/PHYS-110/day-13",
+          "title": "Arms In"
+        },
+        {
+          "n": 14,
+          "path": "/courses/PHYS-110/day-14",
+          "title": "Predicted and Observed"
+        },
+        {
+          "n": 15,
+          "path": "/courses/PHYS-110/day-15",
+          "title": "The Maneuver"
         }
       ],
       "planned": [
@@ -1459,6 +1669,76 @@
           "n": 1,
           "path": "/courses/CS-110/day-01",
           "title": "The Very Fast, Very Literal Apprentice"
+        },
+        {
+          "n": 2,
+          "path": "/courses/CS-110/day-02",
+          "title": "The First Program Was Written by Hand"
+        },
+        {
+          "n": 3,
+          "path": "/courses/CS-110/day-03",
+          "title": "A Name for a Thing"
+        },
+        {
+          "n": 4,
+          "path": "/courses/CS-110/day-04",
+          "title": "Again, Again, Until"
+        },
+        {
+          "n": 5,
+          "path": "/courses/CS-110/day-05",
+          "title": "If It's Raining"
+        },
+        {
+          "n": 6,
+          "path": "/courses/CS-110/day-06",
+          "title": "Give the Move a Name"
+        },
+        {
+          "n": 7,
+          "path": "/courses/CS-110/day-07",
+          "title": "Where the Bug Was"
+        },
+        {
+          "n": 8,
+          "path": "/courses/CS-110/day-08",
+          "title": "Tools Closed"
+        },
+        {
+          "n": 9,
+          "path": "/courses/CS-110/day-09",
+          "title": "Lists of Things"
+        },
+        {
+          "n": 10,
+          "path": "/courses/CS-110/day-10",
+          "title": "Pairs of Things"
+        },
+        {
+          "n": 11,
+          "path": "/courses/CS-110/day-11",
+          "title": "What Did You Actually Want?"
+        },
+        {
+          "n": 12,
+          "path": "/courses/CS-110/day-12",
+          "title": "Prove It Works"
+        },
+        {
+          "n": 13,
+          "path": "/courses/CS-110/day-13",
+          "title": "Plausible Is Not True"
+        },
+        {
+          "n": 14,
+          "path": "/courses/CS-110/day-14",
+          "title": "Tools Closed, Again"
+        },
+        {
+          "n": 15,
+          "path": "/courses/CS-110/day-15",
+          "title": "Ship It"
         }
       ],
       "planned": [
@@ -2689,6 +2969,76 @@
           "n": 1,
           "path": "/courses/WKSP-101/day-01",
           "title": "Make Anything"
+        },
+        {
+          "n": 2,
+          "path": "/courses/WKSP-101/day-02",
+          "title": "The Room Has a Master in It"
+        },
+        {
+          "n": 3,
+          "path": "/courses/WKSP-101/day-03",
+          "title": "Small Enough to Finish"
+        },
+        {
+          "n": 4,
+          "path": "/courses/WKSP-101/day-04",
+          "title": "Three Photos and a Sentence"
+        },
+        {
+          "n": 5,
+          "path": "/courses/WKSP-101/day-05",
+          "title": "Measure Twice"
+        },
+        {
+          "n": 6,
+          "path": "/courses/WKSP-101/day-06",
+          "title": "The Tool Is a Teacher"
+        },
+        {
+          "n": 7,
+          "path": "/courses/WKSP-101/day-07",
+          "title": "Describe Before You Judge"
+        },
+        {
+          "n": 8,
+          "path": "/courses/WKSP-101/day-08",
+          "title": "Rough, Then Fine"
+        },
+        {
+          "n": 9,
+          "path": "/courses/WKSP-101/day-09",
+          "title": "The Thing Pushes Back"
+        },
+        {
+          "n": 10,
+          "path": "/courses/WKSP-101/day-10",
+          "title": "Halfway Is a Lie"
+        },
+        {
+          "n": 11,
+          "path": "/courses/WKSP-101/day-11",
+          "title": "Hands Only"
+        },
+        {
+          "n": 12,
+          "path": "/courses/WKSP-101/day-12",
+          "title": "A Picture Someone Could Build From"
+        },
+        {
+          "n": 13,
+          "path": "/courses/WKSP-101/day-13",
+          "title": "Finish Means Finished"
+        },
+        {
+          "n": 14,
+          "path": "/courses/WKSP-101/day-14",
+          "title": "Say It in Two Minutes"
+        },
+        {
+          "n": 15,
+          "path": "/courses/WKSP-101/day-15",
+          "title": "It Ships"
         }
       ],
       "planned": [

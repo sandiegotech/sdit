@@ -142,59 +142,87 @@ Ten minutes. One machine made of junk, one idea, one question. You will not inst
 
 ### Day 02 — The First Program Was Written by Hand
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. One table from 1843, your first three lines, and the first entry in a log you will keep all semester. Mode 2: tools open, every line verified.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — A Name for a Thing
 
-Publishes Monday, 11 January 2027.
+Ten minutes on the page. One clay tablet, five names, two changes. Mode 1: you write, the assistant only checks.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — Again, Again, Until
 
-Publishes Monday, 18 January 2027.
+Ten minutes on the page. Eight notes that repeat, one loop of your own, one edge to check. Mode 1: you write, the assistant gets audited.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — If It's Raining
 
-Publishes Monday, 25 January 2027.
+Ten minutes on the page. One fork in a wood, one rule, your first real program. Mode 2: tools open, every line verified.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — Give the Move a Name
 
-Publishes Monday, 1 February 2027.
+Ten minutes on the page. Two recipes, one name, one function of your own. Mode 1: you write, the assistant only suggests.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — Where the Bug Was
 
-Publishes Monday, 8 February 2027.
+Ten minutes on the page. One moth, one planted fault, one explanation to check. Mode 1: you hunt, the assistant gets audited.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — Tools Closed
 
-Publishes Monday, 15 February 2027.
+Ten minutes on the page, longer on paper. One program, one sentence, no assistant. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — Lists of Things
 
-Publishes Monday, 22 February 2027.
+Ten minutes on the page. One fleet, one list of yours, three questions. Mode 1: you write, the assistant gets checked.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — Pairs of Things
 
-Publishes Monday, 1 March 2027.
+Ten minutes on the page. One stone, one lookup, the first version of your made thing. Mode 2: tools open, every line verified.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — What Did You Actually Want?
 
-Publishes Monday, 8 March 2027.
+Ten minutes on the page. One patent drawing, one paragraph of yours, every gap counted. Mode 2: tools open, every line verified.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — Prove It Works
 
-Publishes Monday, 15 March 2027.
+Ten minutes on the page. One stack of paper, five tests of yours, five to audit. Mode 2: tools open, every line verified.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — Plausible Is Not True
 
-Publishes Monday, 22 March 2027.
+Ten minutes on the page. One fairy, one calm program, one sum by hand. Mode 1: you check, the assistant gets audited.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — Tools Closed, Again
 
-Publishes Monday, 29 March 2027.
+Ten minutes on the page, longer on paper. One bug, one sentence, no assistant. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — Ship It
 
-Publishes Monday, 5 April 2027.
+Ten minutes on the page. One record cover, one stranger, one defense. Mode 2: tools open, every line yours to explain.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 

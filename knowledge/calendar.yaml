@@ -18,7 +18,7 @@ publishing:
   # before this; later weeks sit in the backlog, built locally and kept out of
   # the deploy. Move it forward each Monday with the commit that releases the
   # week, so the site changes by decision, not by the clock.
-  released_through: {semester: 1, week: 1}
+  released_through: {semester: 1, week: 15}
   cadence_days: 7
   # A break pushes every later week back. Example:
   #   - {after: {semester: 1, week: 15}, weeks: 2}
