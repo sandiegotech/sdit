@@ -1,0 +1,65 @@
+
+<!doctype html>
+<!-- Generated from day-07.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Sixteen minutes of video, one bicycle, one question. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 07 — Gears Inside Gears — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-07" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-07-gears-inside-gears">Day 07 — Gears Inside Gears</h1>
+<p>Sixteen minutes of video, one bicycle, one question. Mode 0: hands only.</p>
+<hr />
+<h2 id="watch">Watch</h2>
+<p>Before you press play, picture a bicycle. Your feet turn the pedals. The pedals turn the back wheel through a chain and two toothed gears. The wheel rolls along the ground. Three things move, and each one moves only because the one before it did.</p>
+<div class="lesson-embed"><iframe src="https://www.youtube-nocookie.com/embed/YG15m2VwSjA" title="3Blue1Brown — Visualizing the chain rule and product rule" allowfullscreen loading="lazy"></iframe></div>
+
+<p>Grant Sanderson builds complicated functions out of simple ones in three ways: adding them, multiplying them, and putting one inside another. Watch the third most closely. He draws three number lines, nudges the top one, and follows the nudge down. That is the bicycle.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Put numbers on it. The front gear has 44 teeth and the back gear has 22, so one turn of the pedals is two turns of the wheel. The wheel is about 2 metres around, so one turn of the wheel is 2 metres of ground. How much ground is one turn of the pedals? Two times two: 4 metres.</p>
+<p>You multiplied. You did not add. Each link in the chain is a rate, so much of this for each one of that, and rates in a chain multiply. Change either gear and the answer changes in proportion.</p>
+<p>A bicycle&rsquo;s ratios are fixed. Most chains in the world are not. On Day 5 a square of side $s$ gained area at a rate of $2s$, a ratio that grows as the square does. Day 4 already dealt with that: zoom in on any curve and it behaves like a straight line, with one slope at that point. Zoomed in, every link is a gear with a fixed ratio for that instant. So you multiply the ratios, each one read where you are right now.</p>
+<p>Try it. A square&rsquo;s side grows 3 centimetres every second. Area changes $2s$ for each unit of side. Side changes 3 for each second. So area changes $2s \times 3 = 6s$ for each second. When the side is 10 centimetres, the square gains 60 square centimetres a second.</p>
+<p>Thompson&rsquo;s $dx$ from Day 5, the little bit, lets you write the bicycle in one line. Call a little pedal turn $dp$, the little wheel turn it causes $dw$, and the little piece of ground $dg$:</p>
+<p>$$\frac{dg}{dp} = \frac{dg}{dw} \times \frac{dw}{dp}$$</p>
+<p>The catalog for Calculus I calls this the chain rule. It has a sibling in the video, the product rule, which is Day 5&rsquo;s strips drawn on a rectangle. Both do the same job. They let you differentiate something built from parts when you know the parts.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Find a chain of three “depends on” in your day and ask how fast the end moves when the start moves.</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Find a chain of three “depends on” in your day and ask how fast the end moves when the start moves."></div>
+
+<p>That&rsquo;s it. <strong>Day 7 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapter 9, &ldquo;Introducing a Useful Dodge.&rdquo; When an expression is too tangled to differentiate directly, Thompson gives the tangled part a name of its own, the letter $u$. Then he differentiates twice and multiplies. His $u$ is the wheel.</p>
+<p><strong>Watch your own gears.</strong> Turn a bicycle upside down and stick a piece of tape on the back tyre. Turn the pedals once, slowly, by hand, and count how many times the tape comes round. The cassette is the stack of toothed gears on the back wheel. Shift the chain to a different one and count again.</p>
+<p><strong>Ask someone.</strong> Ask a cyclist or a bicycle mechanic: <em>&ldquo;How do you pick a gear for a hill, in numbers?&rdquo;</em> Listen for two tooth counts, one divided by the other. That is a rate, and they chose it for the slope.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 7 of 15 in this course · Semester 1, Week 7</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>The Buoy Is a Clock</strong><span class="lesson-tomorrow-sub">Tue · MATH 110 · The Mathematics of Motion</span><span class="lesson-tomorrow-cta">Publishes Monday, 15 February 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>The Rail That Holds</strong><span class="lesson-tomorrow-sub">Wed · PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Publishes Monday, 8 February 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
