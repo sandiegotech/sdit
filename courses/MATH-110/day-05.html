@@ -1,0 +1,67 @@
+
+<!doctype html>
+<!-- Generated from day-05.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes. One square, two strips, one rule. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 05 — A Square Grows by a Strip — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-05" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-05-a-square-grows-by-a-strip">Day 05 — A Square Grows by a Strip</h1>
+<p>Ten minutes. One square, two strips, one rule. Mode 0: hands only.</p>
+<hr />
+<h2 id="read">Read</h2>
+<p>Lay a square floor of small tiles, 100 tiles on a side. That is 10,000 tiles. Now make it one tile bigger each way, 101 on a side, and count what you had to add. One strip of 100 along the top. One strip of 100 down the side. One tile in the corner. Silvanus Thompson ran the same count in 1910, in chapter 4 of <em>Calculus Made Easy</em>:</p>
+<blockquote>
+<p>&ldquo;Suppose $x=100$ and $\therefore y=10{,}000$. Then let $x$ grow till it becomes $101$ (that is, let $dx=1$). Then the enlarged $y$ will be $101 \times 101 = 10{,}201$.&rdquo;</p>
+</blockquote>
+<p>His $x$ is the side. His $y$ is the area. His $dx$ is the little bit the side grew: one tile. The floor gained 201 tiles, two strips and a corner. Then he hears your objection before you make it:</p>
+<blockquote>
+<p>&ldquo;But, you will say, we neglected a whole unit.</p>
+<p>Well, try again, making $dx$ a still smaller bit.&rdquo;</p>
+</blockquote>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>The corner is the part to watch. Grow the side by one tile and the corner is 1 tile against 200 in the strips. Grow it by a tenth of a tile and the strips hold 20 tiles of area while the corner holds a hundredth of one. Shrink the growth again and the corner shrinks faster than the strips do. In the limit the corner is gone and only the strips are left.</p>
+<p>So the new area is two strips, each as long as the side and as thin as the growth. Divide the new area by the growth and you have a rate: two times the side. In symbols, the derivative of $x^2$ is $2x$. A square of side 100 gains area 200 times as fast as its side grows. A square of side 3 gains it 6 times as fast. Bigger squares grow faster because their strips are longer.</p>
+<p>The catalog for Calculus I calls this the power rule, and you did not memorize it. You drew it. Do the same with a cube and three thin slabs appear, one on each of three faces: the derivative of $x^3$ is $3x^2$. Set two shapes side by side, grow both, and the new parts add. That is the sum rule.</p>
+<p>The rules for derivatives are not new ideas. Each one is a shortcut for a zoom you have already done once by hand, written down so you never have to draw the strip again. In this course you draw the strip first.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Find a shape in the world and ask: if it grew a little, which part would be new?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Find a shape in the world and ask: if it grew a little, which part would be new?"></div>
+
+<p>That&rsquo;s it. <strong>Day 5 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapters 5 and 6: &ldquo;Next Stage. What to do with Constants&rdquo; and &ldquo;Sums, Differences, Products and Quotients.&rdquo; The same sliver, applied to every way two quantities can be combined. Thompson&rsquo;s own drawing of the growing square is in chapter 2, figures 1 to 3.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.youtube.com/watch?v=S0_qX4VJhMQ">Derivative formulas through geometry</a>, chapter 3 of 3Blue1Brown&rsquo;s <em>Essence of Calculus</em>, eighteen minutes. The square and the cube, drawn and animated, with the strips in colour.</p>
+<p><strong>Ask someone.</strong> A shaper carves a surfboard out of a foam block called a blank. Ask a shaper or a carpenter: <em>&ldquo;When you take a pass off a blank, how much volume did you remove, and how do you know?&rdquo;</em> Listen for length times width times a thin depth. That is a strip.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 5 of 15 in this course · Semester 1, Week 5</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Felt in the Knees</strong><span class="lesson-tomorrow-sub">Tue · MATH 110 · The Mathematics of Motion</span><span class="lesson-tomorrow-cta">Publishes Monday, 1 February 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Twice the Board, Half the Turn</strong><span class="lesson-tomorrow-sub">Wed · PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Publishes Monday, 25 January 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
