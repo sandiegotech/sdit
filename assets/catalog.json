@@ -86,25 +86,25 @@
           "n": 12,
           "title": "The Cave",
           "question": "What is the screen you take for the world, and who would you go back for?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "The Ring That Makes You Invisible",
           "question": "What would you do this week if you were certain no one could ever know?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "What the Music Does to the City",
           "question": "Name one album that changed how you behave. How?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "Defend It Out Loud",
           "question": "If someone asked you tonight what your made thing claims, in one sentence, could you say it?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -908,25 +908,25 @@
           "n": 12,
           "title": "The Shadow of the Pier",
           "question": "Find two things that change together and ask which is pulling which.",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Somewhere You Went Exactly Average",
           "question": "Predict something one hour ahead using only how fast it is changing now, and check.",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "The Glide",
           "question": "Pick one thing you want the most of and ask: the most of what, exactly, and against what constraint?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "The Motion Study",
           "question": "What did your moving thing turn out to be doing that you could not see before?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -1118,25 +1118,25 @@
           "n": 12,
           "title": "The Kickflip Has an Axis",
           "question": "Spin anything you can hold today about its three axes and feel which is easy.",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Arms In",
           "question": "Spin in a chair with your arms out and pull them in. Then ask what you did not change.",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Predicted and Observed",
           "question": "Measure one thing ten times today and ask why the answers differ.",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "The Maneuver",
           "question": "What does the lineup know that the diagram still does not?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -1532,25 +1532,25 @@
           "n": 12,
           "title": "Prove It Works",
           "question": "What is the case your program would get wrong that you haven't tried yet?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Plausible Is Not True",
           "question": "This week, where did you believe something because it was fluent?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Tools Closed, Again",
           "question": "What could you not do today without the tools \u2014 and is that acceptable to you?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "Ship It",
           "question": "What did the stranger need that you didn't think to say?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -2762,25 +2762,25 @@
           "n": 12,
           "title": "A Picture Someone Could Build From",
           "question": "Could someone build your thing from your log alone, with you out of the room?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Finish Means Finished",
           "question": "What on your build is still held together by your intention to fix it later?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Say It in Two Minutes",
-          "question": "Can you say what your build is in two minutes without the word \"basically\"?",
-          "publishes": "2027-03-29"
+          "question": "Can you say what your build is in two minutes without the word \u201cbasically\u201d?",
+          "publishes": null
         },
         {
           "n": 15,
           "title": "It Ships",
           "question": "What will you make next, now that you know you can finish?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
