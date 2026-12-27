@@ -1,0 +1,91 @@
+
+<!doctype html>
+<!-- Generated from day-14.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page, longer on paper. One bug, one sentence, no assistant. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 14 — Tools Closed, Again — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-14" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-14-tools-closed-again">Day 14 — Tools Closed, Again</h1>
+<p>Ten minutes on the page, longer on paper. One bug, one sentence, no assistant. Mode 0: hands only.</p>
+<hr />
+<h2 id="read">Read</h2>
+<pre class="codehilite"><code class="language-python">def label(height):
+    if height &gt; 1.5:
+        return &quot;big&quot;
+    if height &gt; 0.8:
+        return &quot;fun&quot;
+    return &quot;flat&quot;
+
+swell = [0.6, 1.5, 2.1, 0.8, 1.0, 0.4]
+counts = {&quot;big&quot;: 0, &quot;fun&quot;: 0, &quot;flat&quot;: 0}
+
+for place in range(1, len(swell)):
+    word = label(swell[place])
+    counts[word] = counts[word] + 1
+
+most = &quot;big&quot;
+for word in [&quot;fun&quot;, &quot;flat&quot;]:
+    if counts[word] &gt; counts[most]:
+        most = word
+
+print(&quot;mornings counted:&quot;, counts[&quot;big&quot;] + counts[&quot;fun&quot;] + counts[&quot;flat&quot;])
+print(&quot;big:&quot;, counts[&quot;big&quot;])
+print(&quot;fun:&quot;, counts[&quot;fun&quot;])
+print(&quot;flat:&quot;, counts[&quot;flat&quot;])
+print(&quot;most often:&quot;, most)
+</code></pre>
+
+<blockquote>
+<p>Write a function that takes a list of words and returns a dictionary: each word, and how many times it appears.</p>
+</blockquote>
+<p>Twenty lines and one sentence. It is meant to count how many of six mornings were big, fun and flat, and to say which came most often. It runs without an error, and one line is wrong. Do not run it. Close the assistant, and take out paper and a pen.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>What is yours is what you can still do with the tools closed.</p>
+<p>This is the second and last of the course&rsquo;s unassisted examinations. The catalog lists it as the Day 14 examination in code. Day 8 asked whether you can read what the machine was told. Today asks whether you can find where it was told wrong, and tell it yourself.</p>
+<p><strong>Part one.</strong> Find the bug and fix it. Run the program in your head, as on Day 8, with a column for <code>place</code>, for <code>word</code> and for each count. Write what the five <code>print</code> lines print. Six mornings went in. Then write the number of the faulty line, what it does, and the line as it should read.</p>
+<p><strong>Part two.</strong> Write the function from the sentence, by hand: a loop, a branch, a <code>return</code> and a dictionary. You need two things this course has not shown you. <code>counts["fun"] = 1</code> puts a new pair into a dictionary, and <code>"fun" in counts</code> asks whether a key is already there. Start from <code>counts = {}</code>, an empty dictionary. The sentence does not say what comes back for an empty list. Decide, and write your decision down.</p>
+<p>Commit to both parts in ink. Only then run the program as printed, and again with your fix. Type your function in and hand it a list with a repeated word, then an empty list. Where the page and the screen differ, find the first line where your reading parted from the machine&rsquo;s.</p>
+<p>The examination is marked pass or revise, as on Day 8, and both return at the end-of-year gate. If the moves are yours, this takes about fifteen minutes. If they belong to the assistant, this is where you find out.</p>
+<p>The verification log gets no entry today and stays at thirteen. One day is left: the made thing ships.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What could you not do today without the tools — and is that acceptable to you?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What could you not do today without the tools — and is that acceptable to you?"></div>
+
+<p>That&rsquo;s it. <strong>Day 14 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> The course&rsquo;s moves, one line each. A variable is a label on a box, and what is in the box can change (Day 3). A loop says one instruction again; check the first pass and the last (Day 4). A branch asks a question whose answer is yes or no (Day 5). A function has a name, takes things in and hands one thing back (Day 6). To find a fault, make it happen again, make it smaller, read it (Day 7). A list is asked by place, counting from 0 (Day 9). A dictionary is asked by key (Day 10). A brief says what goes in, what comes out and what counts as wrong (Day 11). A test is a case whose answer you already know (Day 12). A number that looks right gets checked by hand (Day 13). Put a mark beside each line you could do today on paper. The five outcomes these serve are on the <a href="/courses/CS-110/index.html">course page</a>.</p>
+<p><strong>Watch nothing.</strong> There is no second half today. Sit with the program instead. On paper, change the third height from <code>2.1</code> to <code>1.2</code> in your fixed version and write what the last line prints now. Two words tie. Say which one the program names, and which line decides it. Then run it and see.</p>
+<p><strong>Ask someone.</strong> Ask a teacher: <em>&ldquo;How do you know when a student actually knows it?&rdquo;</em> Listen for what they take away before they ask: the notes, the worked example, the friend in the next seat. Then listen for what they ask the student to do next.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 14 of 15 in this course · Semester 1, Week 14</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Ship It</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Publishes Monday, 5 April 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Say It in Two Minutes</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Publishes Monday, 29 March 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
