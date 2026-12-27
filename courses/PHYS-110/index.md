@@ -17,7 +17,7 @@ syllabus:
     independent: 6
   materials:
     - {title: "Apollo 15 hammer and feather drop (1971)", author: "NASA", edition: "Wikimedia Commons, public domain", access: open, cost: 0}
-    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Project Gutenberg #37729", access: open, cost: 0}
+    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Internet Archive", access: open, cost: 0}
     - {title: "Mathematical Principles of Natural Philosophy (Principia)", author: "Isaac Newton", edition: "Motte translation (1729), Internet Archive", access: open, cost: 0}
     - {title: "Frames of Reference (1960)", author: "Hume and Ivey, Physical Science Study Committee", edition: "Internet Archive", access: open, cost: 0}
     - {title: "MIT OpenCourseWare 8.01 Classical Mechanics, lectures 6, 8, 11 and 20", author: "Walter Lewin", edition: "CC BY-NC-SA", access: open, cost: 0}
@@ -82,7 +82,7 @@ Day 14 is the empirical replication lab. You reproduce a classic measurement —
 **Required materials**
 
 - *Apollo 15 hammer and feather drop (1971)*, NASA — Wikimedia Commons, public domain · open, free
-- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Project Gutenberg #37729 · open, free
+- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Internet Archive · open, free
 - *Mathematical Principles of Natural Philosophy (Principia)*, Isaac Newton — Motte translation (1729), Internet Archive · open, free
 - *Frames of Reference (1960)*, Hume and Ivey, Physical Science Study Committee — Internet Archive · open, free
 - *MIT OpenCourseWare 8.01 Classical Mechanics, lectures 6, 8, 11 and 20*, Walter Lewin — CC BY-NC-SA · open, free

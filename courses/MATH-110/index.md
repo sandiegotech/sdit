@@ -18,7 +18,7 @@ syllabus:
   materials:
     - {title: "Calculus Made Easy", author: "Silvanus P. Thompson", edition: "Project Gutenberg #33283 (1910)", access: open, cost: 0}
     - {title: "The Essence of Calculus (video series)", author: "Grant Sanderson (3Blue1Brown)", edition: "Official 3Blue1Brown channel", access: open, cost: 0}
-    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Project Gutenberg #37729", access: open, cost: 0}
+    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Internet Archive", access: open, cost: 0}
     - {title: "The Horse in Motion (1878)", author: "Eadweard Muybridge", edition: "Wikimedia Commons, public domain", access: open, cost: 0}
     - {title: "A smartphone with a free accelerometer app (Phyphox) and video frame-stepping", author: "RWTH Aachen University (Phyphox)", access: provided, cost: 0, note: "Open learner uses their own phone and the free Phyphox app."}
     - {title: "NOAA Tides and Currents, La Jolla station 9410230", author: "NOAA", edition: "Live predictions and observations, public domain", access: open, cost: 0}
@@ -76,7 +76,7 @@ One page a week opens the day, about ten minutes to read, with problems that sta
 
 - *Calculus Made Easy*, Silvanus P. Thompson — Project Gutenberg #33283 (1910) · open, free
 - *The Essence of Calculus (video series)*, Grant Sanderson (3Blue1Brown) — Official 3Blue1Brown channel · open, free
-- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Project Gutenberg #37729 · open, free
+- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Internet Archive · open, free
 - *The Horse in Motion (1878)*, Eadweard Muybridge — Wikimedia Commons, public domain · open, free
 - *A smartphone with a free accelerometer app (Phyphox) and video frame-stepping*, RWTH Aachen University (Phyphox) · provided in the room; open learner uses their own phone and the free Phyphox app
 - *NOAA Tides and Currents, La Jolla station 9410230*, NOAA — Live predictions and observations, public domain · open, free
