@@ -1,0 +1,80 @@
+
+<!doctype html>
+<!-- Generated from day-10.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One stone, one lookup, the first version of your made thing. Mode 2: tools open, every line verified.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 10 — Pairs of Things — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-10" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-10-pairs-of-things">Day 10 — Pairs of Things</h1>
+<p>Ten minutes on the page. One stone, one lookup, the first version of your made thing. Mode 2: tools open, every line verified.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/1280px-Rosetta_Stone.JPG" alt="A dark grey slab of stone with a broken top and broken corners, its face covered edge to edge in fine carved writing in three bands: picture signs at the top, a flowing script in the middle, Greek letters at the bottom" loading="lazy" />
+  <figcaption><strong>The Rosetta Stone.</strong> A decree of Egyptian priests for King Ptolemy V, carved in 196 BC, 112.3 cm high. British Museum. Photograph by Hans Hillewaert, 2007, Wikimedia Commons, CC BY-SA 4.0.</figcaption>
+</figure>
+
+<p>One decree, carved three times: in hieroglyphs at the top, in Demotic, the everyday Egyptian script, in the middle, and in Greek at the bottom. When the Stone was found in 1799, scholars could read the Greek and nobody could read the hieroglyphs. The Greek names the king. In the top band a few signs sit inside an oval ring. Thomas Young matched the ring to the name.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Some data is not a list but a lookup: you ask by name, not by place.</p>
+<p>That is how the Stone was opened. Nobody asked for the fortieth sign. They asked which signs go with <em>Ptolemy</em>. A name on one side, the thing that goes with it on the other: a pair.</p>
+<p>A Python dictionary holds pairs, in curly brackets. The name is called the key, and what goes with it is the value:</p>
+<pre class="codehilite"><code class="language-python">ships = {&quot;Odysseus&quot;: 12, &quot;Agamemnon&quot;: 100, &quot;Achilles&quot;: 50}
+
+print(ships[&quot;Achilles&quot;])
+</code></pre>
+
+<p>It prints <code>50</code>. The machine does not count along to a place. It is handed a key and gives back the value. Hand it a key that is not there, <code>ships["Hector"]</code>, and it stops: <code>KeyError: 'Hector'</code>. The catalog calls the dictionary a data structure, the second after Day 9&rsquo;s list.</p>
+<p><strong>A table of the work.</strong> A record of a made thing is a dictionary too:</p>
+<pre class="codehilite"><code class="language-python">made = {
+    &quot;what&quot;: &quot;task filter&quot;,
+    &quot;when&quot;: &quot;2027-01-25&quot;,
+    &quot;where&quot;: &quot;CS-110/day05.py&quot;,
+    &quot;showed&quot;: &quot;a loop and a branch&quot;,
+}
+</code></pre>
+
+<p>Four fields: what, when, where it is, what it showed. The same four every time. Put one record on each row of a spreadsheet, or save a list of them as a CSV file, and you have the smallest database there is. Your Portfolio reads one like it. Start yours today: one row for each thing you have made this semester, in any course.</p>
+<p>Today is also the Day 10 build: the first version of your made thing. Open the assistant and direct it. The program reads real data of yours, Day 9&rsquo;s file or a larger one, into lists and dictionaries. It is divided into named functions. It prints one true thing you did not know before you ran it: an amount by category, a count by sender. Read every line and mark the ones the assistant wrote. Find two places where it was wrong. Those are entries nine and ten in the verification log. Then give the program its own row in the table.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What pair do you look up more than once a day — and where is the key kept?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What pair do you look up more than once a day — and where is the key kept?"></div>
+
+<p>That&rsquo;s it. <strong>Day 10 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://en.wikipedia.org/wiki/Rosetta_Stone#Reading_the_Rosetta_Stone">Rosetta Stone, the section &ldquo;Reading the Rosetta Stone&rdquo;</a>, on Wikipedia. The Greek was translated in full by 1803. The hieroglyphs took until 1822, when Jean-François Champollion announced an alphabet built from royal names: Ptolemy on the Stone, Cleopatra on an obelisk. Count the years between the two dates. That is the price of a missing key.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.youtube.com/watch?v=klJBwnBHET8">The Rosetta Stone and what it actually says, with Ilona Regulski</a>, from the British Museum&rsquo;s <em>Curator&rsquo;s Corner</em>. Everyone knows what the Stone made possible. Few people know what the decree on it says. A curator reads it.</p>
+<p><strong>Ask someone.</strong> Ask a translator, or anyone who lives in two languages: <em>&ldquo;What&rsquo;s a word that doesn&rsquo;t map?&rdquo;</em> Listen for what they do instead of translating it. A dictionary gives one value for each key. A language does not, and they will tell you so at length.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 10 of 15 in this course · Semester 1, Week 10</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>What Did You Actually Want?</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Publishes Monday, 8 March 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Halfway Is a Lie</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Publishes Monday, 1 March 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
