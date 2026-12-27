@@ -18,7 +18,7 @@ syllabus:
   materials:
     - {title: "Calculus Made Easy", author: "Silvanus P. Thompson", edition: "Project Gutenberg #33283 (1910)", access: open, cost: 0}
     - {title: "The Essence of Calculus (video series)", author: "Grant Sanderson (3Blue1Brown)", edition: "Official 3Blue1Brown channel", access: open, cost: 0}
-    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Project Gutenberg #37729", access: open, cost: 0}
+    - {title: "Dialogues Concerning Two New Sciences", author: "Galileo Galilei", edition: "Crew and de Salvio translation (1914), Internet Archive", access: open, cost: 0}
     - {title: "The Horse in Motion (1878)", author: "Eadweard Muybridge", edition: "Wikimedia Commons, public domain", access: open, cost: 0}
     - {title: "A smartphone with a free accelerometer app (Phyphox) and video frame-stepping", author: "RWTH Aachen University (Phyphox)", access: provided, cost: 0, note: "Open learner uses their own phone and the free Phyphox app."}
     - {title: "NOAA Tides and Currents, La Jolla station 9410230", author: "NOAA", edition: "Live predictions and observations, public domain", access: open, cost: 0}
@@ -47,7 +47,7 @@ Calculus is the mathematics of motion, and you already know the motion. Every dr
 
 Taught as **The Mathematics of Motion**: ramp transitions, swell decay, the moment a turn is tightest. By the time limits and derivatives appear as symbols, they're descriptions of things you've watched happen — which is the only way the symbols ever meant anything to anyone.
 
-One page a week opens the day, about ten minutes to read, with problems that start in the world and end on the page. AI tools stay open for exploration; your own unassisted command of the material is examined, because the degree certifies you, not your tools.
+One page a week opens the day, about ten minutes to read, with problems that start in the world and end on the page. The fifteen days are Mode 0: hands only. AI tools stay open for exploration on the weekly problem sets; your own unassisted command of the material is examined, because the degree certifies you, not your tools.
 
 ## The Two Registers
 
@@ -76,7 +76,7 @@ One page a week opens the day, about ten minutes to read, with problems that sta
 
 - *Calculus Made Easy*, Silvanus P. Thompson — Project Gutenberg #33283 (1910) · open, free
 - *The Essence of Calculus (video series)*, Grant Sanderson (3Blue1Brown) — Official 3Blue1Brown channel · open, free
-- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Project Gutenberg #37729 · open, free
+- *Dialogues Concerning Two New Sciences*, Galileo Galilei — Crew and de Salvio translation (1914), Internet Archive · open, free
 - *The Horse in Motion (1878)*, Eadweard Muybridge — Wikimedia Commons, public domain · open, free
 - *A smartphone with a free accelerometer app (Phyphox) and video frame-stepping*, RWTH Aachen University (Phyphox) · provided in the room; open learner uses their own phone and the free Phyphox app
 - *NOAA Tides and Currents, La Jolla station 9410230*, NOAA — Live predictions and observations, public domain · open, free
@@ -103,7 +103,7 @@ A motion study: a real moving thing — a ride, a wave, a thrown object, a song'
 
 ## How You're Assessed
 
-- **Weekly problem sets** — AI tools open; what's graded is your setup, your verification, and your explanation.
+- **Weekly problem sets** — AI tools open (the day pages themselves are Mode 0); what's graded is your setup, your verification, and your explanation.
 - **The motion study**, presented and defended.
 - **Unassisted written examinations** — limits, derivatives, and modeling with the tools closed. AI-native, not AI-dependent.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
@@ -136,59 +136,87 @@ Ten minutes. One video, one trick, one question. No equations today. Mode 0: han
 
 ### Day 02 — Right Now Is Two Frames Apart
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. Twelve photographs of a horse, one word taken apart, one question. Mode 0: hands only.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — The Closer You Get
 
-Publishes Monday, 11 January 2027.
+Ten minutes. One runner, one wall, one word. Mode 0: hands only.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — The Steepest Part of the Face
 
-Publishes Monday, 18 January 2027.
+Seventeen minutes of video, one ramp, one question. Mode 0: hands only.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — A Square Grows by a Strip
 
-Publishes Monday, 25 January 2027.
+Ten minutes. One square, two strips, one rule. Mode 0: hands only.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — Felt in the Knees
 
-Publishes Monday, 1 February 2027.
+Ten minutes. One ramp, one bronze ball, four odd numbers. Mode 0: hands only.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — Gears Inside Gears
 
-Publishes Monday, 8 February 2027.
+Sixteen minutes of video, one bicycle, one question. Mode 0: hands only.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — The Buoy Is a Clock
 
-Publishes Monday, 15 February 2027.
+Ten minutes. One turning wheel, two waves, one question. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — Half of What's Left
 
-Publishes Monday, 22 February 2027.
+Fourteen minutes of video, one fading cymbal, one number. Mode 0: hands only.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — The Racing Line
 
-Publishes Monday, 1 March 2027.
+Ten minutes. One corner, one thrown ball, one choice to make. Mode 0: hands only.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — Where the Pocket Becomes the Vert
 
-Publishes Monday, 8 March 2027.
+Ten minutes. One concrete wall, one graph, one change of bend. Mode 0: hands only.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — The Shadow of the Pier
 
-Publishes Monday, 15 March 2027.
+Ten minutes. One pier, one tide, one equation differentiated once. Mode 0: hands only.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — Somewhere You Went Exactly Average
 
-Publishes Monday, 22 March 2027.
+Ten minutes. Two cameras, one promise, and your own data. Mode 0: hands only.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — The Glide
 
-Publishes Monday, 29 March 2027.
+Ten minutes. One cliff, one wing, two different best speeds. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — The Motion Study
 
-Publishes Monday, 5 April 2027.
+Two lines from 1910, one page, two minutes on your feet. Mode 0.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 

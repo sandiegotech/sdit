@@ -127,7 +127,7 @@ Three doors. Open one, or none — they'll be here tomorrow too.
 - Global English: short sentences, active voice, no untranslated slang. A California image (vert, lineup, pocket) is defined in one physical sentence the first time it appears.
 - Measurements in SI units. A customary unit may follow in parentheses when the workshop actually uses it.
 - Diagrams carry no baked-in English. Use a text-free figure or numbered callouts explained in the caption.
-- Math is LaTeX, never a screenshot of an equation.
+- ✓ Math is LaTeX, never a screenshot of an equation: `$...$` in a sentence, `$$...$$` on a line of its own. The build sets it as MathML. Only the commands listed in `scripts/mathml.py` are allowed; a new one is added there first. A dollar sign that is money is written `\$`.
 
 ## 6. Rights and the two licenses
 
@@ -239,7 +239,7 @@ Write the English source so a translator, a screen reader, and an offline reader
 - No US slang, sports idioms, or jokes that die in translation. If a local image earns its place, define the physical thing in one sentence.
 - Keep interface strings out of lesson Markdown. Chrome belongs in locale files when those files exist.
 - Illustrations are text-free, or they use numbered callouts. Captions live in Markdown.
-- Equations are LaTeX. The site may render them with KaTeX or MathML. Never paste a picture of a formula.
+- Equations are LaTeX. The build sets them as MathML. Never paste a picture of a formula.
 - New CSS uses logical properties (`margin-inline-start`, `padding-inline-end`, `text-align: start`) so a right-to-left edition can set `dir="rtl"` without a second stylesheet.
 - Set `lang` on the HTML root. Prefer Noto families when a locale needs a script the current fonts do not cover. For Arabic, the K–12 brief names Noto Naskh Arabic.
 - Translation workflow, when it starts: locked glossary, AI first pass tagged `ai-draft`, Weblate or Crowdin review, then `community-reviewed` or `verified`. Each translated lesson records `source_commit`, `translator_type`, `glossary_version`, and `reviewers`.

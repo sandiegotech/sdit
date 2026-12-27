@@ -1,0 +1,84 @@
+
+<!doctype html>
+<!-- Generated from day-06.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. Two recipes, one name, one function of your own. Mode 1: you write, the assistant only suggests.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 06 — Give the Move a Name — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-06" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-06-give-the-move-a-name">Day 06 — Give the Move a Name</h1>
+<p>Ten minutes on the page. Two recipes, one name, one function of your own. Mode 1: you write, the assistant only suggests.</p>
+<hr />
+<h2 id="read">Read</h2>
+<blockquote>
+<p><strong>Boiled Macaroni</strong><br />
+¾ cup macaroni broken in inch pieces<br />
+2 quarts boiling water<br />
+1 tablespoon salt<br />
+½ cup cream</p>
+<p>Cook macaroni in boiling salted water twenty minutes or until soft, drain in strainer, pour over it cold water to prevent pieces from adhering; add cream, reheat, and season with salt.</p>
+<p><strong>Macaroni with White Sauce</strong><br />
+¾ cup macaroni broken in inch pieces<br />
+2 quarts boiling water<br />
+1 tablespoon salt<br />
+1½ cups White Sauce</p>
+<p>Cook as for Boiled Macaroni, and reheat in White Sauce.</p>
+</blockquote>
+<p>Fannie Merritt Farmer, <a href="/courses/CS-110/resources/boston-cooking-school-cook-book.txt"><em>The Boston Cooking-School Cook Book</em></a>, first published in 1896. Read the second recipe again. Its whole method is one sentence, and the sentence holds no cooking. It holds two names.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>A function is a set of steps with a name. Once it has the name, you never write the steps again. You say the name.</p>
+<p>Farmer wrote out how to boil macaroni once. One recipe later she needs it again, and she does not repeat it. &ldquo;Cook as for Boiled Macaroni&rdquo; stands in for the whole paragraph. White Sauce is a second name, with steps of its own.</p>
+<p>A recipe has four parts: a name, the things you hand it, the steps, and the thing that comes back. Here is Day 5&rsquo;s decision with the same four:</p>
+<pre><code class="language-python">def due_today(task):
+    return &quot;today&quot; in task
+
+tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
+
+for task in tasks:
+    if due_today(task):
+        print(task)
+</code></pre>
+<p>It prints Day 5&rsquo;s two lines: <code>call home today</code> and <code>wax the board today</code>. <code>def</code> gives the steps a name. The <code>task</code> in brackets is what you hand in, called a parameter. <code>return</code> is what comes back: yes or no. Further down, <code>due_today(task)</code> is the program saying the name. Read the <code>if</code> line aloud: it is nearly a sentence. The catalog calls this defining and calling a function.</p>
+<p>Write yours by hand, with the assistant closed. Open your Day 5 program and find the decision: the question its <code>if</code> asks. Pull that question out into a function. Give it a name you would say out loud. Run it the way you ran Day 2&rsquo;s three lines. It should print exactly what it printed before.</p>
+<p>Then open the assistant, show it your function, and ask for five other names. Reject the vague ones. <code>check</code>, <code>process</code> and <code>handle</code> fit every function ever written. A good name tells you what comes back. Write entry six in the verification log: the names it offered, the one you kept, and why the others failed.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What do you do that you&rsquo;ve never named — and what would you call it?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What do you do that you&#x27;ve never named — and what would you call it?"></div>
+
+<p>That&rsquo;s it. <strong>Day 6 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://docs.python.org/3/tutorial/controlflow.html#defining-functions">Defining Functions</a>, section 4.8 of the official Python tutorial, free at docs.python.org. Read the first example, <code>fib</code>, and find the name, the parameter, and the steps. It prints and hands nothing back. A little further down, <code>fib2</code> returns a list. That difference is the one to notice.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.pbs.org/video/the-french-omlette-llslnf">Julia Child, &ldquo;The French Omlette&rdquo;</a>, an episode of <em>The French Chef</em>, twenty-nine minutes, on the PBS site under that spelling. Do not watch for the recipe. Watch for every move she gives a name to as her hands make it, and count them.</p>
+<p><strong>Ask someone.</strong> Ask a cook: <em>&ldquo;What&rsquo;s a move you do in the kitchen that has a name only in your head?&rdquo;</em> Listen for how fast the name comes. They have been saying it to themselves for years.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 6 of 15 in this course · Semester 1, Week 6</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-07.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Where the Bug Was</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-06.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>The Tool Is a Teacher</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

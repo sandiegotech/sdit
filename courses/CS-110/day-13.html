@@ -1,0 +1,81 @@
+
+<!doctype html>
+<!-- Generated from day-13.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One fairy, one calm program, one sum by hand. Mode 1: you check, the assistant gets audited.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 13 — Plausible Is Not True — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-13" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-13-plausible-is-not-true">Day 13 — Plausible Is Not True</h1>
+<p>Ten minutes on the page. One fairy, one calm program, one sum by hand. Mode 1: you check, the assistant gets audited.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Cottingley_Fairies_3.jpg/1280px-Cottingley_Fairies_3.jpg" alt="A sepia photograph of a girl with long curled hair and a large white bow, seen in profile among leaves and branches; in front of her face a small pale winged figure in a dress hangs in the air as if leaping" loading="lazy" />
+  <figcaption><strong>Frances and the Leaping Fairy.</strong> Elsie Wright and Frances Griffiths, Cottingley, England, August 1920. The third of five photographs. Public domain, Wikimedia Commons.</figcaption>
+</figure>
+
+<p>Two cousins made five of these. A photography expert studied the first negatives and found no trace of faking. Arthur Conan Doyle, the author of Sherlock Holmes, published the pictures in a magazine as evidence of fairies. In 1983 the cousins said how it was done: figures copied from a children&rsquo;s book, cut out of cardboard, and held up with hatpins. The expert was not wrong. The negatives were untouched. He had checked the negatives, and nobody had checked the fairy.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Looking right is not being right, and the gap is widest where you know least.</p>
+<p>An assistant writes the way that photograph looks: complete and calm. Here is a brief somebody else wrote, and the program an assistant wrote for it.</p>
+<blockquote>
+<p>My list has the swell height in metres for seven mornings. On two mornings the buoy sent nothing, and I wrote 0. Print the average height of the mornings that have a reading.</p>
+</blockquote>
+<pre><code class="language-python">swell = [1.2, 0, 0.9, 1.5, 0, 0.6, 1.8]
+
+total = 0
+for height in swell:
+    if height &gt; 0:
+        total = total + height
+
+average = total / len(swell)
+print(&quot;average swell:&quot;, round(average, 2), &quot;m&quot;)
+</code></pre>
+<p>It runs with no error and prints <code>average swell: 0.86 m</code>. <code>round</code> only trims the number to two decimal places. 0.86 m is a believable swell, and that is the trouble.</p>
+<p>Close the assistant. The method is Day 7&rsquo;s: make it smaller, until you can check it by hand. Change the list to <code>[2, 0, 4]</code>. Two mornings have a reading, 2 and 4, so the average is 3. Write 3 on paper. Then run it.</p>
+<p>It prints <code>2.0</code>. Now you know the program is wrong, and you have a case small enough to read. Read it line by line. One line does something the brief never asked for. Fix it. Run both lists again. The small one must print 3.0. Work out by hand what the seven mornings must print before you look.</p>
+<p>Then open the assistant. Give it the brief, the first program and the answer 0.86, and ask one question: is this correct? Check what it says against your paper. Write entry thirteen in the verification log: what it answered, what your hand case showed, and which came first.</p>
+<p>Last, do it to your own program. Choose one number your made thing prints. Cut its data down to three lines, work the answer by hand, and compare. If they agree, add the case as a Day 12 <code>assert</code>. If they do not, you have found today what a stranger would have found on Day 15.</p>
+<p>The catalog files this under debugging, though nothing crashed. Verification is not distrust. It is the job.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>This week, where did you believe something because it was fluent?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="This week, where did you believe something because it was fluent?"></div>
+
+<p>That&rsquo;s it. <strong>Day 13 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://en.wikipedia.org/wiki/Cottingley_Fairies">Cottingley Fairies</a>, on Wikipedia. Read for Doyle, not for the girls. He wanted the fairies to be real, and he had invented the most careful detective in fiction. Each expert gave him a narrow answer, and he heard a yes. His own account is <a href="https://www.gutenberg.org/ebooks/47506"><em>The Coming of the Fairies</em></a>, 1922, free at Project Gutenberg. Read the first chapter and mark each place where he checks something himself.</p>
+<p><strong>Watch the other half.</strong> <a href="https://en.wikipedia.org/wiki/FairyTale:_A_True_Story"><em>FairyTale: A True Story</em></a>, 1997, directed by Charles Sturridge. The film is in copyright, so borrow or stream it. It is loosely based on the case. Watch how the adults decide what to believe, and notice who asks to see how the picture was made.</p>
+<p><strong>Ask someone.</strong> Ask a journalist or an editor: <em>&ldquo;How do you check a thing that sounds right?&rdquo;</em> Listen for the second source. They will not tell you they trust nobody. They will tell you what they do before they print it.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 13 of 15 in this course · Semester 1, Week 13</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-14.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Tools Closed, Again</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-13.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Finish Means Finished</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+<!doctype html>
+<!-- Generated from day-03.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One clay tablet, five names, two changes. Mode 1: you write, the assistant only checks.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 03 — A Name for a Thing — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-03" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-03-a-name-for-a-thing">Day 03 — A Name for a Thing</h1>
+<p>Ten minutes on the page. One clay tablet, five names, two changes. Mode 1: you write, the assistant only checks.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Early_writing_tablet_recording_the_allocation_of_beer.jpg/1280px-Early_writing_tablet_recording_the_allocation_of_beer.jpg" alt="A small tan clay tablet divided by scratched lines into boxes; each box holds a few drawn signs, among them a jar with a pointed base, beside round and crescent-shaped dents" loading="lazy" />
+  <figcaption><strong>A record of beer.</strong> Clay tablet, probably southern Iraq, 3100–3000 BC, 9.4 cm on its long side. British Museum. Photograph by BabelStone, 2012, Wikimedia Commons, CC BY-SA 3.0.</figcaption>
+</figure>
+
+<p>This fits in your palm. It is among the oldest writing there is, and it is not a poem or a prayer. It is a record of beer handed out as rations. Look at the boxes scratched into the clay. The jar with the pointed base is the sign for beer. The round dents beside it are the amount. One box, one sign, one quantity.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Writing began as a label on a quantity. Nobody on this tablet is telling a story. Someone needed to remember how much, of what, and could not afford to hold it in their head. So they drew a box, put a sign in it, and pressed in a number.</p>
+<p>A variable is that box. It has a label, and it holds one thing. The thing can change while the label stays. Tomorrow&rsquo;s tablet has the same jar sign and a different count.</p>
+<p>Here is a day, written the way the clay would write it:</p>
+<pre><code class="language-python">coffees = 2
+tide = &quot;low at 14:10&quot;
+tasks_left = 5
+hours_slept = 6.5
+surfed = False
+
+coffees = coffees + 1
+tasks_left = tasks_left - 1
+
+print(coffees, tasks_left)
+</code></pre>
+<p>It prints <code>3 4</code>. Read the first five lines as five boxes. The label is on the left, and the <code>=</code> means &ldquo;put this in the box.&rdquo; It does not mean &ldquo;equals.&rdquo; That is why <code>coffees = coffees + 1</code> is not nonsense. It says: look in the box, add one, put the result back. The label never moved.</p>
+<p>Notice the boxes do not all hold the same kind of thing. Two hold whole numbers, one holds text, one holds a number with a fraction, one holds a yes or a no. The scribe had this too: a jar is not a head, and you do not add them. The catalog calls today&rsquo;s subject variables and types. The clay calls it bookkeeping.</p>
+<p>Now write yours, by hand, with the assistant closed. Five things about your day, each with a name you would say out loud. Then change two of them and print them. Run it the way you ran Day 2&rsquo;s three lines. Before you run it, say what it will print.</p>
+<p>Then open the assistant and ask one question: what kind of thing does each of my boxes hold? Check its answer against your own. Write entry two in the verification log: what you asked, what came back, and whether it was true.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What do you keep track of in your head that deserves a label and a box?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What do you keep track of in your head that deserves a label and a box?"></div>
+
+<p>That&rsquo;s it. <strong>Day 3 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://en.wikipedia.org/wiki/Cuneiform#History">Cuneiform, the History section</a>, on Wikipedia. Before tablets there were clay tokens: small clay shapes that stood for sheep or jars, sealed inside a clay ball. Read how the tokens became marks. It is the same move you made today, from the thing to its label.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.youtube.com/watch?v=XVmsfL5LG90">How to write cuneiform, with Irving Finkel</a>, from the British Museum. A curator presses signs into clay with a plain stick and shows how little the tool needs to be. Watch his hands, not the script.</p>
+<p><strong>Ask someone.</strong> Ask someone who runs a small business: <em>&ldquo;What&rsquo;s the one number you check every morning?&rdquo;</em> Listen for the name they give it. A number somebody checks every day always has a name, and the name is older than any software they keep it in.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 3 of 15 in this course · Semester 1, Week 3</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-04.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Again, Again, Until</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-03.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Small Enough to Finish</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

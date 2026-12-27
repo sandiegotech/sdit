@@ -1,0 +1,68 @@
+
+<!doctype html>
+<!-- Generated from day-09.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fourteen minutes of video, one fading cymbal, one number. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 09 — Half of What's Left — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-09" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-09-half-of-whats-left">Day 09 — Half of What&rsquo;s Left</h1>
+<p>Fourteen minutes of video, one fading cymbal, one number. Mode 0: hands only.</p>
+<hr />
+<h2 id="watch">Watch</h2>
+<p>Before you press play, strike something that rings: a cymbal, a glass, a pot lid. Listen to it fade. It drops quickly at first, then slowly, and you cannot say when it stopped.</p>
+<div class="lesson-embed"><iframe src="https://www.youtube-nocookie.com/embed/m2MIpDrF7Es" title="3Blue1Brown — What's so special about Euler's number e?" allowfullscreen loading="lazy"></iframe></div>
+
+<p>Grant Sanderson starts with a quantity that doubles every day and asks how fast it is growing. Watch for the moment the answer turns out to be the quantity itself, times a fixed number. Then watch him look for the one case where that fixed number is 1.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Put a meter on the cymbal. Say it reads 80 when you strike it. One second later it reads 40. Then 20. Then 10.</p>
+<p>It did not lose the same amount each second. It lost 40, then 20, then 10. It lost the same fraction: half of what was left.</p>
+<p>So how fast it fades depends on how much is there. Loud, it fades fast. Quiet, it fades slowly. The rate of change is proportional to the amount. Day 3 met this in a dying swell, lower each hour by a share of what it was. A wetsuit on a railing dries the same way: the wetter it is, the faster it loses water.</p>
+<p>Growth runs the same rule the other way. The video&rsquo;s doubling quantity is <math><mrow><msup><mn>2</mn><mi>t</mi></msup></mrow></math>. The more there is, the faster it grows, and its derivative is <math><mrow><msup><mn>2</mn><mi>t</mi></msup></mrow></math> times a fixed number, about 0.69. Change the base and that number changes. For one base it is exactly 1. That base is 2.71828…, and it is called <math><mrow><mi>e</mi></mrow></math>.</p>
+<p>So <math><mrow><msup><mi>e</mi><mi>t</mi></msup></mrow></math> is the function that is its own derivative. At every moment its slope equals its height. The catalog for Calculus I calls it the exponential function.</p>
+<p>Every other case is <math><mrow><msup><mi>e</mi><mi>t</mi></msup></mrow></math> with the clock run faster, slower, or backward. Write the clock speed as <math><mrow><mi>k</mi></mrow></math>. Day 7&rsquo;s chain rule gives the derivative:</p>
+<p><math display="block"><mrow><mfrac><mrow><mi>d</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mspace width="0.167em"/><msup><mi>e</mi><mrow><mi>k</mi><mi>t</mi></mrow></msup><mo>=</mo><mi>k</mi><mspace width="0.167em"/><msup><mi>e</mi><mrow><mi>k</mi><mi>t</mi></mrow></msup></mrow></math></p>
+<p>The rate of change is <math><mrow><mi>k</mi></mrow></math> times the amount. That is the cymbal. For growth <math><mrow><mi>k</mi></mrow></math> is positive. For decay it is negative. The cymbal that halves each second is <math><mrow><mn>80</mn><mspace width="0.167em"/><msup><mi>e</mi><mrow><mo form="prefix">−</mo><mn>0.69</mn><mi>t</mi></mrow></msup></mrow></math>. At 3 seconds that gives 10, as the meter did.</p>
+<p>You now have every rule this course teaches: the power and sum rules from Day 5, the product and chain rules from Day 7, sine and cosine from Day 8, and <math><mrow><msup><mi>e</mi><mi>t</mi></msup></mrow></math> today.</p>
+<p>The first unassisted sitting follows this day. Tools closed. You find one limit by zooming. You take one derivative from the definition, two frames squeezed together. Then you apply the rules by hand to functions you have not seen. The rules have to live in your hand before your hand can check what a machine gives back.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Find one thing today that loses a fixed fraction, not a fixed amount, each hour.</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Find one thing today that loses a fixed fraction, not a fixed amount, each hour."></div>
+
+<p>That&rsquo;s it. <strong>Day 9 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapter 14, &ldquo;On true Compound Interest and the Law of Organic Growth.&rdquo; Thompson reaches 2.71828 by paying interest more and more often, and calls the number epsilon. Late in the chapter, under &ldquo;The Die-away Curve,&rdquo; he writes the cooling of a hot body and the leaking away of an electric charge as the same curve.</p>
+<p><strong>Hear the other half.</strong> Strike a cymbal once, hold your phone near it, and record until you hear nothing. Open the recording in any app that draws the sound as a shape. The outline falls steeply, then levels out, and never quite touches the line. Measure how long it takes to fall to half its height. Then measure the next halving.</p>
+<p><strong>Ask someone.</strong> Ask a sound engineer: <em>&ldquo;How long is a reverb tail, and how do you decide where it ends?&rdquo;</em> A reverb tail is the sound that lingers in a room after the source stops. Listen for a fixed drop, not silence. They pick a level and call that the end.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 9 of 15 in this course · Semester 1, Week 9</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/MATH-110/day-10.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>The Racing Line</strong><span class="lesson-tomorrow-sub">Tue · MATH 110 · The Mathematics of Motion</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/PHYS-110/day-09.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Pumping</strong><span class="lesson-tomorrow-sub">Wed · PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

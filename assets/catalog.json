@@ -13,6 +13,76 @@
           "n": 1,
           "path": "/courses/HUM-101/day-01",
           "title": "The Oldest Story Is About You"
+        },
+        {
+          "n": 2,
+          "path": "/courses/HUM-101/day-02",
+          "title": "My Name Is Nobody"
+        },
+        {
+          "n": 3,
+          "path": "/courses/HUM-101/day-03",
+          "title": "Strangers at the Door"
+        },
+        {
+          "n": 4,
+          "path": "/courses/HUM-101/day-04",
+          "title": "The Bed Is Nailed to the Floor"
+        },
+        {
+          "n": 5,
+          "path": "/courses/HUM-101/day-05",
+          "title": "It Begins With Rage, Not War"
+        },
+        {
+          "n": 6,
+          "path": "/courses/HUM-101/day-06",
+          "title": "Hector Takes Off the Helmet"
+        },
+        {
+          "n": 7,
+          "path": "/courses/HUM-101/day-07",
+          "title": "Priam Kisses the Hands"
+        },
+        {
+          "n": 8,
+          "path": "/courses/HUM-101/day-08",
+          "title": "Two Laws on the Same Hot Day"
+        },
+        {
+          "n": 9,
+          "path": "/courses/HUM-101/day-09",
+          "title": "The First Jury"
+        },
+        {
+          "n": 10,
+          "path": "/courses/HUM-101/day-10",
+          "title": "The Strong Do What They Can"
+        },
+        {
+          "n": 11,
+          "path": "/courses/HUM-101/day-11",
+          "title": "The Plague Tells the Truth"
+        },
+        {
+          "n": 12,
+          "path": "/courses/HUM-101/day-12",
+          "title": "The Cave"
+        },
+        {
+          "n": 13,
+          "path": "/courses/HUM-101/day-13",
+          "title": "The Ring That Makes You Invisible"
+        },
+        {
+          "n": 14,
+          "path": "/courses/HUM-101/day-14",
+          "title": "What the Music Does to the City"
+        },
+        {
+          "n": 15,
+          "path": "/courses/HUM-101/day-15",
+          "title": "Defend It Out Loud"
         }
       ],
       "planned": [
@@ -32,79 +102,79 @@
           "n": 3,
           "title": "Strangers at the Door",
           "question": "Who fed you before they knew your name, and what did they get for it?",
-          "publishes": "2027-01-11"
+          "publishes": null
         },
         {
           "n": 4,
           "title": "The Bed Is Nailed to the Floor",
           "question": "What have you made that only you could describe from the inside?",
-          "publishes": "2027-01-18"
+          "publishes": null
         },
         {
           "n": 5,
           "title": "It Begins With Rage, Not War",
           "question": "What did the last anger you felt actually protect?",
-          "publishes": "2027-01-25"
+          "publishes": null
         },
         {
           "n": 6,
           "title": "Hector Takes Off the Helmet",
           "question": "Who is the Hector in a conflict you are part of, and have you let yourself see him at home?",
-          "publishes": "2027-02-01"
+          "publishes": null
         },
         {
           "n": 7,
           "title": "Priam Kisses the Hands",
           "question": "Who would you have to sit across from to end the longest fight you are in?",
-          "publishes": "2027-02-08"
+          "publishes": null
         },
         {
           "n": 8,
           "title": "Two Laws on the Same Hot Day",
           "question": "Name a fight you are in where the other side is also right. What does that change?",
-          "publishes": "2027-02-15"
+          "publishes": null
         },
         {
           "n": 9,
           "title": "The First Jury",
           "question": "What loop are you in that only a third party could break?",
-          "publishes": "2027-02-22"
+          "publishes": null
         },
         {
           "n": 10,
           "title": "The Strong Do What They Can",
           "question": "Where in your life is someone telling you the truth about power, and are you answering with hope?",
-          "publishes": "2027-03-01"
+          "publishes": null
         },
         {
           "n": 11,
           "title": "The Plague Tells the Truth",
           "question": "What did the last crisis reveal about a group you belong to that the group's own story left out?",
-          "publishes": "2027-03-08"
+          "publishes": null
         },
         {
           "n": 12,
           "title": "The Cave",
           "question": "What is the screen you take for the world, and who would you go back for?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "The Ring That Makes You Invisible",
           "question": "What would you do this week if you were certain no one could ever know?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "What the Music Does to the City",
           "question": "Name one album that changed how you behave. How?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "Defend It Out Loud",
           "question": "If someone asked you tonight what your made thing claims, in one sentence, could you say it?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -835,6 +905,76 @@
           "n": 1,
           "path": "/courses/MATH-110/day-01",
           "title": "Zoom In Until It's Straight"
+        },
+        {
+          "n": 2,
+          "path": "/courses/MATH-110/day-02",
+          "title": "Right Now Is Two Frames Apart"
+        },
+        {
+          "n": 3,
+          "path": "/courses/MATH-110/day-03",
+          "title": "The Closer You Get"
+        },
+        {
+          "n": 4,
+          "path": "/courses/MATH-110/day-04",
+          "title": "The Steepest Part of the Face"
+        },
+        {
+          "n": 5,
+          "path": "/courses/MATH-110/day-05",
+          "title": "A Square Grows by a Strip"
+        },
+        {
+          "n": 6,
+          "path": "/courses/MATH-110/day-06",
+          "title": "Felt in the Knees"
+        },
+        {
+          "n": 7,
+          "path": "/courses/MATH-110/day-07",
+          "title": "Gears Inside Gears"
+        },
+        {
+          "n": 8,
+          "path": "/courses/MATH-110/day-08",
+          "title": "The Buoy Is a Clock"
+        },
+        {
+          "n": 9,
+          "path": "/courses/MATH-110/day-09",
+          "title": "Half of What's Left"
+        },
+        {
+          "n": 10,
+          "path": "/courses/MATH-110/day-10",
+          "title": "The Racing Line"
+        },
+        {
+          "n": 11,
+          "path": "/courses/MATH-110/day-11",
+          "title": "Where the Pocket Becomes the Vert"
+        },
+        {
+          "n": 12,
+          "path": "/courses/MATH-110/day-12",
+          "title": "The Shadow of the Pier"
+        },
+        {
+          "n": 13,
+          "path": "/courses/MATH-110/day-13",
+          "title": "Somewhere You Went Exactly Average"
+        },
+        {
+          "n": 14,
+          "path": "/courses/MATH-110/day-14",
+          "title": "The Glide"
+        },
+        {
+          "n": 15,
+          "path": "/courses/MATH-110/day-15",
+          "title": "The Motion Study"
         }
       ],
       "planned": [
@@ -854,79 +994,79 @@
           "n": 3,
           "title": "The Closer You Get",
           "question": "Name something in your day that approaches but never arrives.",
-          "publishes": "2027-01-11"
+          "publishes": null
         },
         {
           "n": 4,
           "title": "The Steepest Part of the Face",
           "question": "Stand on any slope and ask: how steep is it here, and where is it steepest?",
-          "publishes": "2027-01-18"
+          "publishes": null
         },
         {
           "n": 5,
           "title": "A Square Grows by a Strip",
           "question": "Find a shape in the world and ask: if it grew a little, which part would be new?",
-          "publishes": "2027-01-25"
+          "publishes": null
         },
         {
           "n": 6,
           "title": "Felt in the Knees",
           "question": "What did you feel today that was acceleration, not speed?",
-          "publishes": "2027-02-01"
+          "publishes": null
         },
         {
           "n": 7,
           "title": "Gears Inside Gears",
-          "question": "Find a chain of three \"depends on\" in your day and ask how fast the end moves when the start moves.",
-          "publishes": "2027-02-08"
+          "question": "Find a chain of three \u201cdepends on\u201d in your day and ask how fast the end moves when the start moves.",
+          "publishes": null
         },
         {
           "n": 8,
           "title": "The Buoy Is a Clock",
           "question": "Watch something that repeats and ask: when is it moving fastest, and where is it then?",
-          "publishes": "2027-02-15"
+          "publishes": null
         },
         {
           "n": 9,
           "title": "Half of What's Left",
           "question": "Find one thing today that loses a fixed fraction, not a fixed amount, each hour.",
-          "publishes": "2027-02-22"
+          "publishes": null
         },
         {
           "n": 10,
           "title": "The Racing Line",
           "question": "Find a decision you make every day that is a maximum or a minimum, and ask what you are trading off.",
-          "publishes": "2027-03-01"
+          "publishes": null
         },
         {
           "n": 11,
           "title": "Where the Pocket Becomes the Vert",
           "question": "Look at any curve today, in the world or on a chart, and ask: where does it change from cupping to flattening?",
-          "publishes": "2027-03-08"
+          "publishes": null
         },
         {
           "n": 12,
           "title": "The Shadow of the Pier",
           "question": "Find two things that change together and ask which is pulling which.",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Somewhere You Went Exactly Average",
           "question": "Predict something one hour ahead using only how fast it is changing now, and check.",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "The Glide",
           "question": "Pick one thing you want the most of and ask: the most of what, exactly, and against what constraint?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "The Motion Study",
           "question": "What did your moving thing turn out to be doing that you could not see before?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -1045,6 +1185,76 @@
           "n": 1,
           "path": "/courses/PHYS-110/day-01",
           "title": "The Wave Is a Lecture"
+        },
+        {
+          "n": 2,
+          "path": "/courses/PHYS-110/day-02",
+          "title": "The Hammer and the Feather"
+        },
+        {
+          "n": 3,
+          "path": "/courses/PHYS-110/day-03",
+          "title": "Which Way Is the Push"
+        },
+        {
+          "n": 4,
+          "path": "/courses/PHYS-110/day-04",
+          "title": "Nothing Is Pushing"
+        },
+        {
+          "n": 5,
+          "path": "/courses/PHYS-110/day-05",
+          "title": "Twice the Board, Half the Turn"
+        },
+        {
+          "n": 6,
+          "path": "/courses/PHYS-110/day-06",
+          "title": "What Comes Back"
+        },
+        {
+          "n": 7,
+          "path": "/courses/PHYS-110/day-07",
+          "title": "The Rail That Holds"
+        },
+        {
+          "n": 8,
+          "path": "/courses/PHYS-110/day-08",
+          "title": "Lean Angle"
+        },
+        {
+          "n": 9,
+          "path": "/courses/PHYS-110/day-09",
+          "title": "Pumping"
+        },
+        {
+          "n": 10,
+          "path": "/courses/PHYS-110/day-10",
+          "title": "Two Boards in the Lineup"
+        },
+        {
+          "n": 11,
+          "path": "/courses/PHYS-110/day-11",
+          "title": "Where You Carry It"
+        },
+        {
+          "n": 12,
+          "path": "/courses/PHYS-110/day-12",
+          "title": "The Kickflip Has an Axis"
+        },
+        {
+          "n": 13,
+          "path": "/courses/PHYS-110/day-13",
+          "title": "Arms In"
+        },
+        {
+          "n": 14,
+          "path": "/courses/PHYS-110/day-14",
+          "title": "Predicted and Observed"
+        },
+        {
+          "n": 15,
+          "path": "/courses/PHYS-110/day-15",
+          "title": "The Maneuver"
         }
       ],
       "planned": [
@@ -1064,79 +1274,79 @@
           "n": 3,
           "title": "Which Way Is the Push",
           "question": "Find one thing today that moved in a direction nobody pushed it, and name the two pushes that added up.",
-          "publishes": "2027-01-11"
+          "publishes": null
         },
         {
           "n": 4,
           "title": "Nothing Is Pushing",
           "question": "Notice one thing today that kept going after the push ended, and ask what finally stopped it.",
-          "publishes": "2027-01-18"
+          "publishes": null
         },
         {
           "n": 5,
           "title": "Twice the Board, Half the Turn",
-          "question": "Push two things of different weight with the same push and watch what happens. Then ask what \"the same push\" means.",
-          "publishes": "2027-01-25"
+          "question": "Push two things of different weight with the same push and watch what happens. Then ask what \u201cthe same push\u201d means.",
+          "publishes": null
         },
         {
           "n": 6,
           "title": "What Comes Back",
           "question": "Find one push today and name what pushed back.",
-          "publishes": "2027-02-01"
+          "publishes": null
         },
         {
           "n": 7,
           "title": "The Rail That Holds",
           "question": "Find one surface today that grips and one that slides, and ask what changed.",
-          "publishes": "2027-02-08"
+          "publishes": null
         },
         {
           "n": 8,
           "title": "Lean Angle",
           "question": "Go around any corner and ask: what is pushing me toward the center, and how hard?",
-          "publishes": "2027-02-15"
+          "publishes": null
         },
         {
           "n": 9,
           "title": "Pumping",
           "question": "Find one thing today that gained speed and ask where the energy came from.",
-          "publishes": "2027-02-22"
+          "publishes": null
         },
         {
           "n": 10,
           "title": "Two Boards in the Lineup",
           "question": "Watch one collision today and ask where the motion went.",
-          "publishes": "2027-03-01"
+          "publishes": null
         },
         {
           "n": 11,
           "title": "Where You Carry It",
           "question": "Stand on one foot and ask where your mass is and what you did to put it there.",
-          "publishes": "2027-03-08"
+          "publishes": null
         },
         {
           "n": 12,
           "title": "The Kickflip Has an Axis",
           "question": "Spin anything you can hold today about its three axes and feel which is easy.",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Arms In",
           "question": "Spin in a chair with your arms out and pull them in. Then ask what you did not change.",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Predicted and Observed",
           "question": "Measure one thing ten times today and ask why the answers differ.",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "The Maneuver",
           "question": "What does the lineup know that the diagram still does not?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -1459,6 +1669,76 @@
           "n": 1,
           "path": "/courses/CS-110/day-01",
           "title": "The Very Fast, Very Literal Apprentice"
+        },
+        {
+          "n": 2,
+          "path": "/courses/CS-110/day-02",
+          "title": "The First Program Was Written by Hand"
+        },
+        {
+          "n": 3,
+          "path": "/courses/CS-110/day-03",
+          "title": "A Name for a Thing"
+        },
+        {
+          "n": 4,
+          "path": "/courses/CS-110/day-04",
+          "title": "Again, Again, Until"
+        },
+        {
+          "n": 5,
+          "path": "/courses/CS-110/day-05",
+          "title": "If It's Raining"
+        },
+        {
+          "n": 6,
+          "path": "/courses/CS-110/day-06",
+          "title": "Give the Move a Name"
+        },
+        {
+          "n": 7,
+          "path": "/courses/CS-110/day-07",
+          "title": "Where the Bug Was"
+        },
+        {
+          "n": 8,
+          "path": "/courses/CS-110/day-08",
+          "title": "Tools Closed"
+        },
+        {
+          "n": 9,
+          "path": "/courses/CS-110/day-09",
+          "title": "Lists of Things"
+        },
+        {
+          "n": 10,
+          "path": "/courses/CS-110/day-10",
+          "title": "Pairs of Things"
+        },
+        {
+          "n": 11,
+          "path": "/courses/CS-110/day-11",
+          "title": "What Did You Actually Want?"
+        },
+        {
+          "n": 12,
+          "path": "/courses/CS-110/day-12",
+          "title": "Prove It Works"
+        },
+        {
+          "n": 13,
+          "path": "/courses/CS-110/day-13",
+          "title": "Plausible Is Not True"
+        },
+        {
+          "n": 14,
+          "path": "/courses/CS-110/day-14",
+          "title": "Tools Closed, Again"
+        },
+        {
+          "n": 15,
+          "path": "/courses/CS-110/day-15",
+          "title": "Ship It"
         }
       ],
       "planned": [
@@ -1478,79 +1758,79 @@
           "n": 3,
           "title": "A Name for a Thing",
           "question": "What do you keep track of in your head that deserves a label and a box?",
-          "publishes": "2027-01-11"
+          "publishes": null
         },
         {
           "n": 4,
           "title": "Again, Again, Until",
           "question": "Where in your day do you do the same thing with a small change each time \u2014 and could you say the rule?",
-          "publishes": "2027-01-18"
+          "publishes": null
         },
         {
           "n": 5,
           "title": "If It's Raining",
           "question": "What decision do you make every day that you could write down as a rule \u2014 and where would the rule be wrong?",
-          "publishes": "2027-01-25"
+          "publishes": null
         },
         {
           "n": 6,
           "title": "Give the Move a Name",
           "question": "What do you do that you've never named \u2014 and what would you call it?",
-          "publishes": "2027-02-01"
+          "publishes": null
         },
         {
           "n": 7,
           "title": "Where the Bug Was",
           "question": "When something broke this week, how did you find where?",
-          "publishes": "2027-02-08"
+          "publishes": null
         },
         {
           "n": 8,
           "title": "Tools Closed",
           "question": "Did your prediction match? Where exactly did your reading of the program differ from the machine's?",
-          "publishes": "2027-02-15"
+          "publishes": null
         },
         {
           "n": 9,
           "title": "Lists of Things",
           "question": "What list do you carry around that nobody has ever written down?",
-          "publishes": "2027-02-22"
+          "publishes": null
         },
         {
           "n": 10,
           "title": "Pairs of Things",
           "question": "What pair do you look up more than once a day \u2014 and where is the key kept?",
-          "publishes": "2027-03-01"
+          "publishes": null
         },
         {
           "n": 11,
           "title": "What Did You Actually Want?",
           "question": "Write down one thing you want done this week in a way that could not be misunderstood. How long did it take?",
-          "publishes": "2027-03-08"
+          "publishes": null
         },
         {
           "n": 12,
           "title": "Prove It Works",
           "question": "What is the case your program would get wrong that you haven't tried yet?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Plausible Is Not True",
           "question": "This week, where did you believe something because it was fluent?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Tools Closed, Again",
           "question": "What could you not do today without the tools \u2014 and is that acceptable to you?",
-          "publishes": "2027-03-29"
+          "publishes": null
         },
         {
           "n": 15,
           "title": "Ship It",
           "question": "What did the stranger need that you didn't think to say?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },
@@ -2689,6 +2969,76 @@
           "n": 1,
           "path": "/courses/WKSP-101/day-01",
           "title": "Make Anything"
+        },
+        {
+          "n": 2,
+          "path": "/courses/WKSP-101/day-02",
+          "title": "The Room Has a Master in It"
+        },
+        {
+          "n": 3,
+          "path": "/courses/WKSP-101/day-03",
+          "title": "Small Enough to Finish"
+        },
+        {
+          "n": 4,
+          "path": "/courses/WKSP-101/day-04",
+          "title": "Three Photos and a Sentence"
+        },
+        {
+          "n": 5,
+          "path": "/courses/WKSP-101/day-05",
+          "title": "Measure Twice"
+        },
+        {
+          "n": 6,
+          "path": "/courses/WKSP-101/day-06",
+          "title": "The Tool Is a Teacher"
+        },
+        {
+          "n": 7,
+          "path": "/courses/WKSP-101/day-07",
+          "title": "Describe Before You Judge"
+        },
+        {
+          "n": 8,
+          "path": "/courses/WKSP-101/day-08",
+          "title": "Rough, Then Fine"
+        },
+        {
+          "n": 9,
+          "path": "/courses/WKSP-101/day-09",
+          "title": "The Thing Pushes Back"
+        },
+        {
+          "n": 10,
+          "path": "/courses/WKSP-101/day-10",
+          "title": "Halfway Is a Lie"
+        },
+        {
+          "n": 11,
+          "path": "/courses/WKSP-101/day-11",
+          "title": "Hands Only"
+        },
+        {
+          "n": 12,
+          "path": "/courses/WKSP-101/day-12",
+          "title": "A Picture Someone Could Build From"
+        },
+        {
+          "n": 13,
+          "path": "/courses/WKSP-101/day-13",
+          "title": "Finish Means Finished"
+        },
+        {
+          "n": 14,
+          "path": "/courses/WKSP-101/day-14",
+          "title": "Say It in Two Minutes"
+        },
+        {
+          "n": 15,
+          "path": "/courses/WKSP-101/day-15",
+          "title": "It Ships"
         }
       ],
       "planned": [
@@ -2708,79 +3058,79 @@
           "n": 3,
           "title": "Small Enough to Finish",
           "question": "What is the smallest version of your build that would still be the thing?",
-          "publishes": "2027-01-11"
+          "publishes": null
         },
         {
           "n": 4,
           "title": "Three Photos and a Sentence",
           "question": "What did you decide today that you will have forgotten by Friday?",
-          "publishes": "2027-01-18"
+          "publishes": null
         },
         {
           "n": 5,
           "title": "Measure Twice",
           "question": "Where in your build does an eighth of an inch matter, and where does it not?",
-          "publishes": "2027-01-25"
+          "publishes": null
         },
         {
           "n": 6,
           "title": "The Tool Is a Teacher",
           "question": "Which of your tools is dull, and how long have you known?",
-          "publishes": "2027-02-01"
+          "publishes": null
         },
         {
           "n": 7,
           "title": "Describe Before You Judge",
           "question": "Can you describe your own build for three minutes without saying whether it is good?",
-          "publishes": "2027-02-08"
+          "publishes": null
         },
         {
           "n": 8,
           "title": "Rough, Then Fine",
           "question": "What stage is your build actually at \u2014 not the stage you wish it were at?",
-          "publishes": "2027-02-15"
+          "publishes": null
         },
         {
           "n": 9,
           "title": "The Thing Pushes Back",
           "question": "What in your build has fought back this week, and what did it teach you about the material?",
-          "publishes": "2027-02-22"
+          "publishes": null
         },
         {
           "n": 10,
           "title": "Halfway Is a Lie",
           "question": "What would you have to drop from your build to finish it on time?",
-          "publishes": "2027-03-01"
+          "publishes": null
         },
         {
           "n": 11,
           "title": "Hands Only",
           "question": "What part of your build could you do right now, alone, with no help from anything?",
-          "publishes": "2027-03-08"
+          "publishes": null
         },
         {
           "n": 12,
           "title": "A Picture Someone Could Build From",
           "question": "Could someone build your thing from your log alone, with you out of the room?",
-          "publishes": "2027-03-15"
+          "publishes": null
         },
         {
           "n": 13,
           "title": "Finish Means Finished",
           "question": "What on your build is still held together by your intention to fix it later?",
-          "publishes": "2027-03-22"
+          "publishes": null
         },
         {
           "n": 14,
           "title": "Say It in Two Minutes",
-          "question": "Can you say what your build is in two minutes without the word \"basically\"?",
-          "publishes": "2027-03-29"
+          "question": "Can you say what your build is in two minutes without the word \u201cbasically\u201d?",
+          "publishes": null
         },
         {
           "n": 15,
           "title": "It Ships",
           "question": "What will you make next, now that you know you can finish?",
-          "publishes": "2027-04-05"
+          "publishes": null
         }
       ]
     },

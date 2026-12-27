@@ -1,0 +1,69 @@
+
+<!doctype html>
+<!-- Generated from day-11.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One patent drawing, one paragraph of yours, every gap counted. Mode 2: tools open, every line verified.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 11 — What Did You Actually Want? — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-11" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-11-what-did-you-actually-want">Day 11 — What Did You Actually Want?</h1>
+<p>Ten minutes on the page. One patent drawing, one paragraph of yours, every gap counted. Mode 2: tools open, every line verified.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/821393_-_Flying_Machine_-_Wright_Brothers_-_NARA_-_2524937_%28page_1%29.jpg/1280px-821393_-_Flying_Machine_-_Wright_Brothers_-_NARA_-_2524937_%28page_1%29.jpg" alt="A yellowed patent sheet with a line drawing, turned sideways on the page, of a flying machine with two wings joined by upright struts and crossed wires; small numbers on thin lines point to every part, and handwritten signatures run along the bottom" loading="lazy" />
+  <figcaption><strong>Flying-Machine.</strong> Orville and Wilbur Wright, U.S. Patent 821,393, sheet 1 of 3. Applied for 23 March 1903, granted 22 May 1906. U.S. National Archives, public domain, Wikimedia Commons.</figcaption>
+</figure>
+
+<p>Turn your head: the machine is drawn sideways. It is the brothers&rsquo; 1902 glider, two wings and no engine. Every strut, wire and surface carries a number, and every number is explained in the written pages filed with the drawing. A patent has to describe its machine well enough that a stranger who knows the trade can build it. The Wrights would not be in the room to answer questions.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Direction is saying what you want so exactly that a stranger can build it without asking you.</p>
+<p>The assistant is that stranger. It cannot see your files or your reasons. Where your words stop, it does not stop. It guesses, and builds the guess.</p>
+<p>On Day 10 you made a first version. Today you say in writing what the finished thing is. Write one paragraph, by hand, and call it the brief. It answers three questions. What goes in: which file, with one real line copied from it. What comes out: exactly what is printed, with an example. What counts as wrong: the cases where the program must not guess. Here is one:</p>
+<blockquote>
+<p>Read <code>bank.csv</code>. Each line is a date, a shop and an amount, like <code>2027-03-02,Corner Market,41.17</code>. Print one line for each month: the month, then the total spent at the shops in my food list. If a line has no amount, skip it, and print how many lines were skipped.</p>
+</blockquote>
+<p>Now give the assistant your brief and nothing else. Run what it builds on your real data. Then read the program against the paragraph, one sentence at a time. Look for anything the program does that no sentence asked for.</p>
+<p>The brief above has such a hole. A refund is a line with a negative amount. Does it lower the month&rsquo;s total, or is it skipped? The paragraph does not say, so the assistant decides, and it will not mention that it decided. Every gap is a sentence you left out.</p>
+<p>When you find one, fix the brief, not the code. Add the missing sentence and ask again. The catalog calls this specification. Write entry eleven in the verification log: the sentence that was missing, and how you found out. Keep the brief. It is the scope of your made thing, and Day 12 tests against it.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Write down one thing you want done this week in a way that could not be misunderstood. How long did it take?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Write down one thing you want done this week in a way that could not be misunderstood. How long did it take?"></div>
+
+<p>That&rsquo;s it. <strong>Day 11 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> Frederick P. Brooks Jr., <a href="https://openlibrary.org/books/OL1110870M/The_Mythical_Man-Month"><em>The Mythical Man-Month</em></a>, 1975. It is in copyright, so borrow it from a library. Read what Brooks says about the manual: the written description of everything the user will see, finished before the building starts. If you cannot get the book today, read <a href="https://en.wikipedia.org/wiki/Software_requirements_specification">Software requirements specification</a> on Wikipedia and compare its list of parts with your three questions.</p>
+<p><strong>Watch the other half.</strong> <a href="https://archive.org/details/WrightBrothersFlight1909">Wright Brothers&rsquo; Flight, 1909</a>, six and a half minutes of silent film at the Internet Archive, from the U.S. National Archives. The Army had put its wants in writing: a machine that carries two people at 64 km/h (40 mph). This is the official test at Fort Myer, Virginia, on 27 July 1909. Watch a made thing being checked against a brief.</p>
+<p><strong>Ask someone.</strong> Ask an architect or a building contractor: <em>&ldquo;What&rsquo;s the sentence a client leaves out that costs the most?&rdquo;</em> Listen for how they found out it was missing. It is almost never before the work started.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 11 of 15 in this course · Semester 1, Week 11</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-12.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Prove It Works</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-11.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Hands Only</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

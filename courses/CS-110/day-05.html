@@ -1,0 +1,89 @@
+
+<!doctype html>
+<!-- Generated from day-05.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One fork in a wood, one rule, your first real program. Mode 2: tools open, every line verified.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 05 — If It's Raining — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-05" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-05-if-its-raining">Day 05 — If It&rsquo;s Raining</h1>
+<p>Ten minutes on the page. One fork in a wood, one rule, your first real program. Mode 2: tools open, every line verified.</p>
+<hr />
+<h2 id="read">Read</h2>
+<blockquote>
+<p>Two roads diverged in a yellow wood,<br />
+And sorry I could not travel both<br />
+And be one traveler, long I stood<br />
+And looked down one as far as I could<br />
+To where it bent in the undergrowth;</p>
+<p>Then took the other, as just as fair,<br />
+And having perhaps the better claim,<br />
+Because it was grassy and wanted wear;<br />
+Though as for that the passing there<br />
+Had worn them really about the same,</p>
+<p>And both that morning equally lay<br />
+In leaves no step had trodden black.<br />
+Oh, I kept the first for another day!<br />
+Yet knowing how way leads on to way,<br />
+I doubted if I should ever come back.</p>
+<p>I shall be telling this with a sigh<br />
+Somewhere ages and ages hence:<br />
+Two roads diverged in a wood, and I—<br />
+I took the one less traveled by,<br />
+And that has made all the difference.</p>
+</blockquote>
+<p>Robert Frost, &ldquo;The Road Not Taken,&rdquo; from <em>Mountain Interval</em>, 1916. Stand at the fork with him. He can take one road, not both.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>A branch is a decision the program makes without you.</p>
+<p>Frost&rsquo;s traveler decides once. Your program meets the fork every time it runs, and it does not stand there long. You gave it the rule in advance: <code>if</code> this is true, take this road; <code>else</code>, take the other.</p>
+<p>Put the fork inside Day 4&rsquo;s loop and the program decides once for every item:</p>
+<pre><code class="language-python">tasks = [&quot;call home today&quot;, &quot;taxes friday&quot;, &quot;wax the board today&quot;]
+
+for task in tasks:
+    if &quot;today&quot; in task:
+        print(task)
+</code></pre>
+<p>It prints two lines: <code>call home today</code> and <code>wax the board today</code>. The <code>if</code> asks one question of each task, and the answer is only ever yes or no. Yes takes the indented road. No walks past. The catalog calls this selection, the second half of control flow.</p>
+<p>Now look at the rule the way Frost looks back at the road. It checks for a word. A task called &ldquo;not today, maybe never&rdquo; would print too. The program did what the rule said. The rule was not quite what you meant.</p>
+<p>Today is the Day 5 build, and today Python moves onto your own machine. Install it from <a href="https://www.python.org/downloads/">python.org</a>, save your program as a file whose name ends in <code>.py</code>, and run it there. Your programs will soon read your own files, and a browser cannot do that. Open the assistant and direct it: about twenty lines of Python that loop over something of yours, a list of tasks, a text file, a folder, and make a decision about each item. Run it. Read every line aloud and say what it does. Then choose one item the rule should get wrong and run that. Two entries in the verification log, the request and the test, bring it to five.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What decision do you make every day that you could write down as a rule — and where would the rule be wrong?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What decision do you make every day that you could write down as a rule — and where would the rule be wrong?"></div>
+
+<p>That&rsquo;s it. <strong>Day 5 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> Read the poem again in <a href="/courses/CS-110/resources/mountain-interval.txt"><em>Mountain Interval</em></a>, the Institute&rsquo;s copy of the <a href="https://www.gutenberg.org/ebooks/29345">Project Gutenberg text</a>. It is usually read as praise for the bold choice. Read the second stanza slowly: the two roads were worn &ldquo;really about the same.&rdquo; Then read the last stanza as a program reporting on a branch it can never run again.</p>
+<p><strong>Look at the other half.</strong> <a href="https://commons.wikimedia.org/wiki/File:Railroad_switch_in_Toppila_May2010_001.jpg">A railroad switch in Toppila, Finland</a>, photographed by Mikko J. Putkonen. This is an <code>if</code> made of steel. One lever, two tracks, and the train goes where the lever says. Find the lever, then find the place where the rails move.</p>
+<p><strong>Ask someone.</strong> Ask a nurse, a pilot, or a lifeguard: <em>&ldquo;What&rsquo;s a decision you make by checklist — and when did the checklist fail?&rdquo;</em> Listen for what they did in the moment the rule ran out. That part is still theirs.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 5 of 15 in this course · Semester 1, Week 5</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-06.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Give the Move a Name</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-05.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Measure Twice</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

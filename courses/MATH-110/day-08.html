@@ -1,0 +1,67 @@
+
+<!doctype html>
+<!-- Generated from day-08.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes. One turning wheel, two waves, one question. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 08 — The Buoy Is a Clock — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-08" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-08-the-buoy-is-a-clock">Day 08 — The Buoy Is a Clock</h1>
+<p>Ten minutes. One turning wheel, two waves, one question. Mode 0: hands only.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/3/3b/Circle_cos_sin.gif" alt="An animation. A green point travels steadily around a green circle. A red point copies the green point's height and draws a red wave, labelled sin theta. A blue point copies the green point's sideways position and draws a blue wave above it, labelled cos theta. The two waves have the same shape, and the blue one is shifted by a quarter of a cycle" loading="lazy" />
+  <figcaption><strong>One turning point, two waves.</strong> Animation by Lucas Vieira, 2014, public domain. The green point goes round the circle at a steady rate. The red curve records its height. The blue curve records its sideways position.</figcaption>
+</figure>
+
+<p>Watch only the green point and the red one first. The green point never speeds up or slows down. The red point does nothing else. It climbs, slows, stops, falls, slows, stops. A wave buoy is a float anchored offshore that rides each swell up and down and records its own height. Its record looks like the red curve. Steady turning, seen from the side, is a bob.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Let the circle have a radius of 1, and measure the turn by how far the point has travelled along the rim. Call that distance <math><mrow><mi>θ</mi></mrow></math>. The point&rsquo;s height is then called <math><mrow><mi>sin</mi><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></math>, the sine, and its sideways position is <math><mrow><mi>cos</mi><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></math>, the cosine. Those are the two labels in the picture.</p>
+<p>Now ask this course&rsquo;s question about the red point. How fast is it rising?</p>
+<p>Look at where the green point is heading. At the top of the circle it is moving sideways. For that instant it is not rising at all, and the red point has stopped. At the far right it is moving straight up. All of its motion is rise, and the red point is at full speed, passing through the middle.</p>
+<p>So the bob is fastest at mid-height and still at the top and the bottom. The rate of rise is a wave too. It peaks where the height is zero and is zero where the height peaks. It is the same wave, a quarter turn ahead.</p>
+<p>You can say exactly which wave. The green point moves along the rim, at right angles to its spoke. Its direction of travel is the spoke turned a quarter turn. Turn a spoke a quarter turn and its sideways reach becomes its upward reach. So the rate at which the point rises equals how far sideways it is. The rate of change of the red curve is the blue curve.</p>
+<p>The catalog for Calculus I writes that as one line: the derivative of <math><mrow><mi>sin</mi><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></math> is <math><mrow><mi>cos</mi><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></math>.</p>
+<p>A buoy tells you its height and its period, the seconds from one crest to the next. The period is one full turn of the wheel. The buoy is a clock, and its speed is the same clock, read a quarter turn early.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Watch something that repeats and ask: when is it moving fastest, and where is it then?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Watch something that repeats and ask: when is it moving fastest, and where is it then?"></div>
+
+<p>That&rsquo;s it. <strong>Day 8 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapter 15, &ldquo;How to deal with Sines and Cosines.&rdquo; Thompson reaches the same result by growing the angle a little bit, the way Day 5 grew the square. His figures 44 and 45 plot the two waves one above the other.</p>
+<p><strong>Hear the other half.</strong> The <a href="https://cdip.ucsd.edu/m/products/?stn=100p1">Torrey Pines Outer buoy</a>, station 100 of the Coastal Data Information Program at Scripps Institution of Oceanography, publishes its wave height and peak period live. Read the period. Then stand on any pier, pick one piling, and count the seconds between crests.</p>
+<p><strong>Ask someone.</strong> Ask a surfer: <em>&ldquo;What does &lsquo;a 17-second period&rsquo; mean to your body?&rdquo;</em> Listen for time rather than size: how long the wait is between waves, and how much water arrives with each one.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 8 of 15 in this course · Semester 1, Week 8</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/MATH-110/day-09.html"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Half of What&#x27;s Left</strong><span class="lesson-tomorrow-sub">Tue · MATH 110 · The Mathematics of Motion</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/PHYS-110/day-08.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Lean Angle</strong><span class="lesson-tomorrow-sub">Wed · PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
