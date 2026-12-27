@@ -1,0 +1,77 @@
+
+<!doctype html>
+<!-- Generated from day-09.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One fleet, one list of yours, three questions. Mode 1: you write, the assistant gets checked.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 09 — Lists of Things — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-09" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-09-lists-of-things">Day 09 — Lists of Things</h1>
+<p>Ten minutes on the page. One fleet, one list of yours, three questions. Mode 1: you write, the assistant gets checked.</p>
+<hr />
+<h2 id="read">Read</h2>
+<blockquote>
+<p>So I will tell the captains of the ships, and the ships in all their number.</p>
+<p>Odysseus led the great-hearted Cephallenians, who held Ithaca and Neritum with its trembling leaves, who lived in Crocyleia and rugged Aegilips; who held Zacynthus and Samos, and the mainland too, and the shore that faces the islands. These were led by Odysseus, the equal of Zeus in counsel, and with him came twelve ships, their prows painted red.</p>
+<p>The Magnetes were led by Prothous, son of Tenthredon, who lived around the Peneus and Pelion of the trembling leaves. Swift Prothous led them, and with him came forty black ships.</p>
+</blockquote>
+<p>Homer, <em>The Iliad</em>, Book 2, in the <a href="https://books.sandiegotech.org/iliad/book-2/">Lectio edition</a>. The poet stops the war to count the Greek fleet, one people at a time. These are two of his twenty-nine entries. Read them again and find the pattern: the towns, the captain, the number of ships.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>The oldest way to keep many things is a list: things in order, each with a place.</p>
+<p>Homer&rsquo;s list is called the Catalogue of Ships. It holds 1,186 ships, and a poet recited it from memory. Order is how he kept it. The Boeotians come first and the Magnetes come last, every time, so anyone who knew the list could check a recital against it.</p>
+<p>A Python list is the same thing with a number on each place. Here are the first five peoples:</p>
+<pre class="codehilite"><code class="language-python">fleet = [&quot;Boeotians&quot;, &quot;Minyans&quot;, &quot;Phocians&quot;, &quot;Locrians&quot;, &quot;Abantes&quot;]
+
+print(len(fleet))
+print(fleet[0])
+print(fleet[4])
+</code></pre>
+
+<p>It prints <code>5</code>, then <code>Boeotians</code>, then <code>Abantes</code>. <code>len</code> counts the items. The number in square brackets is the place, called the index, and it counts from 0. So the last of five is <code>fleet[4]</code>. Ask for <code>fleet[5]</code> and the machine stops: <code>IndexError: list index out of range</code>. The catalog calls a list a data structure.</p>
+<p>Now yours, by hand, with the assistant closed. Make a plain text file of something real: your tasks, your songs, the rows of a bank export. Put one item on each line, twenty lines or more, and save it as <code>mine.txt</code> beside your program. One line loads it:</p>
+<pre class="codehilite"><code class="language-python">items = open(&quot;mine.txt&quot;).read().splitlines()
+</code></pre>
+
+<p>It opens the file, reads it, and cuts it at the end of every line. Ask the list three questions: how many, which first, which longest. The third is your Day 8 function. Write down the three answers you expect, then run it the way you ran Day 2&rsquo;s three lines.</p>
+<p>Then open the assistant. Paste in the same lines, leaving out anything private, and ask the same three questions. Compare its answers with the machine&rsquo;s. A count made by reading is a recital, and a recital can slip. Write entry eight in the verification log: what it answered, what <code>len</code> said, and which you would trust with 1,186 ships.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What list do you carry around that nobody has ever written down?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What list do you carry around that nobody has ever written down?"></div>
+
+<p>That&rsquo;s it. <strong>Day 9 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://books.sandiegotech.org/iliad/book-2/"><em>The Iliad</em>, Book 2</a>, in the Lectio edition. The catalogue is the second half; it starts where the poet asks the Muses for help, because no one could hold it all. Find the entry for Protesilaus, whose men were led by him &ldquo;while he lived.&rdquo; A list can be out of date on the day it is recited. Samuel Butler&rsquo;s 1898 translation of the same book is <a href="/courses/CS-110/resources/iliad-book-2-butler.txt">kept with the course</a>.</p>
+<p><strong>Hear the other half.</strong> <a href="https://en.wikipedia.org/wiki/Desolation_Row">Bob Dylan, &ldquo;Desolation Row&rdquo;</a>, the last song on <em>Highway 61 Revisited</em>, 1965. Eleven minutes, and nearly all of it is a list: one figure after another, each given a line or two, then the next. The recording is in copyright, so borrow or stream the album. Listen for what Homer&rsquo;s entries have and these do not: a count.</p>
+<p><strong>Ask someone.</strong> Ask someone who works in a warehouse or in shipping: <em>&ldquo;What&rsquo;s in your head that should be in a list?&rdquo;</em> Listen for the order they tell it in. A list held in the head still has a first item and a last one.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 9 of 15 in this course · Semester 1, Week 9</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Pairs of Things</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Publishes Monday, 1 March 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>The Thing Pushes Back</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Publishes Monday, 22 February 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
