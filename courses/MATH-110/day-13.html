@@ -1,0 +1,68 @@
+
+<!doctype html>
+<!-- Generated from day-13.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes. Two cameras, one promise, and your own data. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 13 — Somewhere You Went Exactly Average — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-13" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-13-somewhere-you-went-exactly-average">Day 13 — Somewhere You Went Exactly Average</h1>
+<p>Ten minutes. Two cameras, one promise, and your own data. Mode 0: hands only.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mittelwertsatz3.svg/1280px-Mittelwertsatz3.svg.png" alt="A smooth black curve rises from a dot at the lower left, bends over near the top, and comes down a little to a dot at the right. A dotted straight line joins the two dots. A second dotted line, parallel to the first, just touches the curve at a blue dot on its way up. The two end dots carry the labels f(a) and f(b), and a short formula in blue points at the blue dot" loading="lazy" />
+  <figcaption><strong>Two parallel lines.</strong> Diagram by Wikimedia Commons user Who2010, 2016, CC BY-SA 4.0. The lower dotted line joins the start of the curve to its finish. The upper one touches the curve at a single point and has the same slope. The blue formula says the same thing in symbols.</figcaption>
+</figure>
+
+<p>Read the curve as a drive: time runs to the right, distance runs upward. The lower line is the whole trip, start to finish. The upper line is one instant of it.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Two cameras stand 2 kilometres apart on a road. Neither one measures speed. Each records only the time you pass. You pass the second 60 seconds after the first, so your average was 120 kilometres an hour. No camera saw you doing 120. You were still doing it, at some instant.</p>
+<p>Here is why. If the needle had stayed below 120 the whole way, you would have covered less than 2 kilometres. If it had stayed above, you would have arrived early. So it was below at one moment and above at another, or on 120 throughout. A needle does not jump. To get from below to above it passes through 120.</p>
+<p>In the picture, the slope of the lower line is the average. The upper line is a tangent, the line Day 4 found by zooming in, and it is parallel. The catalog for Calculus I calls this the Mean Value Theorem: over any smooth stretch, at some instant the rate equals the average rate.</p>
+<p>Its small cousin runs the other way. The theorem takes a stretch and finds an instant. Linear approximation takes an instant and predicts a stretch. The tide stands at 1.0 metre and is rising 0.3 metres an hour, so in twenty minutes it will be near 1.1. Trust the line a little way only. The curve bends and the line does not.</p>
+<p>Today the modeling of your motion study starts. Take the motion you chose on Day 10 and plot its position against time, frame by frame.</p>
+<p>Find the velocity twice. First from the numbers: the gap between two neighbouring frames, divided by the time between them. That is an average, and the theorem promises it was the true velocity at some instant between those frames. Do the same to the velocities and you have acceleration.</p>
+<p>Then fit a function you know to the points: a parabola for a throw, a sine for a swing, a dying exponential for a fade. Adjust its numbers by hand until the curve runs through your data. Differentiate it with the rules.</p>
+<p>Last, mark three instants, on the data and on the graph: the greatest speed, the turning point, and the inflection Day 11 promised.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Predict something one hour ahead using only how fast it is changing now, and check.</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Predict something one hour ahead using only how fast it is changing now, and check."></div>
+
+<p>That&rsquo;s it. <strong>Day 13 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapter 8, &ldquo;When Time Varies.&rdquo; A train leaves London at 7 o&rsquo;clock and reaches Liverpool, 200 miles away, at 11. Thompson takes its average and then asks what it was doing in between. He goes on to write velocity and acceleration as the first and second derivatives of distance, which is today&rsquo;s work on your study.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.youtube.com/watch?v=qb40J4N1fa4">Implicit differentiation, what&rsquo;s going on here?</a>, chapter 6 of 3Blue1Brown&rsquo;s <em>Essence of Calculus</em>. A tangent to a circle, then a ladder sliding down a wall. It is Day 12&rsquo;s related rates again, drawn as two small nudges that have to agree.</p>
+<p><strong>Ask someone.</strong> Ask a weather forecaster or a nurse: <em>&ldquo;How far ahead do you trust a trend line?&rdquo;</em> Listen for a length of time, and for what they check before they trust it further.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 13 of 15 in this course · Semester 1, Week 13</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>The Glide</strong><span class="lesson-tomorrow-sub">Tue · MATH 110 · The Mathematics of Motion</span><span class="lesson-tomorrow-cta">Publishes Monday, 29 March 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>Arms In</strong><span class="lesson-tomorrow-sub">Wed · PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Publishes Monday, 22 March 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
