@@ -63,7 +63,7 @@ It prints two lines: `call home today` and `wax the board today`. The `if` asks 
 
 Now look at the rule the way Frost looks back at the road. It checks for a word. A task called "not today, maybe never" would print too. The program did what the rule said. The rule was not quite what you meant.
 
-Today is the Day 5 build. Open the assistant and direct it: about twenty lines of Python that loop over something of yours, a list of tasks, a text file, a folder, and make a decision about each item. Run it. Read every line aloud and say what it does. Then choose one item the rule should get wrong and run that. Two entries in the verification log, the request and the test, bring it to five.
+Today is the Day 5 build, and today Python moves onto your own machine. Install it from [python.org](https://www.python.org/downloads/), save your program as a file whose name ends in `.py`, and run it there. Your programs will soon read your own files, and a browser cannot do that. Open the assistant and direct it: about twenty lines of Python that loop over something of yours, a list of tasks, a text file, a folder, and make a decision about each item. Run it. Read every line aloud and say what it does. Then choose one item the rule should get wrong and run that. Two entries in the verification log, the request and the test, bring it to five.
 
 ---
 

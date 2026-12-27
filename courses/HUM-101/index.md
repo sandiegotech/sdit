@@ -36,7 +36,7 @@ syllabus:
     - {component: "Unassisted written examination", weight: 20}
     - {component: "The made response, defended in seminar", weight: 45}
     - {component: "Seminar participation", weight: 10}
-  exam: "Week 11, 30 minutes, tools closed: restate the two positions of the Melian Dialogue in your own words, then say which position Thucydides' chapter on the plague supports, and why; the Week 15 defense is also unaided."
+  exam: "Week 11, 30 minutes, tools closed: restate the two positions of the Melian Dialogue in your own words, then say which position Thucydides' chapter on the plague supports, and why; the seminar defense, in the week after Day 15, is also unaided."
   rubric: made-response
   core_competencies:
     written-communication: I
@@ -81,7 +81,7 @@ One page a week opens the day, about ten minutes to read, plus the reading that 
 | Instructor | A practitioner-scholar with a body of work in the field: a terminal degree, or equivalent professional standing documented under the Institute's rubric (The Degree, section 9). |
 | Rubric | [The made response (the Canon)](/curriculum/rubrics.html#made-response) |
 | Core competencies | Written communication (introduced) · Oral communication (introduced) · Critical thinking (introduced) |
-| Unassisted examination | Week 11, 30 minutes, tools closed: restate the two positions of the Melian Dialogue in your own words, then say which position Thucydides' chapter on the plague supports, and why; the Week 15 defense is also unaided. |
+| Unassisted examination | Week 11, 30 minutes, tools closed: restate the two positions of the Melian Dialogue in your own words, then say which position Thucydides' chapter on the plague supports, and why; the seminar defense, in the week after Day 15, is also unaided. |
 
 **Required materials**
 
@@ -123,7 +123,7 @@ A made response to the ancient world — an essay, a short film, a recorded piec
 
 - **Short written responses**, line-edited and revised — the work is the writing, not a quiz about the reading.
 - **The made response**, defended out loud in seminar at the end of the course.
-- **Periodic unassisted writing.** AI tools are open for drafting and study; the institution certifies the human, so part of your writing happens with the tools closed.
+- **Periodic unassisted writing.** The fifteen days are Mode 0: hands only. AI tools are open for drafting and study in the weekly work outside them. The institution certifies the human, so the examination and the defense happen with the tools closed.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->

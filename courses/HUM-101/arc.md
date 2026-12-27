@@ -71,8 +71,12 @@ In the week of Day 11, thirty minutes, tools closed, by hand or in a plain edito
 - The on-page passages from Thucydides on Days 10 and 11 should be excerpts under 300 words; the full chapters live behind the read door.
 - No day repeats a thing to experience used by MATH-110, PHYS-110, CS-110, or WKSP-101.
 
-## Open questions for Brandon
+## Decisions (27 December 2026)
 
-1. *Pet Sounds* as the Odyssey's album: the case is that it is the same year and coast as *The Endless Summer* and the voyage inward to the film's voyage outward. The alternative is *Graceland* (a pilgrimage record) if you want the album to travel too. Which?
-2. *The Thin Red Line* is the war film for the *Iliad*. The Bible mentions "Book One of the Iliad against a war film" as a Perspective; if that Perspective is already planned around a different film, this unit should match it.
-3. Unit 3 uses two tragedians (Sophocles for Day 8, Aeschylus for Day 9) so that the course reaches the invention of the jury, which HUM 201 picks up with Federalist 55 and *12 Angry Men*. If you would rather hold the unit to one play, Day 9 becomes the chorus at Epidaurus and the jury waits for the Enlightenment.
+The three questions this arc carried, as the founder answered them.
+
+1. *Pet Sounds* stays as the Odyssey's album. *Graceland* is not used.
+2. *The Thin Red Line* stays as the war film for the *Iliad*. If a Perspective on Book One is later planned around a different film, this unit is revisited then.
+3. Unit 3 keeps two tragedians, Sophocles on Day 8 and Aeschylus on Day 9, so the course reaches the jury that HUM 201 picks up.
+
+The seminar defense is in the week after Day 15. Day 15 gives its rules. The fifteen day pages are Mode 0; AI tools are open for drafting and study in the weekly work outside them.

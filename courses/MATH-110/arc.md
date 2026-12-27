@@ -75,8 +75,12 @@ Two sittings, tools closed. After Day 9: limits by zooming, the derivative from 
 - Day 10's onboard racing lap is a link out; copyright. Phyphox (Day 6) is open-source software, linked not embedded.
 - Day 4's and Day 14's "watch" doors are things the learner records or goes to see; no rights issue.
 
-## Open questions for Brandon
+## Decisions (27 December 2026)
 
-1. Day 11 and 12 would be better with the Institute's own photographs of the Washington Street bowl and Scripps Pier than with Commons finds. Shoot them?
-2. Day 14 asks for a pilot. Is there a Torrey Pines Gliderport regular who would be the course's standing "ask someone"?
-3. The motion study is strongest if it shares a recording with PHYS 110's force analysis — one clip, two courses. Should the two arcs require the same recorded maneuver?
+The three questions this arc carried, as the founder answered them.
+
+1. Days 11 and 12 keep the Commons images for release. The Institute's own photographs of the Washington Street bowl and Scripps Pier replace them if they are shot.
+2. Day 14's "ask" door stays a pilot in general. No standing pilot is named.
+3. The motion study may use the same recording as PHYS 110's force analysis. It is allowed and named on Day 6; it is not required.
+
+Fitting, for this course, is done by hand: Day 13 has the learner adjust a known function's numbers until the curve runs through the plotted points. No fitting tool is needed, and least squares waits for MATH 220. The fifteen day pages are Mode 0; AI tools are open on the weekly problem sets.

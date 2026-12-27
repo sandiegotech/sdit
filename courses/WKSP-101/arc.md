@@ -84,8 +84,10 @@ The registry lists Workmanship and Judgment for this course. Articulation is ser
 - **Doors in copyright**, named and linked out, never embedded: *Shop Class as Soulcraft* (book and the New Atlantis essay), Pye, *Jiro Dreams of Sushi*, *Why Man Creates*, *Sound City*. Quote under fifteen words if at all.
 - **Wintergatan's Marble Machine X build logs** are on the maker's own channel; confirm embeddable before any is placed on a page rather than behind a door.
 
-## Open questions for Brandon
+## Decisions (27 December 2026)
 
-1. Should the room stock a default first build — a handplane kit, say — for students who freeze at "make anything," or is the freeze part of Day 3's lesson?
-2. The final bench crit (Day 14) assumes a master in the room. For the online learner, is the "ask someone" door enough of a stand-in, or should the Institute offer a monthly open crit (video, first come) as the Workshop's one live obligation?
-3. Day 11's bench test needs a named technique per material. For wood and foam I have assumed "cut to a line, one square joint or one clean edge." Who sets the equivalent for a learner who chose wire or cloth?
+The three questions this arc carried, as the founder answered them.
+
+1. The room stocks no default first build. The freeze at "make anything" is part of Day 3's lesson.
+2. No monthly open critique for now. For the online learner the "ask someone" door stands in for the master on Day 14.
+3. For a learner working in wire or cloth, the Day 11 bench-test task is agreed with their master before the day. Day 11 says so.

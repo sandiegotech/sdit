@@ -15,7 +15,7 @@ At the start you can describe what you want a machine to do. At the end you can 
 
 A small working program that does something you actually wanted done. Not an exercise: a thing you will keep running after the course ends. Examples the days offer: a script that reads your bank export and tells you what you spent on food; a tide-and-swell summary for your spot pulled from a public buoy feed; a tool that renames and sorts a folder of photos by date; a flashcard drill for a Canon text. "Finished" means three things ship together: the program, which runs on someone else's machine from your instructions; a one-page write-up of what it does and how you know it works; and your **verification log** — the record, kept from Day 2, of what you asked the assistant for, what came back, what was wrong, and how you found out. The program is demonstrated to a classmate or friend who runs it without your help, and defended: any line, explained on request.
 
-Day 2 starts the log. Day 5 has a first small program running. Day 11 scopes the made thing with a written brief. Day 10 has its first version reading real data. Day 12 tests it. Day 15 ships it. By Day 5 you know the shape of the thing you are going to make; by Day 10 it runs.
+Day 2 starts the log. Day 5 has a first small program running. Day 10 has its first version reading real data. Day 11 writes the brief that scopes the finished thing. Day 12 tests it. Day 15 ships it. By Day 5 you know the shape of the thing you are going to make; by Day 10 it runs.
 
 ## The unassisted examination
 
@@ -79,8 +79,12 @@ Judgment and Articulation are served throughout (Days 8, 11, 14 especially) but 
 - **Day 15:** the Golden Record cover is NASA, public domain. Not all record contents are public domain (the music is not); embed only the greetings and natural sounds, which NASA publishes.
 - No in-copyright book is quoted on any page beyond fifteen words.
 
-## Open questions for Brandon
+## Decisions (27 December 2026)
 
-1. **Language.** The arc assumes Python. Is that the Institute's language for CS 110 and CS 210, or should the days be written so the learner can use any language the assistant speaks? The unassisted exams are far easier to standardize in one language.
-2. **The default made thing.** The arc offers four examples and lets the learner choose. Should the course instead have one shared default (the buoy-and-tide summary from CDIP data is the most San Diego of them) so classmates can run each other's programs on Day 15?
-3. **Running Python without installing.** Day 1 promised "you will not install anything today." Day 2 needs Python running. Should the Institute host or point to a specific browser-based runner, or is "install Python, here is how" acceptable on Day 2?
+The three questions this arc carried, as the founder answered them.
+
+1. **Language.** Python is the Institute's language for CS 110 and CS 210.
+2. **The default made thing.** The learner still chooses. The buoy-and-tide summary from CDIP data is the named default for a learner who has no project of their own.
+3. **Running Python.** Day 2 runs its three lines in a browser, with nothing installed. Python is installed on Day 5, before the first build.
+
+Version control is taught on Day 15 and kept from that day. Before it, the dated record is the verification log.

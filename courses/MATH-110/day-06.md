@@ -39,7 +39,7 @@ That steady 2 is acceleration. Position changes, so there is velocity. Velocity 
 
 Your body knew this before Galileo did. You cannot feel speed. In a lift moving steadily between floors you feel nothing at all. You feel the start and the stop. A bottom turn is the hard turn at the base of a wave or a bowl, where a rider stops heading down and starts heading across. Speed there is near its greatest and hardly changing. The velocity is swinging round to a new direction, and the knees load up. The knees are reading the second derivative.
 
-The course ends in a motion study: one real moving thing, recorded, then explained with derivatives. It begins now. Record one moving thing this week. A phone clip of a skater, a thrown ball, a marble on a tilted plank. Keep the recording. On Day 10 you choose the one to keep.
+The course ends in a motion study: one real moving thing, recorded, then explained with derivatives. It begins now. Record one moving thing this week. A phone clip of a skater, a thrown ball, a marble on a tilted plank. Keep the recording. The clip you chose for PHYS 110 may be this one. On Day 10 you choose the one to keep.
 
 ---
 

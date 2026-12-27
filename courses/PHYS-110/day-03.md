@@ -36,7 +36,7 @@ So a push is not only a number. To say what a push will do, you must say how har
 
 A bottom turn is the same sum. It is the first turn a surfer makes, at the base of the wave. You press the edge of the board down and into the water. The water presses back, up and toward the wave. Gravity pulls down. Add the arrows and the board climbs the face, in a direction no single push pointed.
 
-This is where your work for the course begins. Choose one maneuver you can film: a turn, a drop, a lean, a paddle. On Day 15 you will defend every arrow on it.
+This is where your work for the course begins. Choose one maneuver you can film: a turn, a drop, a lean, a paddle. You do not need a board. A thrown ball, a bicycle leaning into a corner, or a friend on a swing will do. The same clip may also serve your motion study in MATH 110. On Day 15 you will defend every arrow on it.
 
 ---
 

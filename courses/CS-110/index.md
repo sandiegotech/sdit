@@ -111,7 +111,7 @@ A small working program that does something you actually wanted done — written
 - **The verification log**, kept from Day 2: what you asked, what came back, what was wrong, how you found out.
 - **The shipped program**, demonstrated and defended line by line.
 - **Unassisted examinations in code** — Days 8 and 14, Mode 0, tools closed. The institution certifies the human.
-- **The four pillars**, on every course: a short oral defense of the made thing, a dated Git log, at least two Mode 0 checkpoints, and the AI-use log.
+- **The four pillars**, on every course: a short oral defense of the made thing, a dated log (the verification log from Day 2, and Git from Day 15), at least two Mode 0 checkpoints, and the AI-use log.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.
 
 <!-- sdit:weights:begin -->

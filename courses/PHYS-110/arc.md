@@ -85,8 +85,10 @@ Measurement days are Mode 0 or Mode 1: the instrument and the notebook stay in t
 - Three images are named by Commons category only (sailing on Mission Bay, a motorcycle at full lean, and any Washington Street footage); the footage is the learner's own, the two photographs need a specific CC file confirmed, or the Institute shoots its own.
 - Hutchings on Leonardo's friction (Day 7) is an open-access article, linked.
 
-## Open questions for Brandon
+## Decisions (27 December 2026)
 
-1. Days 4, 6, 8, 9, 11, and 12 each ask the learner to frame-step their own footage. Should the course publish one shared clip bank (a drop-in, a bottom turn, a kickflip, a lean) filmed at Washington Street and Black's, so a learner without a board can still do the work?
-2. The force analysis and MATH 110's motion study could be required to use the same recording. One maneuver, two courses, one semester. Yes?
-3. Day 15 would be stronger if a shaper or a lifeguard sat in the room for the defenses. Who?
+The three questions this arc carried, as the founder answered them.
+
+1. No shared clip bank for release. The maneuver may be any motion the learner can film: a thrown ball, a bicycle leaning into a corner, a friend on a swing. Day 3 says so.
+2. The force analysis may use the same recording as MATH 110's motion study. It is allowed and named on Day 3; it is not required. MATH 110 is a corequisite.
+3. A shaper or lifeguard at the Day 15 defenses is left open until there is a cohort in a room.

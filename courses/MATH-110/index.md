@@ -47,7 +47,7 @@ Calculus is the mathematics of motion, and you already know the motion. Every dr
 
 Taught as **The Mathematics of Motion**: ramp transitions, swell decay, the moment a turn is tightest. By the time limits and derivatives appear as symbols, they're descriptions of things you've watched happen — which is the only way the symbols ever meant anything to anyone.
 
-One page a week opens the day, about ten minutes to read, with problems that start in the world and end on the page. AI tools stay open for exploration; your own unassisted command of the material is examined, because the degree certifies you, not your tools.
+One page a week opens the day, about ten minutes to read, with problems that start in the world and end on the page. The fifteen days are Mode 0: hands only. AI tools stay open for exploration on the weekly problem sets; your own unassisted command of the material is examined, because the degree certifies you, not your tools.
 
 ## The Two Registers
 
@@ -103,7 +103,7 @@ A motion study: a real moving thing — a ride, a wave, a thrown object, a song'
 
 ## How You're Assessed
 
-- **Weekly problem sets** — AI tools open; what's graded is your setup, your verification, and your explanation.
+- **Weekly problem sets** — AI tools open (the day pages themselves are Mode 0); what's graded is your setup, your verification, and your explanation.
 - **The motion study**, presented and defended.
 - **Unassisted written examinations** — limits, derivatives, and modeling with the tools closed. AI-native, not AI-dependent.
 - Everything lands in your **portfolio**, reviewed against the five outcomes at the end-of-year gate.

@@ -9,7 +9,7 @@ status: day1
 syllabus:
   level: lower
   prerequisites: []
-  corequisites: []
+  corequisites: [MATH 110]
   method: [lecture, laboratory]
   hours:
     instruction: 3
@@ -72,7 +72,7 @@ Day 14 is the empirical replication lab. You reproduce a classic measurement —
 | Level | Lower division |
 | Offered | Semester 1 · Year 1 · Fall |
 | Prerequisites | None |
-| Corequisites | None |
+| Corequisites | [MATH 110](/courses/MATH-110/index.html) |
 | Instructional method | Lecture, Laboratory |
 | Instructor | A practitioner-scholar with a body of work in the field: a terminal degree, or equivalent professional standing documented under the Institute's rubric (The Degree, section 9). |
 | Rubric | [The quantitative study (Mathematics and Science)](/curriculum/rubrics.html#quantitative-study) |
