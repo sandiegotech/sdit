@@ -23,9 +23,10 @@ def test_next_on_the_path_crosses_courses_and_weeks():
     assert nxt.key == ("MATH-110", 1)
     after_friday = degree_path.next_on_path("WKSP-101", 1)
     assert after_friday.key == ("HUM-101", 2)
-    # Whether Week 2 is out depends on the release calendar, not on this test;
-    # it always has a publish date.
-    assert isinstance(after_friday.published, bool) and after_friday.publishes is not None
+    # Whether Week 2 is out depends on the release calendar, not on this test:
+    # until it is released it carries its publish date, and after that none.
+    assert isinstance(after_friday.published, bool)
+    assert after_friday.published or after_friday.publishes is not None
 
 
 def test_next_on_the_path_skips_studios():
