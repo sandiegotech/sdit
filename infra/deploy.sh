@@ -89,6 +89,9 @@ while IFS= read -r rel; do
   [ -n "$rel" ] && UNRELEASED+=(--exclude "$rel")
 done < <(cd "$SITE_ROOT" && python3 scripts/publishing.py --unreleased-paths)
 echo "→ Holding back ${#UNRELEASED[@]} unreleased path exclusion(s)"
+# macOS ships bash 3.2, where expanding an empty array under `set -u` is an
+# error. The ${arr[@]+...} form below expands to nothing when every written
+# day is released, so the sync still runs.
 
 echo "→ Syncing site to s3://$BUCKET"
 # --delete keeps the bucket an exact mirror of the repo, so a file removed here
@@ -113,7 +116,7 @@ aws s3 sync "$SITE_ROOT" "s3://$BUCKET" \
   --exclude ".nojekyll" \
   --exclude "wrangler.toml" \
   --exclude "*.md" \
-  "${UNRELEASED[@]}"
+  ${UNRELEASED[@]+"${UNRELEASED[@]}"}
 
 # HTML is cached at the edge under the CachingOptimized policy, so a sync alone
 # would leave stale pages served for hours. "/*" counts as ONE path against the
