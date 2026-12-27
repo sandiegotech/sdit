@@ -136,59 +136,87 @@ Ten minutes. One video, one trick, one question. No equations today. Mode 0: han
 
 ### Day 02 — Right Now Is Two Frames Apart
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. Twelve photographs of a horse, one word taken apart, one question. Mode 0: hands only.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — The Closer You Get
 
-Publishes Monday, 11 January 2027.
+Ten minutes. One runner, one wall, one word. Mode 0: hands only.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — The Steepest Part of the Face
 
-Publishes Monday, 18 January 2027.
+Seventeen minutes of video, one ramp, one question. Mode 0: hands only.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — A Square Grows by a Strip
 
-Publishes Monday, 25 January 2027.
+Ten minutes. One square, two strips, one rule. Mode 0: hands only.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — Felt in the Knees
 
-Publishes Monday, 1 February 2027.
+Ten minutes. One ramp, one bronze ball, four odd numbers. Mode 0: hands only.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — Gears Inside Gears
 
-Publishes Monday, 8 February 2027.
+Sixteen minutes of video, one bicycle, one question. Mode 0: hands only.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — The Buoy Is a Clock
 
-Publishes Monday, 15 February 2027.
+Ten minutes. One turning wheel, two waves, one question. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — Half of What's Left
 
-Publishes Monday, 22 February 2027.
+Fourteen minutes of video, one fading cymbal, one number. Mode 0: hands only.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — The Racing Line
 
-Publishes Monday, 1 March 2027.
+Ten minutes. One corner, one thrown ball, one choice to make. Mode 0: hands only.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — Where the Pocket Becomes the Vert
 
-Publishes Monday, 8 March 2027.
+Ten minutes. One concrete wall, one graph, one change of bend. Mode 0: hands only.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — The Shadow of the Pier
 
-Publishes Monday, 15 March 2027.
+Ten minutes. One pier, one tide, one equation differentiated once. Mode 0: hands only.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — Somewhere You Went Exactly Average
 
-Publishes Monday, 22 March 2027.
+Ten minutes. Two cameras, one promise, and your own data. Mode 0: hands only.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — The Glide
 
-Publishes Monday, 29 March 2027.
+Ten minutes. One cliff, one wing, two different best speeds. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — The Motion Study
 
-Publishes Monday, 5 April 2027.
+Two lines from 1910, one page, two minutes on your feet. Mode 0.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 

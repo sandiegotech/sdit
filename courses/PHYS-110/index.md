@@ -148,59 +148,87 @@ Ten minutes. One woodblock print, one physicist with a flower, one question. Mod
 
 ### Day 02 — The Hammer and the Feather
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. One astronaut, two objects, one experiment you repeat in your kitchen. Mode 0: hands only.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — Which Way Is the Push
 
-Publishes Monday, 11 January 2027.
+Ten minutes on the page. One leaning sailboat, two pushes, one arrow. Mode 0: hands only.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — Nothing Is Pushing
 
-Publishes Monday, 18 January 2027.
+Ten minutes on the page. One rider, both feet on the board, still moving. Mode 0: hands only.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — Twice the Board, Half the Turn
 
-Publishes Monday, 25 January 2027.
+Ten minutes on the page. One sentence from Newton, two boards, one shove. Mode 0: hands only.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — What Comes Back
 
-Publishes Monday, 1 February 2027.
+Ten minutes on the page. One falling spring, one paddle stroke, one rule about pairs. Mode 0: hands only.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — The Rail That Holds
 
-Publishes Monday, 8 February 2027.
+Ten minutes on the page. One sheet of Leonardo's blocks, one book, one ratio. Mode 0: hands only.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — Lean Angle
 
-Publishes Monday, 15 February 2027.
+Ten minutes on the page. One racer at full lean, one corner, one push toward the center. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — Pumping
 
-Publishes Monday, 22 February 2027.
+Ten minutes on the page. One heavy ball on a cable, one chin, one budget. Mode 0: hands only.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — Two Boards in the Lineup
 
-Publishes Monday, 1 March 2027.
+Ten minutes on the page. Five steel balls, two loose boards, one bent pair of knees. Mode 0: hands only.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — Where You Carry It
 
-Publishes Monday, 8 March 2027.
+Ten minutes on the page. Two blocks of wood, one bullet each, one point that decides. Mode 0: hands only.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — The Kickflip Has an Axis
 
-Publishes Monday, 15 March 2027.
+Ten minutes on the page. One handle in orbit, one board in your hands, three axes. Mode 0: hands only.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — Arms In
 
-Publishes Monday, 22 March 2027.
+Ten minutes on the page. One professor on a turntable, two weights, one quantity kept. Mode 0: hands only.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — Predicted and Observed
 
-Publishes Monday, 29 March 2027.
+Ten minutes on the page. One tide gauge, three readings, one honest number. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — The Maneuver
 
-Publishes Monday, 5 April 2027.
+Ten minutes on the page. One swimmer in an overcoat, one maneuver, three minutes to defend it. Mode 0: hands only.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 

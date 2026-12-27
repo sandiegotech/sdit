@@ -147,59 +147,87 @@ Ten minutes — and for once, only two of them are reading. This is the Workshop
 
 ### Day 02 — The Room Has a Master in It
 
-Publishes Monday, 4 January 2027.
+Ten minutes on the page. One cup from a foundry, one honest fact about this course, one person to find. Mode 0: hands only.
+
+[Begin Day 02 →](day-02.html)
 
 ### Day 03 — Small Enough to Finish
 
-Publishes Monday, 11 January 2027.
+Ten minutes on the page. One farmer's cut list, one brief, one build made smaller. Mode 0: hands only.
+
+[Begin Day 03 →](day-03.html)
 
 ### Day 04 — Three Photos and a Sentence
 
-Publishes Monday, 18 January 2027.
+Ten minutes on the page. One sheet of water, one habit, one folder. Mode 0: hands only.
+
+[Begin Day 04 →](day-04.html)
 
 ### Day 05 — Measure Twice
 
-Publishes Monday, 25 January 2027.
+Ten minutes on the page. One joiner's shop, one order of work, five test cuts. Mode 0: hands only.
+
+[Begin Day 05 →](day-05.html)
 
 ### Day 06 — The Tool Is a Teacher
 
-Publishes Monday, 1 February 2027.
+Ten minutes on the page. One sentence from Confucius, four tools, one edge. Mode 0: hands only.
+
+[Begin Day 06 →](day-06.html)
 
 ### Day 07 — Describe Before You Judge
 
-Publishes Monday, 8 February 2027.
+Ten minutes on the page. One photograph, three minutes of plain description, one method. Mode 0: hands only.
+
+[Begin Day 07 →](day-07.html)
 
 ### Day 08 — Rough, Then Fine
 
-Publishes Monday, 15 February 2027.
+Ten minutes on the page. One ladle of hot metal, four stages, one honest answer. Mode 0: hands only.
+
+[Begin Day 08 →](day-08.html)
 
 ### Day 09 — The Thing Pushes Back
 
-Publishes Monday, 22 February 2027.
+Ten minutes on the page. One furnace, two hundred pewter plates, one plan for trouble. Mode 0: hands only.
+
+[Begin Day 09 →](day-09.html)
 
 ### Day 10 — Halfway Is a Lie
 
-Publishes Monday, 1 March 2027.
+Ten minutes on the page. One painting left in brown, one column of hours, one cut. Mode 0: hands only.
+
+[Begin Day 10 →](day-10.html)
 
 ### Day 11 — Hands Only
 
-Publishes Monday, 8 March 2027.
+Ten minutes on the page. One engineer's plan, one cut, one joint, two minutes aloud. Mode 0: hands only, and this week someone watches.
+
+[Begin Day 11 →](day-11.html)
 
 ### Day 12 — A Picture Someone Could Build From
 
-Publishes Monday, 15 March 2027.
+Ten minutes on the page. One notebook page from 1876, one drawing, two kinds of file. Mode 0: hands only.
+
+[Begin Day 12 →](day-12.html)
 
 ### Day 13 — Finish Means Finished
 
-Publishes Monday, 22 March 2027.
+Ten minutes on the page. One amplifier from 1957, three tests, one list to empty. Mode 0: hands only.
+
+[Begin Day 13 →](day-13.html)
 
 ### Day 14 — Say It in Two Minutes
 
-Publishes Monday, 29 March 2027.
+Ten minutes on the page. One man beside his board, four parts, two minutes aloud. Mode 0: hands only.
+
+[Begin Day 14 →](day-14.html)
 
 ### Day 15 — It Ships
 
-Publishes Monday, 5 April 2027.
+Ten minutes on the page. One raft built in four days, one last log entry, one build out the door. Mode 0: hands only.
+
+[Begin Day 15 →](day-15.html)
 <!-- sdit:days:end -->
 
 
