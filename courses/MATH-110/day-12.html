@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#101C2C" />
   <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
   <title>Day 12 — The Shadow of the Pier — SDIT</title>
-  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
   <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
   <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
   <meta name="sdit-lesson" content="/courses/MATH-110/day-12" />
@@ -33,14 +33,14 @@
 <p>Two edges on this beach never stop moving. The water&rsquo;s edge travels up and down the sand with the tide. The edge of every shadow, the pier&rsquo;s and your own, travels with the sun. Neither moves by itself. Each is pulled by something else, and you can say how hard.</p>
 <hr />
 <h2 id="one-idea">One idea</h2>
-<p>Start with the water. The tide is the level of the sea, which rises and falls about twice a day. Call that level $h$. Call the distance of the water&rsquo;s edge up the beach $x$. This sand is nearly flat. Say it rises 1 metre for every 50 metres you walk inland. Then one equation ties the two together:</p>
-<p>$$h = \frac{x}{50}$$</p>
+<p>Start with the water. The tide is the level of the sea, which rises and falls about twice a day. Call that level <math><mrow><mi>h</mi></mrow></math>. Call the distance of the water&rsquo;s edge up the beach <math><mrow><mi>x</mi></mrow></math>. This sand is nearly flat. Say it rises 1 metre for every 50 metres you walk inland. Then one equation ties the two together:</p>
+<p><math display="block"><mrow><mi>h</mi><mo>=</mo><mfrac><mrow><mi>x</mi></mrow><mrow><mn>50</mn></mrow></mfrac></mrow></math></p>
 <p>Both sides change as time passes. Differentiate both sides with respect to time, once:</p>
-<p>$$\frac{dh}{dt} = \frac{1}{50}\,\frac{dx}{dt}$$</p>
+<p><math display="block"><mrow><mfrac><mrow><mi>d</mi><mi>h</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mn>50</mn></mrow></mfrac><mspace width="0.167em"/><mfrac><mrow><mi>d</mi><mi>x</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mrow></math></p>
 <p>That is all of it. Say the tide is rising 30 centimetres an hour. Then the water&rsquo;s edge climbs the sand 50 times as fast: 15 metres an hour, 25 centimetres a minute. On a steep beach the same tide hardly moves the edge. The slope of the sand is a gear ratio, and Day 7 already gave you the rule. Rates in a chain multiply.</p>
 <p>The catalog for Calculus I calls these related rates. The method is always the same. Name the two things that change. Write the one equation that ties them. Differentiate it once with respect to time. Put the numbers in last, because a number put in early is a constant, and a constant has no rate.</p>
-<p>Now the shadow. Stand on the sand, 1.7 metres tall, with the sun at an angle $\theta$ above the horizon. Your shadow has length $s = 1.7 / \tan\theta$. With the sun at 30 degrees, one degree lower adds 12 centimetres of shadow. With the sun at 10 degrees, one degree lower adds more than a metre. Suppose the sun sinks steadily. The shadow does not lengthen steadily. Differentiate once and you can see why:</p>
-<p>$$\frac{ds}{dt} = -\frac{1.7}{\sin^2\theta}\,\frac{d\theta}{dt}$$</p>
+<p>Now the shadow. Stand on the sand, 1.7 metres tall, with the sun at an angle <math><mrow><mi>θ</mi></mrow></math> above the horizon. Your shadow has length <math><mrow><mi>s</mi><mo>=</mo><mn>1.7</mn><mo>/</mo><mi>tan</mi><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></math>. With the sun at 30 degrees, one degree lower adds 12 centimetres of shadow. With the sun at 10 degrees, one degree lower adds more than a metre. Suppose the sun sinks steadily. The shadow does not lengthen steadily. Differentiate once and you can see why:</p>
+<p><math display="block"><mrow><mfrac><mrow><mi>d</mi><mi>s</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mo form="prefix">−</mo><mfrac><mrow><mn>1.7</mn></mrow><mrow><msup><mi>sin</mi><mn>2</mn></msup><mo>&#x2061;</mo><mspace width="0.167em"/><mi>θ</mi></mrow></mfrac><mspace width="0.167em"/><mfrac><mrow><mi>d</mi><mi>θ</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mrow></math></p>
 <p>The gear ratio is no longer fixed. It grows as the sun gets low. That is why shadows race at the end of the day.</p>
 <p>The equation ties two rates together. It does not say which one is the cause. You do. One related-rates problem, set up from words, is on the second unassisted sitting, which follows Day 14.</p>
 <hr />

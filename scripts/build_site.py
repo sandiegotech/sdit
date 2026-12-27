@@ -156,7 +156,18 @@ def render_markdown_tree(src: Path, dest: Path) -> list[tuple[str, Path]]:
             continue
         md = path.read_text(encoding="utf-8")
         body, meta = strip_front_matter(md)
+        # Day pages may carry math ($...$, $$...$$); it becomes MathML here,
+        # so the page needs no script to show an equation (scripts/mathml.py).
+        math_found: dict[str, str] = {}
+        if re.fullmatch(r"day-\d+\.md", path.name):
+            import mathml
+            try:
+                body, math_found = mathml.render(body)
+            except mathml.MathError as e:
+                raise SystemExit(f"{path.relative_to(ROOT)}: {e}")
         html = md_to_html(body)
+        if math_found:
+            html = mathml.restore(html, math_found)
         # Prefer title from front matter
         title = meta.get("title") if isinstance(meta, dict) else None
         if not title:

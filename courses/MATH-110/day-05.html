@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#101C2C" />
   <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
   <title>Day 05 — A Square Grows by a Strip — SDIT</title>
-  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <link rel="stylesheet" href="../../assets/site.css?v=fcf7df818c" />
   <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
   <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
   <meta name="sdit-lesson" content="/courses/MATH-110/day-05" />
@@ -27,18 +27,18 @@
 <h2 id="read">Read</h2>
 <p>Lay a square floor of small tiles, 100 tiles on a side. That is 10,000 tiles. Now make it one tile bigger each way, 101 on a side, and count what you had to add. One strip of 100 along the top. One strip of 100 down the side. One tile in the corner. Silvanus Thompson ran the same count in 1910, in chapter 4 of <em>Calculus Made Easy</em>:</p>
 <blockquote>
-<p>&ldquo;Suppose $x=100$ and $\therefore y=10{,}000$. Then let $x$ grow till it becomes $101$ (that is, let $dx=1$). Then the enlarged $y$ will be $101 \times 101 = 10{,}201$.&rdquo;</p>
+<p>&ldquo;Suppose <math><mrow><mi>x</mi><mo>=</mo><mn>100</mn></mrow></math> and <math><mrow><mo>∴</mo><mi>y</mi><mo>=</mo><mn>10,000</mn></mrow></math>. Then let <math><mrow><mi>x</mi></mrow></math> grow till it becomes <math><mrow><mn>101</mn></mrow></math> (that is, let <math><mrow><mi>d</mi><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math>). Then the enlarged <math><mrow><mi>y</mi></mrow></math> will be <math><mrow><mn>101</mn><mo>×</mo><mn>101</mn><mo>=</mo><mn>10,201</mn></mrow></math>.&rdquo;</p>
 </blockquote>
-<p>His $x$ is the side. His $y$ is the area. His $dx$ is the little bit the side grew: one tile. The floor gained 201 tiles, two strips and a corner. Then he hears your objection before you make it:</p>
+<p>His <math><mrow><mi>x</mi></mrow></math> is the side. His <math><mrow><mi>y</mi></mrow></math> is the area. His <math><mrow><mi>d</mi><mi>x</mi></mrow></math> is the little bit the side grew: one tile. The floor gained 201 tiles, two strips and a corner. Then he hears your objection before you make it:</p>
 <blockquote>
 <p>&ldquo;But, you will say, we neglected a whole unit.</p>
-<p>Well, try again, making $dx$ a still smaller bit.&rdquo;</p>
+<p>Well, try again, making <math><mrow><mi>d</mi><mi>x</mi></mrow></math> a still smaller bit.&rdquo;</p>
 </blockquote>
 <hr />
 <h2 id="one-idea">One idea</h2>
 <p>The corner is the part to watch. Grow the side by one tile and the corner is 1 tile against 200 in the strips. Grow it by a tenth of a tile and the strips hold 20 tiles of area while the corner holds a hundredth of one. Shrink the growth again and the corner shrinks faster than the strips do. In the limit the corner is gone and only the strips are left.</p>
-<p>So the new area is two strips, each as long as the side and as thin as the growth. Divide the new area by the growth and you have a rate: two times the side. In symbols, the derivative of $x^2$ is $2x$. A square of side 100 gains area 200 times as fast as its side grows. A square of side 3 gains it 6 times as fast. Bigger squares grow faster because their strips are longer.</p>
-<p>The catalog for Calculus I calls this the power rule, and you did not memorize it. You drew it. Do the same with a cube and three thin slabs appear, one on each of three faces: the derivative of $x^3$ is $3x^2$. Set two shapes side by side, grow both, and the new parts add. That is the sum rule.</p>
+<p>So the new area is two strips, each as long as the side and as thin as the growth. Divide the new area by the growth and you have a rate: two times the side. In symbols, the derivative of <math><mrow><msup><mi>x</mi><mn>2</mn></msup></mrow></math> is <math><mrow><mn>2</mn><mi>x</mi></mrow></math>. A square of side 100 gains area 200 times as fast as its side grows. A square of side 3 gains it 6 times as fast. Bigger squares grow faster because their strips are longer.</p>
+<p>The catalog for Calculus I calls this the power rule, and you did not memorize it. You drew it. Do the same with a cube and three thin slabs appear, one on each of three faces: the derivative of <math><mrow><msup><mi>x</mi><mn>3</mn></msup></mrow></math> is <math><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></mrow></math>. Set two shapes side by side, grow both, and the new parts add. That is the sum rule.</p>
 <p>The rules for derivatives are not new ideas. Each one is a shortcut for a zoom you have already done once by hand, written down so you never have to draw the strip again. In this course you draw the strip first.</p>
 <hr />
 <h2 id="carry-the-question">Carry the question</h2>

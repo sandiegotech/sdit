@@ -591,6 +591,15 @@ body.course-page h1 + p {
 
 /* ── Day media (full-width lesson figures with captions) ────────────────── */
 
+/* Math in a day is MathML, set by the build (scripts/mathml.py). Name the
+   math fonts the common systems ship, so no reader gets a patchwork of
+   fallbacks; size it to sit level with the sans text around it. */
+math {
+  font-family: "STIX Two Math", "Cambria Math", "Latin Modern Math", "Noto Sans Math", math;
+  font-size: 1.12em;
+}
+math[display="block"] { margin-block: 1.25rem; }
+
 .day-figure {
   margin: 2rem 0;
 }
