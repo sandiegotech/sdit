@@ -261,7 +261,21 @@
     var course = (lesson.match(/^\/courses\/([^/]+)\//) || [])[1] || "";
     var record = { title: "", form: "essay", link: "", words: "", applied: "", date: "", level: "", files: [] };
 
-    slot.appendChild(el("p", "made-head", "The highlight of this course, for your Portfolio"));
+    // The form stays folded on the overview until it is asked for; the line
+    // that opens it names what is already there.
+    var entry = el("details", "made-entry");
+    var entryLabel = el("span", "made-entry-label", "Add yours to your Portfolio");
+    var summary = el("summary");
+    summary.appendChild(entryLabel);
+    entry.appendChild(summary);
+    slot.appendChild(entry);
+    slot = el("div", "made-body");
+    entry.appendChild(slot);
+    function nameEntry() {
+      var has = record.title || record.words || record.files.length;
+      entryLabel.textContent = has ? "In your Portfolio: " + (record.title || "untitled") : "Add yours to your Portfolio";
+    }
+
     slot.appendChild(el("p", "made-intro",
       "One piece that shows what the course taught you and where it went. Photos, a film, a deck, an essay, a recording: whatever the thing actually is. " +
       "Your Portfolio opens each course with it; everything else you wrote here sits behind it."));
@@ -402,7 +416,9 @@
       words.value = record.words; applied.value = record.applied; date.value = record.date; level.value = record.level;
       renderFiles();
       refreshUrls();
+      nameEntry();
     });
+    title.addEventListener("input", function () { record.title = title.value; nameEntry(); });
     [title, form, link, words, applied, date, level].forEach(function (x) {
       x.addEventListener("input", debounced);
       x.addEventListener("change", debounced);

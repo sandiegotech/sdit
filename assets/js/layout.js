@@ -443,23 +443,203 @@
     var titleMatch = h1Text.match(/^[A-Z]+[\s-]\d+\s*[—\-]\s*(.+)$/);
     if (titleMatch) h1.textContent = titleMatch[1];
 
-    // Wrap H2 sections into course-section cards
-    var children = Array.from(main.children);
-    var currentSection = null;
-    children.forEach(function (child) {
-      if (child === eyebrow || child.tagName === "H1") {
-        currentSection = null;
+    // The facts line under the title: plain text, no bold.
+    var meta = h1.nextElementSibling;
+    if (meta && meta.tagName === "P") meta.classList.add("course-meta");
+
+    // Group the page by its H2s. Each group is a ruled section: the heading
+    // is the label on the left, everything under it is the body on the right.
+    // A trailing rule and the line after it are the page's closing note.
+    var sections = {};
+    var order = [];
+    var current = null;
+    var closing = null;
+    Array.from(main.children).forEach(function (child) {
+      if (child === eyebrow || child === h1 || child === meta) return;
+      if (child.tagName === "HR") {
+        closing = createElement("div", "course-closing");
+        main.insertBefore(closing, child);
+        child.remove();
+        current = null;
         return;
       }
+      if (closing) { closing.appendChild(child); return; }
       if (child.tagName === "H2") {
-        var section = createElement("div", "course-section");
+        var section = createElement("section", "course-section");
+        var body = createElement("div", "course-section-body");
+        var key = child.id || "section-" + order.length;
+        section.setAttribute("data-section", key);
         main.insertBefore(section, child);
         section.appendChild(child);
-        currentSection = section;
+        section.appendChild(body);
+        sections[key] = { el: section, body: body, h2: child };
+        order.push(key);
+        current = body;
         return;
       }
-      if (currentSection) currentSection.appendChild(child);
+      if (current) current.appendChild(child);
     });
+
+    var overview = sections["overview"];
+    var info = sections["course-information"];
+    var daily = sections["the-daily-path"];
+    var made = sections["the-made-thing"];
+    var outcomes = sections["learning-outcomes"];
+
+    // Overview: the first paragraph is the lead.
+    if (overview) {
+      var lead = overview.body.querySelector("p");
+      if (lead) lead.classList.add("course-lead");
+    }
+
+    // The daily path: one row per day in place of a heading, a line and a link.
+    var firstDay = null;
+    if (daily) {
+      var list = createElement("ol", "course-days");
+      Array.from(daily.body.querySelectorAll("h3")).forEach(function (h3) {
+        var m = (h3.textContent || "").match(/^Day\s+(\d+)\s*[—\-]\s*(.+)$/);
+        if (!m) return;
+        var note = "", href = null;
+        var next = h3.nextElementSibling;
+        while (next && next.tagName === "P") {
+          var after = next.nextElementSibling;
+          var a = next.querySelector("a[href]");
+          if (a && !href) href = a.getAttribute("href");
+          else if (!note) note = next.textContent.trim();
+          next.remove();
+          next = after;
+        }
+        var li = createElement("li");
+        if (h3.id) li.id = h3.id;
+        var row = createElement(href ? "a" : "div", "course-day" + (href ? "" : " is-coming"));
+        if (href) { row.setAttribute("href", href); if (!firstDay) firstDay = { href: href, n: m[1] }; }
+        row.appendChild(createElement("span", "course-day-n", m[1]));
+        var text = createElement("span", "course-day-text");
+        text.appendChild(createElement("span", "course-day-title", m[2]));
+        if (note) text.appendChild(createElement("span", "course-day-note", note));
+        row.appendChild(text);
+        if (href) row.appendChild(createElement("span", "course-day-go", "→"));
+        li.appendChild(row);
+        list.appendChild(li);
+        h3.remove();
+      });
+      if (list.children.length) daily.body.appendChild(list);
+    }
+
+    // A few facts and the way in, under the title.
+    var facts = [];
+    if (info) {
+      var rows = {};
+      Array.from(info.body.querySelectorAll("table tr")).forEach(function (tr) {
+        var cells = tr.querySelectorAll("td");
+        if (cells.length !== 2) return;
+        var label = cells[0].textContent.trim();
+        rows[label] = cells[1].textContent.trim();
+        if (label === "Prerequisites") rows.prereqLinks = cells[1].querySelectorAll("a").length;
+      });
+      var units = (rows["Units"] || "").match(/^(\d+)\s+semester units?/);
+      var weeks = (rows["Units"] || "").match(/over\s+(\d+)\s+weeks/);
+      var hours = 0;
+      (rows["Each week"] || "").replace(/(\d+(?:\.\d+)?)\s*h\b/g, function (_, n) { hours += parseFloat(n); });
+      if (units) facts.push([units[1], units[1] === "1" ? "unit" : "units"]);
+      if (weeks) facts.push([weeks[1], "weeks"]);
+      if (hours) facts.push([String(hours), "hours a week"]);
+      // One course is named; several are counted (the syllabus lists them).
+      var pre = rows["Prerequisites"];
+      if (pre === "None") facts.push(["None", "prerequisites"]);
+      else if (rows.prereqLinks > 1) facts.push([String(rows.prereqLinks), "prerequisites"]);
+      else if (pre && pre.length <= 12) facts.push([pre, "prerequisite"]);
+    }
+    if (facts.length || firstDay) {
+      var intro = createElement("div", "course-intro");
+      if (facts.length) {
+        var dl = createElement("dl", "course-facts");
+        facts.forEach(function (f) {
+          var item = createElement("div", "course-fact");
+          item.appendChild(createElement("dd", "", f[0]));
+          item.appendChild(createElement("dt", "", f[1]));
+          dl.appendChild(item);
+        });
+        intro.appendChild(dl);
+      }
+      if (firstDay) {
+        var begin = createElement("a", "btn course-begin", "Begin Day " + firstDay.n + " →");
+        begin.setAttribute("href", firstDay.href);
+        intro.appendChild(begin);
+      }
+      var afterTitle = meta && meta.classList.contains("course-meta") ? meta : h1;
+      afterTitle.parentNode.insertBefore(intro, afterTitle.nextSibling);
+    }
+
+    // The made thing: its sentence is the statement of the page.
+    if (made) {
+      made.el.classList.add("course-section--made");
+      var statement = made.body.querySelector("p");
+      if (statement) statement.classList.add("course-made-statement");
+    }
+
+    // Outcomes: the sentence first, what it maps to beneath it.
+    if (outcomes) {
+      Array.from(outcomes.body.querySelectorAll("ol > li")).forEach(function (li) {
+        var at = -1;
+        for (var i = 0; i < li.childNodes.length; i++) {
+          var node = li.childNodes[i];
+          if (node.nodeType === 3 && node.nodeValue.indexOf("→") !== -1) { at = i; break; }
+        }
+        if (at === -1) return;
+        var arrow = li.childNodes[at];
+        var parts = arrow.nodeValue.split("→");
+        arrow.nodeValue = parts[0].replace(/\s+$/, "");
+        var maps = createElement("span", "course-outcome-maps");
+        if (parts[1] && parts[1].trim()) maps.appendChild(document.createTextNode(parts[1].replace(/^\s+/, "")));
+        while (li.childNodes.length > at + 1) maps.appendChild(li.childNodes[at + 1]);
+        li.appendChild(maps);
+      });
+    }
+
+    // Reading order: what the course is, the days, what you make, what you
+    // can do after, how it is judged. The catalog's own detail follows as
+    // sections that open on request.
+    var front = ["overview", "the-daily-path", "the-made-thing", "learning-outcomes", "how-youre-assessed"];
+    var anchor = closing || null;
+    if (overview) front.forEach(function (key) {
+      if (sections[key]) main.insertBefore(sections[key].el, anchor);
+    });
+    // Only the overview has this shape; a course's other pages keep their order.
+    var rest = overview ? order.filter(function (key) { return front.indexOf(key) === -1; }) : [];
+    if (rest.length) {
+      var syllabus = createElement("section", "course-section course-section--syllabus");
+      syllabus.setAttribute("data-section", "syllabus");
+      syllabus.appendChild(createElement("p", "course-section-label", "The syllabus"));
+      var shelf = createElement("div", "course-section-body");
+      rest.forEach(function (key) {
+        var s = sections[key];
+        var details = createElement("details", "course-ref");
+        var summary = createElement("summary");
+        summary.appendChild(s.h2);
+        details.appendChild(summary);
+        details.appendChild(s.body);
+        shelf.appendChild(details);
+        s.el.remove();
+      });
+      syllabus.appendChild(shelf);
+      main.insertBefore(syllabus, anchor);
+
+      // A link to something inside a closed section opens it; printing opens all.
+      var openFor = function (id) {
+        if (!id) return;
+        var target = document.getElementById(id);
+        var holder = target && target.closest ? target.closest("details.course-ref") : null;
+        if (holder && !holder.open) { holder.open = true; target.scrollIntoView(); }
+      };
+      openFor(decodeURIComponent((window.location.hash || "").slice(1)));
+      window.addEventListener("hashchange", function () {
+        openFor(decodeURIComponent((window.location.hash || "").slice(1)));
+      });
+      window.addEventListener("beforeprint", function () {
+        Array.from(shelf.querySelectorAll("details.course-ref")).forEach(function (d) { d.open = true; });
+      });
+    }
   }
 
   /* ── Boot ─────────────────────────────────────────────────── */
