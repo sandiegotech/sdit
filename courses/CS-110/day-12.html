@@ -1,0 +1,86 @@
+
+<!doctype html>
+<!-- Generated from day-12.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One stack of paper, five tests of yours, five to audit. Mode 2: tools open, every line verified.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 12 — Prove It Works — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=3915b6913c" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/CS-110/day-12" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=6e6f5989ff"></div>
+  <main id="main">
+  <h1 id="day-12-prove-it-works">Day 12 — Prove It Works</h1>
+<p>Ten minutes on the page. One stack of paper, five tests of yours, five to audit. Mode 2: tools open, every line verified.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Margaret_Hamilton_-_restoration.jpg/1280px-Margaret_Hamilton_-_restoration.jpg" alt="A black-and-white photograph of a smiling woman with long hair and round glasses, in a striped dress, standing beside a stack of thick bound paper listings that reaches from the floor to the top of her head; she steadies the top volume with both hands" loading="lazy" />
+  <figcaption><strong>Margaret Hamilton and the Apollo flight software.</strong> Photograph by Draper Laboratory, 1969, restored by Adam Cuerden. Public domain, Wikimedia Commons.</figcaption>
+</figure>
+
+<p>The stack is a program, printed. Hamilton led the team at MIT that wrote and tested the software for the Apollo guidance computer. Three minutes before Apollo 11 reached the Moon, that computer raised an alarm: it had been handed more work than it could do. The crew had never seen the alarm in practice. The software had an answer ready. It dropped the lesser tasks, kept the ones needed for landing, and the landing went on.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>A test is a case you chose, with the answer you already know, run against the program.</p>
+<p>Hamilton&rsquo;s team had asked the question before the flight: what should the computer do when it is overloaded? They decided the answer and made the software give it. Day 11 left you a brief. Today every sentence in it becomes a case.</p>
+<p>Python&rsquo;s word is <code>assert</code>. It states one thing that must be true. If it is true, nothing happens. If it is not, the machine stops.</p>
+<pre class="codehilite"><code class="language-python">def total_spent(amounts):
+    total = 0
+    for amount in amounts:
+        if amount &gt; 0:
+            total = total + amount
+    return total
+
+assert total_spent([41.5, 12.0]) == 53.5
+assert total_spent([]) == 0
+</code></pre>
+
+<p>Run it. It prints nothing, and silence is a pass. Now the hole from Day 11: a refund. Say the brief was fixed to read that a refund lowers the total. Work the answer by hand first. 41.5 spent and 41.5 returned is 0.</p>
+<pre class="codehilite"><code class="language-python">assert total_spent([41.5, -41.5]) == 0
+</code></pre>
+
+<p>The machine stops: <code>AssertionError</code>. The function skips every negative amount, so it answered 41.5. The test knew the answer before the program did. The catalog calls this testing.</p>
+<p>Now yours. Take your brief. For each sentence choose one small case and work its answer by hand. Write five <code>assert</code> lines at the bottom of your made thing. One of them must come from the sentence about what counts as wrong.</p>
+<p>Then open the assistant and ask it for five more. Read each one. At least one will look like this:</p>
+<pre class="codehilite"><code class="language-python">assert total_spent([41.5]) == total_spent([41.5])
+</code></pre>
+
+<p>It compares the program with itself. It passes whatever the function does. Here is how to catch its kind. Break the program on purpose: change the <code>+</code> to a <code>-</code>, and run. A real test stops the machine. A test that stays silent tests nothing. Delete it, and keep the ones that could fail. Then put the <code>+</code> back.</p>
+<p>Write entry twelve in the verification log: the test that tested nothing, and how you caught it. The tests stay in the program. They ship with it on Day 15.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>What is the case your program would get wrong that you haven&rsquo;t tried yet?</strong></p>
+<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="What is the case your program would get wrong that you haven&#x27;t tried yet?"></div>
+
+<p>That&rsquo;s it. <strong>Day 12 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://en.wikipedia.org/wiki/Software_testing">Software testing</a>, on Wikipedia. Read only the opening section. Stop at the sentence that says testing can show a program is correct for specific cases but not for all of them. That sentence is why you choose your cases with care: five tests are five facts, not a proof.</p>
+<p><strong>Listen to the other half.</strong> <a href="https://apollojournals.org/alsj/a11/a11.landing.html">The First Lunar Landing</a>, in the <em>Apollo Lunar Surface Journal</em>: the transcript of the descent on 20 July 1969, with recordings set into the page. Find the time 102:38:26, where Armstrong says &ldquo;Program Alarm,&rdquo; and four seconds later, &ldquo;It&rsquo;s a 1202.&rdquo; Houston&rsquo;s answer comes at 102:38:53. Count the seconds between. Someone on the ground knew what that number meant.</p>
+<p><strong>Ask someone.</strong> Ask anyone who has shipped anything, a program, a recipe, a set of directions to their house: <em>&ldquo;What broke the first time a stranger used it?&rdquo;</em> Listen for whether they had tried that case themselves. Usually they had not, because it never occurred to them that anyone would do it that way.</p><aside class="lesson-journey">
+<p class="lesson-journey-meta">Day 12 of 15 in this course · Semester 1, Week 12</p>
+<div class="lesson-next">
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next in this course</span><strong>Plausible Is Not True</strong><span class="lesson-tomorrow-sub">Thu · CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Publishes Monday, 22 March 2027</span></div>
+<div class="lesson-tomorrow-card is-upcoming"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>A Picture Someone Could Build From</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Publishes Monday, 15 March 2027</span></div>
+</div>
+<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>
