@@ -31,7 +31,7 @@ Lift a bag of groceries from the floor to a table. You pushed up, and the bag mo
 
 What the work buys is energy, and energy comes in two kinds today. Height is one. A mass $m$ lifted through a height $h$ holds $mgh$, with $g$ about 10 as before. Speed is the other. A mass moving at speed $v$ holds $\frac{1}{2}mv^2$. Lewin's ball trades one for the other all the way across the room: all height at his chin, all speed at the bottom, all height again on the far side. The total never grows.
 
-Now a drop-in. A skater stands on the top edge of a ramp and rolls down its curved wall, which skaters call the transition. Set the height at the top equal to the speed at the bottom:
+Now a drop-in. A skater stands on the top edge of a ramp and rolls down its curved wall, which skaters call the transition. Set the energy of height at the top equal to the energy of speed at the bottom:
 
 $$mgh = \tfrac{1}{2}mv^2 \quad\text{so}\quad v = \sqrt{2gh}$$
 

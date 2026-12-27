@@ -19,7 +19,7 @@
   <meta name="sdit-lesson" content="/courses/CS-110/day-15" />
 </head>
 <body>
-  <div data-include="/partials/header.html?v=a3577a3fcc"></div>
+  <div data-include="/partials/header.html?v=65cba85eac"></div>
   <main id="main">
   <h1 id="day-15-ship-it">Day 15 — Ship It</h1>
 <p>Ten minutes on the page. One record cover, one stranger, one defense. Mode 2: tools open, every line yours to explain.</p>
@@ -37,13 +37,13 @@
 <p>Your write-up is the record cover. It is one page: what the program does, what it needs, how to run it, what a correct run prints, and how you know it works. That last part is your Day 12 tests and your Day 13 hand case.</p>
 <p><strong>Versions and version control.</strong> Never overwrite a draft. Keep every version, dated, so the distance between them can be seen. For code, and for any text that changes, the tool is version control. The common one is Git. In your program&rsquo;s folder:</p>
 <pre><code>git init
-git add .
-git commit -m &quot;Say where bank.csv goes&quot;
+git add program.py tests.py README.md sample.csv
+git commit -m &quot;Say where the data file goes&quot;
 git log
 </code></pre>
-<p>The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. <code>git log</code> prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read.</p>
+<p>The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. <code>git log</code> prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read. Name each file you add. <code>git add .</code> takes the whole folder, your own data included. Ship <code>sample.csv</code>: ten invented lines.</p>
 <p>Now ship: the Day 15 build, in three acts.</p>
-<p><strong>The stranger.</strong> Give a classmate or a friend the folder and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.</p>
+<p><strong>The stranger.</strong> Give a classmate or a friend a clean copy and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.</p>
 <p><strong>The defense.</strong> Three to five minutes, live or recorded. They point at any line, and you say what it does and why it is there. Then they change one assumption, say an empty file, and you say what happens. The assistant stays closed. It is the last thing the course examines, and it examines you.</p>
 <p><strong>The Portfolio.</strong> Four things go in together: the program with its tests, the write-up, the commit log, and the verification log with its thirteen entries. Fill in the program&rsquo;s row in your Day 10 table.</p>
 <p>That is the made thing, and it is marked as one piece: it runs on a case you did not choose, what the assistant wrote was specified, tested and logged, and you can explain every line. The catalog calls this programming fundamentals.</p>

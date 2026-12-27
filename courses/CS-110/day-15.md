@@ -34,16 +34,16 @@ Your write-up is the record cover. It is one page: what the program does, what i
 
 ```
 git init
-git add .
-git commit -m "Say where bank.csv goes"
+git add program.py tests.py README.md sample.csv
+git commit -m "Say where the data file goes"
 git log
 ```
 
-The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. `git log` prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read.
+The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. `git log` prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read. Name each file you add. `git add .` takes the whole folder, your own data included. Ship `sample.csv`: ten invented lines.
 
 Now ship: the Day 15 build, in three acts.
 
-**The stranger.** Give a classmate or a friend the folder and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.
+**The stranger.** Give a classmate or a friend a clean copy and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.
 
 **The defense.** Three to five minutes, live or recorded. They point at any line, and you say what it does and why it is there. Then they change one assumption, say an empty file, and you say what happens. The assistant stays closed. It is the last thing the course examines, and it examines you.
 
