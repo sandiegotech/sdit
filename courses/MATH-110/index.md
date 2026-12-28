@@ -1,6 +1,6 @@
 ---
 id: math-110
-title: "MATH 110 — Calculus I"
+title: "MATH 110 — The Mathematics of Motion"
 course_code: MATH 110
 units: 4
 thread: Mathematics & Science
@@ -37,15 +37,15 @@ syllabus:
     craft: I
 ---
 
-# MATH 110 — Calculus I
+# MATH 110 — The Mathematics of Motion
 
 **Mathematics & Science** · 4 units · Semester 1 · Required core — everyone takes it
 
 ## Overview
 
-Calculus is the mathematics of motion, and you already know the motion. Every drop-in, racing line, and fading swell is a curve; the derivative is what it feels like at exactly this instant. At SDIT every concept arrives **physical before formal** — you see it move, then you name it, then you compute with it. The notation is the last step, never the first.
+This is the mathematics of motion, and you already know the motion. Every drop-in, racing line, and fading swell is a curve; this course gives you the words for what it feels like at exactly this instant. At SDIT every concept arrives **physical before formal** — you see it move, then you name it, then you compute with it. The notation is the last step, never the first.
 
-Taught as **The Mathematics of Motion**: ramp transitions, swell decay, the moment a turn is tightest. By the time limits and derivatives appear as symbols, they're descriptions of things you've watched happen — which is the only way the symbols ever meant anything to anyone.
+The catalog calls it Calculus I. There is no prerequisite, and no symbol is used before a page has drawn it. If letters, graphs or powers are rusty, [the toolkit](toolkit.html) covers what the course leans on in about ten minutes. The material is ramp transitions, swell decay, the moment a turn is tightest. By the time limits and derivatives appear as symbols, they're descriptions of things you've watched happen — which is the only way the symbols ever meant anything to anyone.
 
 One page a week opens the day, about ten minutes to read, with problems that start in the world and end on the page. The fifteen days are Mode 0: hands only. AI tools stay open for exploration on the weekly problem sets; your own unassisted command of the material is examined, because the degree certifies you, not your tools.
 

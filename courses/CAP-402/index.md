@@ -1,6 +1,6 @@
 ---
 id: cap-402
-title: "CAP 402 — Thesis / Venture Capstone II"
+title: "CAP 402 — The Capstone, Defended"
 course_code: CAP 402
 units: 2
 thread: Field Term & Capstone
@@ -45,7 +45,7 @@ syllabus:
     breadth: M
 ---
 
-# CAP 402 — Thesis / Venture Capstone II
+# CAP 402 — The Capstone, Defended
 
 **Field Term & Capstone** · 2 units · Semester 8 · Required core — everyone takes it
 

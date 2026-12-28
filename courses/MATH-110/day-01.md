@@ -34,6 +34,8 @@ Take any curve — a wave face, a skate ramp, the arc of a thrown ball. Curves a
 
 That's it. That's the trick that builds rockets, prices markets, trains neural networks, and tells you exactly how fast you were going at the exact instant you dropped in. Derivatives are *zoom in*. Integrals are *stitch back together*. Fourteen more days of this course and those words will be yours; today you just need the move.
 
+Nothing is assumed. If letters, graphs or powers are rusty, [the toolkit](toolkit.html) covers them in ten minutes.
+
 ---
 
 ## Watch

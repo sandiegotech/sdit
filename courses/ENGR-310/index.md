@@ -1,6 +1,6 @@
 ---
 id: engr-310
-title: "ENGR 310 — Mechanical Design & Fabrication"
+title: "ENGR 310 — Design & Fabrication"
 course_code: ENGR 310
 units: 4
 thread: The Depths
@@ -42,7 +42,7 @@ syllabus:
     judgment: D
 ---
 
-# ENGR 310 — Mechanical Design & Fabrication
+# ENGR 310 — Design & Fabrication
 
 **The Depths** · 4 units · Semester 5 · Depth studio — Design & Engineering · the Crossing for others
 

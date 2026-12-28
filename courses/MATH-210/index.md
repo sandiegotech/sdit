@@ -1,6 +1,6 @@
 ---
 id: math-210
-title: "MATH 210 — Linear Algebra"
+title: "MATH 210 — The Mathematics of Images"
 course_code: MATH 210
 units: 4
 thread: Mathematics & Science
@@ -41,7 +41,7 @@ syllabus:
     intelligence: D
 ---
 
-# MATH 210 — Linear Algebra
+# MATH 210 — The Mathematics of Images
 
 **Mathematics & Science** · 4 units · Semester 3 · Required core — everyone takes it
 

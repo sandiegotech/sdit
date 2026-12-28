@@ -43,10 +43,12 @@ def test_browser_catalog_uses_catalog_name_and_units():
     import build_catalog
     data = build_catalog.build_catalog()
     cs = data["courses"]["CS-110"]
-    assert cs["name"] == "Programming Fundamentals"
+    assert cs["name"] == "Speaking to Machines"
+    assert cs["catalog"] == "Programming Fundamentals"
     assert cs["units"] == 4
     math = data["courses"]["MATH-110"]
-    assert math["name"] == "Calculus I"
+    assert math["name"] == "The Mathematics of Motion"
+    assert math["catalog"] == "Calculus I"
     assert math["units"] == 4
     missing = [d for d, c in data["courses"].items() if not isinstance(c.get("units"), int)]
     assert missing == []

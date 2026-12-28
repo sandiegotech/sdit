@@ -1,6 +1,6 @@
 ---
 id: cs-110
-title: "CS 110 — Programming Fundamentals"
+title: "CS 110 — Speaking to Machines"
 course_code: CS 110
 units: 4
 thread: Computation & Intelligent Systems
@@ -39,7 +39,7 @@ syllabus:
     craft: I
 ---
 
-# CS 110 — Programming Fundamentals
+# CS 110 — Speaking to Machines
 
 **Computation & Intelligent Systems** · 4 units · Semester 1 · Required core — everyone takes it
 

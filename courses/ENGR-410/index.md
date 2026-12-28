@@ -1,6 +1,6 @@
 ---
 id: engr-410
-title: "ENGR 410 — Robotics & Autonomous Systems"
+title: "ENGR 410 — Robots in the World"
 course_code: ENGR 410
 units: 4
 thread: The Depths
@@ -45,7 +45,7 @@ syllabus:
     judgment: M
 ---
 
-# ENGR 410 — Robotics & Autonomous Systems
+# ENGR 410 — Robots in the World
 
 **The Depths** · 4 units · Semester 7 · Depth studio — Engineering · the Crossing for others
 

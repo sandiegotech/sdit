@@ -1,6 +1,6 @@
 ---
 id: fld-301
-title: "FLD 301 — Field Term"
+title: "FLD 301 — The Field Term"
 course_code: FLD 301
 units: 4
 thread: Field Term & Capstone
@@ -40,7 +40,7 @@ syllabus:
     articulation: D
 ---
 
-# FLD 301 — Field Term
+# FLD 301 — The Field Term
 
 **Field Term & Capstone** · 4 units · Semester 6 · Required core — everyone takes it
 

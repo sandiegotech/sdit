@@ -1,6 +1,6 @@
 ---
 id: math-120
-title: "MATH 120 — Calculus II"
+title: "MATH 120 — The Mathematics of Sound"
 course_code: MATH 120
 units: 4
 thread: Mathematics & Science
@@ -40,7 +40,7 @@ syllabus:
     craft: I
 ---
 
-# MATH 120 — Calculus II
+# MATH 120 — The Mathematics of Sound
 
 **Mathematics & Science** · 4 units · Semester 2 · Required core — everyone takes it
 

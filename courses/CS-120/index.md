@@ -1,6 +1,6 @@
 ---
 id: cs-120
-title: "CS 120 — Computational Thinking & Systems"
+title: "CS 120 — How Machines Think"
 course_code: CS 120
 units: 4
 thread: Computation & Intelligent Systems
@@ -37,7 +37,7 @@ syllabus:
     judgment: I
 ---
 
-# CS 120 — Computational Thinking & Systems
+# CS 120 — How Machines Think
 
 **Computation & Intelligent Systems** · 4 units · Semester 2 · Required core — everyone takes it
 
