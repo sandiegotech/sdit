@@ -50,7 +50,7 @@ For the rest of today, carry this one:
 
 **What did you decide today that you will have forgotten by Friday?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

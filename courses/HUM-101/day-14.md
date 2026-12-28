@@ -54,7 +54,7 @@ For the rest of today, carry this one:
 
 **Name one album that changed how you behave. How?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

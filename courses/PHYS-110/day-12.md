@@ -53,7 +53,7 @@ For the rest of today, carry this one:
 
 **Spin anything you can hold today about its three axes and feel which is easy.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

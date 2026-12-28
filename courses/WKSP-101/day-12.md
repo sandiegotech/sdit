@@ -60,7 +60,7 @@ For the rest of today, carry this one:
 
 **Could someone build your thing from your log alone, with you out of the room?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

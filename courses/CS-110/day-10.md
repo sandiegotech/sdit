@@ -63,7 +63,7 @@ For the rest of today, carry this one:
 
 **What pair do you look up more than once a day — and where is the key kept?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

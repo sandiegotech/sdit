@@ -53,7 +53,7 @@ For the rest of today, carry this one:
 
 **Find one thing today that loses a fixed fraction, not a fixed amount, each hour.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

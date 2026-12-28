@@ -57,7 +57,7 @@ For the rest of today, carry this one:
 
 **Where in your life is someone telling you the truth about power, and are you answering with hope?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

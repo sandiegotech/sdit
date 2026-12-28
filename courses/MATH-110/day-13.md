@@ -50,7 +50,7 @@ For the rest of today, carry this one:
 
 **Predict something one hour ahead using only how fast it is changing now, and check.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

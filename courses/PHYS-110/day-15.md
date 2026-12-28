@@ -50,7 +50,7 @@ For the rest of today, carry this one:
 
 **What does the lineup know that the diagram still does not?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

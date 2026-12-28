@@ -44,7 +44,7 @@ For the rest of today, carry this one:
 
 **Where in your build does an eighth of an inch matter, and where does it not?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

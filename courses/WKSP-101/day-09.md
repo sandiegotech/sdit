@@ -55,7 +55,7 @@ For the rest of today, carry this one:
 
 **What in your build has fought back this week, and what did it teach you about the material?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

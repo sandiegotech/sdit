@@ -48,7 +48,7 @@ For the rest of today, carry this one:
 
 **Watch something that repeats and ask: when is it moving fastest, and where is it then?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

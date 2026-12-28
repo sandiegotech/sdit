@@ -56,7 +56,7 @@ For the rest of today, carry this one:
 
 **Pick one thing you want the most of and ask: the most of what, exactly, and against what constraint?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

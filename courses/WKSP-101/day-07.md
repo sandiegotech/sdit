@@ -55,7 +55,7 @@ For the rest of today, carry this one:
 
 **Can you describe your own build for three minutes without saying whether it is good?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

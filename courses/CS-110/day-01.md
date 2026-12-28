@@ -42,7 +42,7 @@ For the rest of today:
 
 Try to say them so literally that nothing is left to common sense. Notice how hard that is.
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

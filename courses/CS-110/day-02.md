@@ -42,7 +42,7 @@ For the rest of today, carry this one:
 
 **What is the smallest useful thing you could tell a machine to do for you every day?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

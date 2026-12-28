@@ -58,7 +58,7 @@ For the rest of today, carry this one:
 
 **Can you say what your build is in two minutes without the word “basically”?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

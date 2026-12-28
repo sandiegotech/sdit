@@ -48,7 +48,7 @@ For the rest of today, carry this one:
 
 **Write down one thing you want done this week in a way that could not be misunderstood. How long did it take?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

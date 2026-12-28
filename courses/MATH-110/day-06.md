@@ -49,7 +49,7 @@ For the rest of today, carry this one:
 
 **What did you feel today that was acceleration, not speed?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

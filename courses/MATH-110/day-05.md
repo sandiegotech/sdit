@@ -45,7 +45,7 @@ For the rest of today, carry this one:
 
 **Find a shape in the world and ask: if it grew a little, which part would be new?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

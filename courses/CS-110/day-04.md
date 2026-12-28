@@ -63,7 +63,7 @@ For the rest of today, carry this one:
 
 **Where in your day do you do the same thing with a small change each time — and could you say the rule?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

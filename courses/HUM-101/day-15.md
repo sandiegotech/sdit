@@ -53,7 +53,7 @@ For the rest of today, carry this one:
 
 **If someone asked you tonight what your made thing claims, in one sentence, could you say it?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

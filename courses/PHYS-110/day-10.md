@@ -52,7 +52,7 @@ For the rest of today, carry this one:
 
 **Watch one collision today and ask where the motion went.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

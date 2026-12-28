@@ -46,7 +46,7 @@ For the rest of today, carry this one:
 
 **Notice one thing today that kept going after the push ended, and ask what finally stopped it.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

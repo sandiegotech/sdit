@@ -59,7 +59,7 @@ For the rest of today, carry this one:
 
 **What did the stranger need that you didn't think to say?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

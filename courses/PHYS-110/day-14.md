@@ -57,7 +57,7 @@ For the rest of today, carry this one:
 
 **Measure one thing ten times today and ask why the answers differ.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

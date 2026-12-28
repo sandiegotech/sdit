@@ -55,7 +55,7 @@ For the rest of today, carry this one:
 
 **What part of your build could you do right now, alone, with no help from anything?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

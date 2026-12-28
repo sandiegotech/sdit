@@ -51,7 +51,7 @@ For the rest of today, carry this one:
 
 **Which of your tools is dull, and how long have you known?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
