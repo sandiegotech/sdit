@@ -130,7 +130,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — Zoom In Until It's Straight
 
-Ten minutes. One video, one trick, one question. No equations today. Mode 0: hands only.
+Ten minutes. One skate ramp, one trick, one question. No equations today. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 

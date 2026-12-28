@@ -12,23 +12,14 @@ ai_mode: mode-0
 
 Ten minutes. One woodblock print, one physicist with a flower, one question. Mode 0: hands only.
 
-## This week
+## Look
 
 <figure class="day-figure day-video">
   <video controls preload="metadata" playsinline poster="/assets/video/week-01/phys-110-coastal.jpg" aria-label="PHYS 110, Week 1: The Wave Is a Lecture. A 44-second introduction.">
     <source src="/assets/video/week-01/phys-110-coastal.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/phys-110.vtt" />
   </video>
-  <figcaption><strong>PHYS 110, Week 1, in 44 seconds.</strong> Narrated, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
-</figure>
-
----
-
-## Look
-
-<figure class="day-figure">
-  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Great_Wave_off_Kanagawa2.jpg" alt="Hokusai's The Great Wave off Kanagawa — a towering wave with clawed foam above small boats, Mount Fuji in the distance" loading="lazy" />
-  <figcaption><strong>The Great Wave off Kanagawa.</strong> Hokusai, around 1831. Look at the foam at the crest — it breaks into claw-like fractal fingers. Hokusai painted the turbulence accurately enough that physicists still write papers about this print. He got it right by <em>looking</em>, two centuries before the math existed to check him.</figcaption>
+  <figcaption><strong>The Great Wave off Kanagawa.</strong> Hokusai, around 1831. Look at the foam at the crest — it breaks into claw-like fractal fingers. Hokusai painted the turbulence accurately enough that physicists still write papers about this print. He got it right by <em>looking</em>, two centuries before the math existed to check him. <a href="https://commons.wikimedia.org/wiki/File:Great_Wave_off_Kanagawa2.jpg">See the whole print.</a> 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
 </figure>
 
 This course has one premise: **physics is not in the textbook. It's in the water.** The textbook is just the field guide.
