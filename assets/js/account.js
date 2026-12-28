@@ -69,6 +69,8 @@
       headers: headers,
       body: opts.body ? JSON.stringify(opts.body) : undefined,
       credentials: "same-origin",
+      // Lets a save that starts as the page is left finish anyway.
+      keepalive: !!opts.keepalive,
     }).then(function (r) {
       return r.json().catch(function () { return {}; }).then(function (data) {
         if (!r.ok) {
@@ -149,7 +151,8 @@
     },
     saveWork: function (lesson, heading, content) {
       if (!this.isSignedIn()) return Promise.resolve(false);
-      return request("/work", { method: "PUT", body: { lesson: lesson, heading: heading, content: content } })
+      return request("/work", { method: "PUT", keepalive: String(content).length < 12000,
+                                body: { lesson: lesson, heading: heading, content: content } })
         .then(function () { return true; })
         .catch(function () { return false; });
     },

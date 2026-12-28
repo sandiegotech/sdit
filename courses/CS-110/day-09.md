@@ -43,7 +43,7 @@ print(fleet[4])
 
 It prints `5`, then `Boeotians`, then `Abantes`. `len` counts the items. The number in square brackets is the place, called the index, and it counts from 0. So the last of five is `fleet[4]`. Ask for `fleet[5]` and the machine stops: `IndexError: list index out of range`. The catalog calls a list a data structure.
 
-Now yours, by hand, with the assistant closed. Make a plain text file of something real: your tasks, your songs, the rows of a bank export. Put one item on each line, twenty lines or more, and save it as `mine.txt` beside your program. One line loads it:
+Now yours, by hand, with the assistant closed. Make a plain text file of something real: your tasks, your songs, the books on your shelf. No account numbers, no one else's details. Put one item on each line, twenty lines or more, and save it as `mine.txt` beside your program. One line loads it:
 
 ```python
 items = open("mine.txt").read().splitlines()
