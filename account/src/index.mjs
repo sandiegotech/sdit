@@ -295,7 +295,7 @@ const HANDLE_RE = /^[a-z0-9](?:[a-z0-9-]{1,28})[a-z0-9]$/;
 export const RESERVED = new Set(['api', 'admin', 'view', 'mine', 'demo', 'sample', 'new', 'edit', 'index', 'sdit', 'institute',
   'portfolio', 'notebook', 'begin', 'gates', 'courses', 'curriculum', 'assets', 'help', 'about', 'support',
   '404', 'accreditation', 'account', 'beta', 'dist', 'docs', 'downloads', 'infra', 'knowledge', 'partials', 'scripts',
-  'work', 'profile', 'programs', 'robots', 'sitemap', 'favicon', 'card', 'me', 'you', 'user', 'users', 'login',
+  'work', 'profile', 'programs', 'media', 'robots', 'sitemap', 'favicon', 'card', 'me', 'you', 'user', 'users', 'login',
   'signin', 'signup', 'signout', 'settings', 'daily', 'lectio', 'privacy', 'terms', 'apply', 'events', 'search',
   'k12', 'app', 'static', 'www', 'learn', 'null', 'undefined', 'apple-touch-icon', 'serve', 'site', 'wrangler']);
 const MAX_NAME = 60;

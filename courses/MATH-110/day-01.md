@@ -10,16 +10,16 @@ ai_mode: mode-0
 
 # Day 01 — Zoom In Until It's Straight
 
-Ten minutes. One video, one trick, one question. No equations today. Mode 0: hands only.
+Ten minutes. One skate ramp, one trick, one question. No equations today. Mode 0: hands only.
 
-## This week
+## Look
 
 <figure class="day-figure day-video">
   <video controls preload="metadata" playsinline poster="/assets/video/week-01/math-110-coastal.jpg" aria-label="MATH 110, Week 1: Zoom In Until It's Straight. A 44-second introduction.">
-    <source src="/assets/video/week-01/math-110-coastal.mp4" type="video/mp4" />
+    <source src="/media/week-01/math-110-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/math-110.vtt" />
   </video>
-  <figcaption><strong>MATH 110, Week 1, in 44 seconds.</strong> Narrated, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+  <figcaption><strong>How steep is it here?</strong> A skateboard on a ramp, and one edge seen at three scales. Zoom in far enough and the curve is nearly straight. 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
 </figure>
 
 ---

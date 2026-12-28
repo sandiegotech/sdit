@@ -136,7 +136,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — The Very Fast, Very Literal Apprentice
 
-Ten minutes. One machine made of junk, one idea, one question. You will not install anything today. Mode 0: hands only.
+Ten minutes. One automatic door, one idea, one question. You will not install anything today. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 
