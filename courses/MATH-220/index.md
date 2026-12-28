@@ -1,6 +1,6 @@
 ---
 id: math-220
-title: "MATH 220 — Probability & Statistics"
+title: "MATH 220 — Forecasting & Games"
 course_code: MATH 220
 units: 4
 thread: Mathematics & Science
@@ -44,7 +44,7 @@ syllabus:
     intelligence: D
 ---
 
-# MATH 220 — Probability & Statistics
+# MATH 220 — Forecasting & Games
 
 **Mathematics & Science** · 4 units · Semester 4 · Required core — everyone takes it
 

@@ -1,6 +1,6 @@
 ---
 id: engr-320
-title: "ENGR 320 — Embedded Systems & Sensors"
+title: "ENGR 320 — Machines That Sense"
 course_code: ENGR 320
 units: 4
 thread: The Depths
@@ -43,7 +43,7 @@ syllabus:
     intelligence: D
 ---
 
-# ENGR 320 — Embedded Systems & Sensors
+# ENGR 320 — Machines That Sense
 
 **The Depths** · 4 units · Semester 6 · Depth studio — Design & Engineering · the Crossing for others
 

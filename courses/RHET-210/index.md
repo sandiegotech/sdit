@@ -1,6 +1,6 @@
 ---
 id: rhet-210
-title: "RHET 210 — Epistemic Self-Defense"
+title: "RHET 210 — Knowing What's True"
 course_code: RHET 210
 units: 4
 thread: Rhetoric & Epistemics
@@ -44,7 +44,7 @@ syllabus:
     intelligence: D
 ---
 
-# RHET 210 — Epistemic Self-Defense
+# RHET 210 — Knowing What's True
 
 **Rhetoric & Epistemics** · 4 units · Semester 4 · Required core — everyone takes it
 

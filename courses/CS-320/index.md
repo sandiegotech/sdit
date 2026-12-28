@@ -1,6 +1,6 @@
 ---
 id: cs-320
-title: "CS 320 — Human-AI Collaboration"
+title: "CS 320 — Working with Intelligence"
 course_code: CS 320
 units: 4
 thread: Computation & Intelligent Systems
@@ -41,7 +41,7 @@ syllabus:
     craft: D
 ---
 
-# CS 320 — Human-AI Collaboration
+# CS 320 — Working with Intelligence
 
 **Computation & Intelligent Systems** · 4 units · Semester 7 · Required core — everyone takes it
 

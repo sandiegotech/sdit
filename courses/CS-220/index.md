@@ -1,6 +1,6 @@
 ---
 id: cs-220
-title: "CS 220 — Machine Learning I"
+title: "CS 220 — Teaching Machines"
 course_code: CS 220
 units: 4
 thread: Computation & Intelligent Systems
@@ -38,7 +38,7 @@ syllabus:
     judgment: D
 ---
 
-# CS 220 — Machine Learning I
+# CS 220 — Teaching Machines
 
 **Computation & Intelligent Systems** · 4 units · Semester 4 · Required core — everyone takes it
 

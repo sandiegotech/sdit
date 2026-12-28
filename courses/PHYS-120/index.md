@@ -1,6 +1,6 @@
 ---
 id: phys-120
-title: "PHYS 120 — Waves, Energy & Fluids"
+title: "PHYS 120 — Why Waves Break"
 course_code: PHYS 120
 units: 4
 thread: Mathematics & Science
@@ -43,7 +43,7 @@ syllabus:
     craft: I
 ---
 
-# PHYS 120 — Waves, Energy & Fluids
+# PHYS 120 — Why Waves Break
 
 **Mathematics & Science** · 4 units · Semester 2 · Required core — everyone takes it
 

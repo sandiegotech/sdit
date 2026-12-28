@@ -1,6 +1,6 @@
 ---
 id: cs-210
-title: "CS 210 — Data Structures & Algorithms"
+title: "CS 210 — Making Things Fast"
 course_code: CS 210
 units: 4
 thread: Computation & Intelligent Systems
@@ -38,7 +38,7 @@ syllabus:
     judgment: D
 ---
 
-# CS 210 — Data Structures & Algorithms
+# CS 210 — Making Things Fast
 
 **Computation & Intelligent Systems** · 4 units · Semester 3 · Required core — everyone takes it
 

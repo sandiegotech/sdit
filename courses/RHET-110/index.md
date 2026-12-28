@@ -1,6 +1,6 @@
 ---
 id: rhet-110
-title: "RHET 110 — Writing Seminar"
+title: "RHET 110 — Writing That Lands"
 course_code: RHET 110
 units: 4
 thread: Rhetoric & Epistemics
@@ -41,7 +41,7 @@ syllabus:
     judgment: D
 ---
 
-# RHET 110 — Writing Seminar
+# RHET 110 — Writing That Lands
 
 **Rhetoric & Epistemics** · 4 units · Semester 3 · Required core — everyone takes it
 

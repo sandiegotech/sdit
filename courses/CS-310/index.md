@@ -1,6 +1,6 @@
 ---
 id: cs-310
-title: "CS 310 — Machine Learning II / AI Systems Engineering"
+title: "CS 310 — Engineering Intelligence"
 course_code: CS 310
 units: 4
 thread: The Depths
@@ -45,7 +45,7 @@ syllabus:
     judgment: D
 ---
 
-# CS 310 — Machine Learning II / AI Systems Engineering
+# CS 310 — Engineering Intelligence
 
 **The Depths** · 4 units · Semester 5 · Depth studio — Engineering · the Crossing for others
 

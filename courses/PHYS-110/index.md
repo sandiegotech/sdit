@@ -1,6 +1,6 @@
 ---
 id: phys-110
-title: "PHYS 110 — Mechanics"
+title: "PHYS 110 — How Things Move"
 course_code: PHYS 110
 units: 4
 thread: Mathematics & Science
@@ -42,7 +42,7 @@ syllabus:
     craft: I
 ---
 
-# PHYS 110 — Mechanics
+# PHYS 110 — How Things Move
 
 **Mathematics & Science** · 4 units · Semester 1 · Required core — everyone takes it
 

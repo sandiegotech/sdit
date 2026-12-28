@@ -1,6 +1,6 @@
 ---
 id: cap-401
-title: "CAP 401 — Thesis / Venture Capstone I"
+title: "CAP 401 — The Capstone Begins"
 course_code: CAP 401
 units: 2
 thread: Field Term & Capstone
@@ -48,7 +48,7 @@ syllabus:
     breadth: M
 ---
 
-# CAP 401 — Thesis / Venture Capstone I
+# CAP 401 — The Capstone Begins
 
 **Field Term & Capstone** · 2 units · Semester 7 · Required core — everyone takes it
 
