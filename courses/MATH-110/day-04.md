@@ -43,7 +43,7 @@ For the rest of today, carry this one:
 
 **Stand on any slope and ask: how steep is it here, and where is it steepest?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

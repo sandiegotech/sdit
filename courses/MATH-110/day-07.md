@@ -47,7 +47,7 @@ For the rest of today, carry this one:
 
 **Find a chain of three “depends on” in your day and ask how fast the end moves when the start moves.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

@@ -13,13 +13,13 @@
   <meta name="theme-color" content="#101C2C" />
   <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
   <title>Day 15 — Ship It — SDIT</title>
-  <link rel="stylesheet" href="../../assets/site.css?v=c6de561f9e" />
+  <link rel="stylesheet" href="../../assets/site.css?v=d01863c878" />
   <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
   <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
   <meta name="sdit-lesson" content="/courses/CS-110/day-15" />
 </head>
 <body>
-  <div data-include="/partials/header.html?v=c97d6081f4"></div>
+  <div data-include="/partials/header.html?v=ebe3a7edb4"></div>
   <main id="main">
   <h1 id="day-15-ship-it">Day 15 — Ship It</h1>
 <p>Ten minutes on the page. One record cover, one stranger, one defense. Mode 2: tools open, every line yours to explain.</p>
@@ -37,13 +37,13 @@
 <p>Your write-up is the record cover. It is one page: what the program does, what it needs, how to run it, what a correct run prints, and how you know it works. That last part is your Day 12 tests and your Day 13 hand case.</p>
 <p><strong>Versions and version control.</strong> Never overwrite a draft. Keep every version, dated, so the distance between them can be seen. For code, and for any text that changes, the tool is version control. The common one is Git. In your program&rsquo;s folder:</p>
 <pre><code>git init
-git add .
-git commit -m &quot;Say where bank.csv goes&quot;
+git add program.py tests.py README.md sample.csv
+git commit -m &quot;Say where the data file goes&quot;
 git log
 </code></pre>
-<p>The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. <code>git log</code> prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read.</p>
+<p>The first time, Git asks for your name and tells you how to give it. A commit is a dated decision with a sentence on it. <code>git log</code> prints every commit, newest first: who, when, and the sentence. From today no change to this program goes unrecorded, and the log is the history a stranger can read. Name each file you add. <code>git add .</code> takes the whole folder, your own data included. Ship <code>sample.csv</code>: ten invented lines.</p>
 <p>Now ship: the Day 15 build, in three acts.</p>
-<p><strong>The stranger.</strong> Give a classmate or a friend the folder and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.</p>
+<p><strong>The stranger.</strong> Give a classmate or a friend a clean copy and the page. They run it on their machine. Watch, and do not speak. Each time they stop, write down where. Then fix the page and commit the fix with its reason.</p>
 <p><strong>The defense.</strong> Three to five minutes, live or recorded. They point at any line, and you say what it does and why it is there. Then they change one assumption, say an empty file, and you say what happens. The assistant stays closed. It is the last thing the course examines, and it examines you.</p>
 <p><strong>The Portfolio.</strong> Four things go in together: the program with its tests, the write-up, the commit log, and the verification log with its thirteen entries. Fill in the program&rsquo;s row in your Day 10 table.</p>
 <p>That is the made thing, and it is marked as one piece: it runs on a case you did not choose, what the assistant wrote was specified, tested and logged, and you can explain every line. The catalog calls this programming fundamentals.</p>
@@ -51,7 +51,7 @@ git log
 <h2 id="carry-the-question">Carry the question</h2>
 <p>For the rest of today, carry this one:</p>
 <p><strong>What did the stranger need that you didn&rsquo;t think to say?</strong></p>
-<p>Answer in a line or a page, or not at all. What you write is kept in your Notebook.</p>
+<p>Answer in a line or a page. What you write is kept in your Notebook.</p>
 <div class="answer-slot" data-sdit-answer="answer" data-question="What did the stranger need that you didn&#x27;t think to say?"></div>
 
 <p>That&rsquo;s it. <strong>Day 15 is done.</strong></p>
@@ -60,13 +60,13 @@ git log
 <p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
 <p><strong>Read the real thing.</strong> <a href="https://en.wikipedia.org/wiki/Voyager_Golden_Record">Voyager Golden Record</a>, on Wikipedia. Read the part on the cover, with the picture beside it, and decode one drawing at a time. The makers had to say how fast to turn the record without using seconds, so they built a clock out of hydrogen. Then ask what your own page assumes that the reader already has.</p>
 <p><strong>Listen to the other half.</strong> <a href="https://science.nasa.gov/mission/voyager/golden-record-contents/greetings/">Golden Record Greetings</a>, at NASA: spoken greetings in 55 languages, each a few seconds long. The <a href="https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/">sounds of Earth</a> have their own page: surf, wind, thunder, birds. The record&rsquo;s music is listed there too. Those recordings are not free to copy, so borrow or stream them. Notice that every greeting is addressed to someone the speaker will never hear back from.</p>
-<p><strong>Ask someone.</strong> Ask the person who ran your program: <em>&ldquo;What would you change?&rdquo;</em> Then write it down, in their words, before you answer. It is the first line of the program&rsquo;s next version, and it is the first thing you did not have to think of yourself.</p><aside class="lesson-journey">
-<p class="lesson-journey-meta">Day 15 of 15 in this course · Semester 1, Week 15</p>
+<p><strong>Ask someone.</strong> Ask the person who ran your program: <em>&ldquo;What would you change?&rdquo;</em> Then write it down, in their words, before you answer. It is the first line of the program&rsquo;s next version, and it is the first thing you did not have to think of yourself.</p>
+<nav class="lesson-week" aria-label="This week" data-week="15" data-weeks="15" data-semester="1" data-weekday="Thursday" data-prev-href="/courses/PHYS-110/day-15.html" data-prev="Wednesday · PHYS 110" data-next-href="/courses/WKSP-101/day-15.html" data-next="Friday · WKSP 101" data-mode="Mode 2" data-mode-note="Tools open. Say what you used, check what it made, and be ready to explain every line."><p class="lesson-week-label">Semester 1 · Week 15</p><ol><li><a href="/courses/HUM-101/day-15.html" title="Monday · HUM 101 — Defend It Out Loud"><span class="lesson-week-day">Mon</span><span class="lesson-week-code">HUM 101</span></a></li><li><a href="/courses/MATH-110/day-15.html" title="Tuesday · MATH 110 — The Motion Study"><span class="lesson-week-day">Tue</span><span class="lesson-week-code">MATH 110</span></a></li><li><a href="/courses/PHYS-110/day-15.html" title="Wednesday · PHYS 110 — The Maneuver"><span class="lesson-week-day">Wed</span><span class="lesson-week-code">PHYS 110</span></a></li><li><a class="is-current" aria-current="page" href="/courses/CS-110/day-15.html" title="Thursday · CS 110 — Ship It"><span class="lesson-week-day">Thu</span><span class="lesson-week-code">CS 110</span></a></li><li><a href="/courses/WKSP-101/day-15.html" title="Friday · WKSP 101 — It Ships"><span class="lesson-week-day">Fri</span><span class="lesson-week-code">WKSP 101</span></a></li></ol></nav><aside class="lesson-journey">
+<p class="lesson-journey-meta">Week 15 of 15 in CS 110</p>
 <div class="lesson-next">
-<a class="lesson-tomorrow-card" href="index.html"><span class="lesson-tomorrow-eyebrow">This course is complete</span><strong>Back to the course</strong><span class="lesson-tomorrow-sub">The made thing is what remains.</span><span class="lesson-tomorrow-cta">Course overview →</span></a>
-<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-15.html"><span class="lesson-tomorrow-eyebrow">Next on the Path</span><strong>It Ships</strong><span class="lesson-tomorrow-sub">Fri · WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+<a class="lesson-tomorrow-card" href="/courses/WKSP-101/day-15.html"><span class="lesson-tomorrow-eyebrow">Next · Friday</span><strong>It Ships</strong><span class="lesson-tomorrow-sub">WKSP 101 · The Workshop</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
 </div>
-<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+<p class="lesson-selfpace">One course a day; this page opens the week's work in CS 110. <a href="index.html">The course</a> · <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
 </aside>
   </main>
   <div data-include="/partials/footer.html?v=83a97a821a"></div>

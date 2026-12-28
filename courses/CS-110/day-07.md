@@ -57,7 +57,7 @@ For the rest of today, carry this one:
 
 **When something broke this week, how did you find where?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

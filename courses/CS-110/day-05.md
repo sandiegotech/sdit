@@ -73,7 +73,7 @@ For the rest of today, carry this one:
 
 **What decision do you make every day that you could write down as a rule — and where would the rule be wrong?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

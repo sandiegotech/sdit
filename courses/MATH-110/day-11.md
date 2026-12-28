@@ -50,7 +50,7 @@ For the rest of today, carry this one:
 
 **Look at any curve today, in the world or on a chart, and ask: where does it change from cupping to flattening?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

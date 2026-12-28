@@ -38,7 +38,7 @@ Bring one page. On it, side by side, are the data and the mathematics:
 - the position of your moving thing against time, from your own recording;
 - the curve you fitted to it;
 - its velocity and acceleration, from the numbers and from the fit;
-- the three instants, named on both: greatest speed, turning point, inflection;
+- the greatest speed, the turning point and the inflection, named on both, or a line saying why your motion has none;
 - the one question you chose on Day 10, answered.
 
 Then stand and speak for two minutes. Defend the setup, not only the answer. Say why you chose this motion. Say how you measured it and how far off the measurement could be. Say why this function fits, and where it stops fitting. Point to each symbol on the thing itself. Then someone will change one assumption, and you will say what changes.
@@ -57,7 +57,7 @@ For the rest of today, carry this one:
 
 **What did your moving thing turn out to be doing that you could not see before?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

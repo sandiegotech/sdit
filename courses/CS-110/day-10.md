@@ -53,7 +53,7 @@ made = {
 
 Four fields: what, when, where it is, what it showed. The same four every time. Put one record on each row of a spreadsheet, or save a list of them as a CSV file, and you have the smallest database there is. Your Portfolio reads one like it. Start yours today: one row for each thing you have made this semester, in any course.
 
-Today is also the Day 10 build: the first version of your made thing. Open the assistant and direct it. The program reads real data of yours, Day 9's file or a larger one, into lists and dictionaries. It is divided into named functions. It prints one true thing you did not know before you ran it: an amount by category, a count by sender. Read every line and mark the ones the assistant wrote. Find two places where it was wrong. Those are entries nine and ten in the verification log. Then give the program its own row in the table.
+Today is also the Day 10 build: the first version of your made thing. Open the assistant and direct it. The program reads real data of yours, Day 9's file or a larger one, into lists and dictionaries. The assistant sees the shape of that data, never the data: show it three invented lines. It is divided into named functions. It prints one true thing you did not know before you ran it: an amount by category, a count by sender. Read every line and mark the ones the assistant wrote. Find two places where it was wrong. Those are entries nine and ten in the verification log. Then give the program its own row in the table.
 
 ---
 
@@ -63,7 +63,7 @@ For the rest of today, carry this one:
 
 **What pair do you look up more than once a day — and where is the key kept?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

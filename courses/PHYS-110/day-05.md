@@ -49,7 +49,7 @@ For the rest of today, carry this one:
 
 **Push two things of different weight with the same push and watch what happens. Then ask what “the same push” means.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

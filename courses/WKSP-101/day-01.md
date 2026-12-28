@@ -50,7 +50,7 @@ When it's done, one question:
 
 **What did you make, and what did finishing it take?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

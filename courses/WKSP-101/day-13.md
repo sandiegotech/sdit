@@ -58,7 +58,7 @@ For the rest of today, carry this one:
 
 **What on your build is still held together by your intention to fix it later?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

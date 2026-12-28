@@ -30,9 +30,9 @@ Measure, mark, check, then cut. In that order, every time.
 
 The cut is the one step you cannot take back, so three steps stand in front of it. Measure: put the rule on the wood and read the number. Mark: a sharp pencil or a knife, one thin line, with a cross on the side that will be waste. Check: measure the mark itself, and put the square on it. Then cut. That check is the second measure in the old saying.
 
-Now the harder fact. Nobody cuts to the number. You cut near it. How near is called tolerance: the gap between what you drew and what you made. The catalog lists tool skills first in this practicum, and the first tool skill is knowing your own tolerance. You do not know it yet.
+Now the harder fact. Nobody cuts to the number. You cut near it. How near the work must be is called tolerance: the miss the job allows. A drawing writes it as 100 mm, give or take 1. The catalog lists tool skills first in this practicum, and the first tool skill is knowing how near you cut. You do not know it yet.
 
-Find it this week. Take a piece of scrap. Mark a line 100 mm from the end, cut, and measure what came off. Do it five times. Write the five numbers in your log. The distance between the largest and the smallest is your tolerance today, with that saw, in that wood. It will shrink. Measure it again in a month.
+Find it this week. Take a piece of scrap. Mark a line 100 mm from the end, cut, and measure what came off. Do it five times. Write the five numbers in your log. Two things show. How far the cuts land from 100 is your error. The distance between the largest and the smallest is your spread. Five cuts of 103 have no spread, and every one misses. That is what you can hold today, with that saw, in that wood. Both will shrink. Measure them again in a month.
 
 Then look at your brief. Not every dimension needs the same care. An eighth of an inch is about 3 mm, two marks on a rule divided in sixteenths. In a joint, 3 mm is a gap you can see from across the room. On the length of a shelf, nobody will ever find it. Go slowly where the parts meet, and move on where they do not.
 
@@ -44,7 +44,7 @@ For the rest of today, carry this one:
 
 **Where in your build does an eighth of an inch matter, and where does it not?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

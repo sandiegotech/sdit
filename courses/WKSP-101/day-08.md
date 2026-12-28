@@ -52,7 +52,7 @@ For the rest of today, carry this one:
 
 **What stage is your build actually at — not the stage you wish it were at?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

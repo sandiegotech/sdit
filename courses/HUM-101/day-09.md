@@ -61,7 +61,7 @@ For the rest of today, carry this one:
 
 **What loop are you in that only a third party could break?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

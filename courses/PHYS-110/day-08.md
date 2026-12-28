@@ -48,7 +48,7 @@ For the rest of today, carry this one:
 
 **Go around any corner and ask: what is pushing me toward the center, and how hard?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

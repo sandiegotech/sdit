@@ -52,7 +52,7 @@ For the rest of today, carry this one:
 
 **What is the screen you take for the world, and who would you go back for?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

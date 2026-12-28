@@ -44,7 +44,7 @@ For the rest of today:
 
 The phrase "right now" is the whole subject.
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

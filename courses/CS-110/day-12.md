@@ -72,7 +72,7 @@ For the rest of today, carry this one:
 
 **What is the case your program would get wrong that you haven't tried yet?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

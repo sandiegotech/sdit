@@ -58,7 +58,7 @@ For the rest of today, carry this one:
 
 **What did the last crisis reveal about a group you belong to that the group's own story left out?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

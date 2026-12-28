@@ -29,6 +29,8 @@
   "use strict";
 
   var SAVE_DELAY = 1200;
+  // A request sent as the page closes is only allowed a small body.
+  var KEEPALIVE_MAX = 12000;
 
   // ── Store ──────────────────────────────────────────────────────────────────
 
@@ -110,6 +112,7 @@
     if (isLocalhost()) {
       return fetch("/api/save", {
         method: "POST",
+        keepalive: value.length < KEEPALIVE_MAX,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ file: lesson, heading: heading, content: value }),
       }).then(function (r) { return r.json(); })
@@ -121,14 +124,33 @@
 
   // ── Small helpers ──────────────────────────────────────────────────────────
 
+  // A save waits for a pause in typing. If the page is left before the pause
+  // ends, the waiting save runs at once (flushPending, below), so the last
+  // words typed before tapping Next are not lost.
+  var _pending = [];
   function debounce(fn, delay) {
-    var t;
-    return function () {
-      var a = arguments;
+    var t = null;
+    function run() {
+      if (t === null) return;
       clearTimeout(t);
-      t = setTimeout(function () { fn.apply(null, a); }, delay);
-    };
+      t = null;
+      fn();
+    }
+    function queue() {
+      clearTimeout(t);
+      t = setTimeout(run, delay);
+    }
+    queue.flush = run;
+    _pending.push(queue);
+    return queue;
   }
+  function flushPending() {
+    _pending.forEach(function (q) { q.flush(); });
+  }
+  window.addEventListener("pagehide", flushPending);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") flushPending();
+  });
 
   function longDate(iso) {
     var d = new Date(iso + "T12:00:00");
@@ -192,7 +214,11 @@
       save(lesson, heading, ta.value).then(function (state) { setStatus(status, state); },
                                            function () { setStatus(status, "error"); });
     }, SAVE_DELAY);
-    ta.addEventListener("input", function () { resize(); debounced(); });
+    ta.addEventListener("input", function () {
+      resize();
+      writeLocal(lesson, heading, ta.value);
+      debounced();
+    });
   }
 
   // ── The highlight (course pages) ───────────────────────────────────────────

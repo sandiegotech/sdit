@@ -54,7 +54,7 @@ For the rest of today, carry this one:
 
 **Who is the Hector in a conflict you are part of, and have you let yourself see him at home?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -66,7 +66,7 @@ That's it. **Day 6 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** Book 6 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). Read Andromache's speech before the helmet. Achilles killed her father and her seven brothers. Hector is the only family she has left, and she says so.
+**Read the real thing.** Book 6 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/book-6/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). Read Andromache's speech before the helmet. Achilles killed her father and her seven brothers. Hector is the only family she has left, and she says so.
 
 **Listen to the other half.** [*What's Going On*](https://en.wikipedia.org/wiki/What%27s_Going_On_(album)) (Marvin Gaye, 1971), the album this unit pairs with the *Iliad*. Gaye's brother came home from Vietnam, and the second song is addressed to him. Borrow or stream it and play it start to finish. It is a war record set entirely at home.
 

@@ -72,7 +72,7 @@ For the rest of today, carry this one:
 
 **What could you not do today without the tools — and is that acceptable to you?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

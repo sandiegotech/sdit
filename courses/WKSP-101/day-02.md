@@ -42,7 +42,7 @@ For the rest of today, carry this one:
 
 **Who is the nearest person who could show you a tool you don't know how to use?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -54,7 +54,7 @@ That's it. **Day 2 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** *The Iliad*, Book 18, Hephaestus at the forge, in the Lectio edition on the Lectio app or free in [Samuel Butler's translation](https://www.gutenberg.org/ebooks/2199). Thetis arrives with a brief and a deadline, and the god's answer is the first shop conversation in literature.
+**Read the real thing.** [*The Iliad*, Book 18](https://books.sandiegotech.org/iliad/book-18/), Hephaestus at the forge, in the Lectio edition, or free in [Samuel Butler's translation](https://www.gutenberg.org/ebooks/2199). Thetis arrives with a brief and a deadline, and the god's answer is the first shop conversation in literature.
 
 **Watch a workshop at scale.** [*Mechanical Engineering at duPont*](https://archive.org/details/0652_Mechanical_Engineering_at_duPont_M02546_17_01_06_00) (1950, Prelinger Archives). Twenty minutes of a company film, worth it for the shots of men teaching men at machines. The room got bigger; the arrangement did not change.
 

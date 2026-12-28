@@ -64,7 +64,7 @@ For the rest of today, carry this one:
 
 **This week, where did you believe something because it was fluent?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

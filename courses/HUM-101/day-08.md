@@ -64,7 +64,7 @@ For the rest of today, carry this one:
 
 **Name a fight you are in where the other side is also right. What does that change?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

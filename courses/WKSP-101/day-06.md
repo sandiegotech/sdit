@@ -41,7 +41,7 @@ Brush the file clean and wipe the saw.
 
 Then take the dullest edge you own to the person you found on Day 2 and ask to be shown how to sharpen it. A page cannot teach this. Someone has to set your wrist.
 
-When the edge is sharp, repeat the five test cuts from Day 5 and write the new numbers in your log. Some of your tolerance was never yours. It was the saw's.
+When the edge is sharp, repeat the five test cuts from Day 5 and write the new numbers in your log. Some of your error was never yours. It was the saw's.
 
 ---
 
@@ -51,7 +51,7 @@ For the rest of today, carry this one:
 
 **Which of your tools is dull, and how long have you known?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

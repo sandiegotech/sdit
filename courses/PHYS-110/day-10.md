@@ -40,9 +40,9 @@ $$F\,\Delta t = \Delta p$$
 
 The catalog calls the left side impulse. It says the same change can be bought two ways: a large push for a short time, or a small push for a long one.
 
-Jump off a ledge 0.8 meters high. By Day 9 you land at 4 meters per second. If your mass is 70 kilograms you carry 280 units of momentum, and the ground must take all of it. Land with locked legs and the stop lasts about 0.05 seconds. The stopping push averages $280 / 0.05$, which is 5,600 newtons, eight times your weight. Land and sink into a crouch, and the stop lasts half a second. It averages 560 newtons.
+Now a sum on paper. Do not try it. A skater of 70 kilograms drops 0.8 meters. By Day 9 she lands at 4 meters per second and carries 280 units of momentum, and the stop must take all of it. With locked legs the stop lasts about 0.05 seconds. The net stopping push averages $280 / 0.05$, which is 5,600 newtons. The ground also holds up her weight, 700 newtons, so it pushes with 6,300: nine times her weight. If she sinks into a crouch, the stop lasts half a second. The net push averages 560 newtons, and the ground's 1,260.
 
-The momentum change was identical. You only spread it out. That is why knees bend, why a skater rolls out of a fall, and why a hand catching a ball moves back with it.
+The momentum change was identical. The crouch only spread it out. That is why knees bend, why a skater rolls out of a fall, and why a hand catching a ball moves back with it.
 
 ---
 
@@ -52,7 +52,7 @@ For the rest of today, carry this one:
 
 **Watch one collision today and ask where the motion went.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

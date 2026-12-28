@@ -47,7 +47,7 @@ For the rest of today, carry this one:
 
 **What have you made that only you could describe from the inside?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -59,7 +59,7 @@ That's it. **Day 4 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** Book 23 in the [Lectio edition of the *Odyssey*](https://books.sandiegotech.org/odyssey/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/1727). Read on past the bed to the image of the swimmers reaching land. Homer gives the shipwreck to Penelope: she is the one who has been at sea.
+**Read the real thing.** Book 23 in the [Lectio edition of the *Odyssey*](https://books.sandiegotech.org/odyssey/book-23/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/1727). Read on past the bed to the image of the swimmers reaching land. Homer gives the shipwreck to Penelope: she is the one who has been at sea.
 
 **Listen to the other half.** [*Pet Sounds*](https://en.wikipedia.org/wiki/Pet_Sounds) (The Beach Boys, 1966), the album this unit pairs with the poem. It came out the same year *The Endless Summer* went around the world, and it travels the other way: inward. Borrow or stream it and play it start to finish, once.
 

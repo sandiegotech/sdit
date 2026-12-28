@@ -52,7 +52,7 @@ For the rest of today, carry this one:
 
 **Who fed you before they knew your name, and what did they get for it?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

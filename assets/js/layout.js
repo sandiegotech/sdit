@@ -99,16 +99,23 @@
     var currentSection = null;
 
     children.forEach(function (child) {
-      if (child.classList.contains("lesson-topbar") || child.tagName === "H1") {
+      if (child.classList.contains("lesson-head") || child.tagName === "H1") {
         currentSection = null;
         return;
       }
+      // The rules between parts and the closing card stand outside the sections.
+      if (child.tagName === "HR") { child.remove(); return; }
+      if (child.classList.contains("lesson-journey")) { currentSection = null; return; }
       if (child.tagName === "H2") {
         var sClass = getSectionClass(child);
-        var section = createElement("div", "lesson-section " + sClass);
+        var section = createElement("section", "lesson-section " + sClass);
         article.insertBefore(section, child);
         section.appendChild(child);
         currentSection = section;
+        if (sClass === "is-default") {
+          currentSection = createElement("div", "lesson-section-body");
+          section.appendChild(currentSection);
+        }
         return;
       }
       if (currentSection) currentSection.appendChild(child);
@@ -277,112 +284,94 @@
     var main = document.querySelector("main");
     if (!main) return;
 
-    // Wrap content into the lesson shell
-    var nodesToMove = Array.from(main.childNodes);
-    var shell   = createElement("div", "lesson-shell");
+    // One reading column. The head carries where you are; the sections are
+    // ruled rows, the label beside the matter, as on the course overview.
     var article = createElement("article", "lesson-content");
-    var sidebar = createElement("aside", "lesson-sidebar");
-    nodesToMove.forEach(function (n) { article.appendChild(n); });
+    Array.from(main.childNodes).forEach(function (n) { article.appendChild(n); });
     main.innerHTML = "";
-    shell.appendChild(article);
-    shell.appendChild(sidebar);
-    main.appendChild(shell);
+    main.appendChild(article);
+
+    var head = createElement("header", "lesson-head");
+    var bar = createElement("div", "lesson-topbar");
+    var where = createElement("div", "course-eyebrow");
+    var badge = createElement("a", "course-code-badge", courseId);
+    badge.href = resolveSitePath("/courses/" + courseId + "/");
+    badge.setAttribute("aria-label", courseId + " course overview");
+    where.appendChild(badge);
+    // The build writes the week this page belongs to (nav.lesson-week): the
+    // week's days in order, the steps either side on the Path, and the day's
+    // AI mode. A course has one page a week, so the head counts weeks.
+    var week = article.querySelector("nav.lesson-week");
+    var info = week ? week.dataset : {};
+    var pos = createElement("span", "course-category lesson-pos",
+      info.week ? "Week " + info.week + " of " + info.weeks + (info.weekday ? " · " + info.weekday : "") : "Day " + dayNumber);
+    where.appendChild(pos);
+    bar.appendChild(where);
+    var topNav = createElement("nav", "lesson-nav");
+    topNav.setAttribute("aria-label", "Previous and next on the Path");
+    if (info.prevHref) {
+      var pa = createElement("a", "", "← " + info.prev);
+      pa.href = resolveSitePath(info.prevHref);
+      topNav.appendChild(pa);
+    }
+    if (info.nextHref) {
+      var na = createElement("a", "", info.next + " →");
+      na.href = resolveSitePath(info.nextHref);
+      topNav.appendChild(na);
+    }
+    bar.appendChild(topNav);
+    head.appendChild(bar);
+
+    // "Day 01 — Title": the week is in the line above, the title stands alone.
+    var h1 = article.querySelector("h1");
+    if (h1) {
+      var m = (h1.textContent || "").match(/^Day\s+\d+\s*[—\-]\s*(.+)$/);
+      if (m) h1.textContent = m[1];
+      var lede = h1.nextElementSibling;
+      head.appendChild(h1);
+      // The line under the title says what today holds. Its last sentence names
+      // the AI mode ("Mode 0: hands only."); that becomes a label to tap, with
+      // the meaning inside it.
+      var today = createElement("div", "lesson-today");
+      today.appendChild(createElement("span", "lesson-today-label", "Today"));
+      var modeLabel = info.mode || "";
+      if (lede && lede.tagName === "P") {
+        lede.classList.add("lesson-lede");
+        var mm = !lede.children.length && lede.textContent.match(/^([\s\S]*?)\s*(Mode [012])(?:\s*[:,]\s*([^.]+))?\.\s*$/);
+        if (mm && mm[1]) {
+          lede.textContent = mm[1];
+          modeLabel = mm[2] + (mm[3] ? ": " + mm[3] : "");
+        }
+        today.appendChild(lede);
+      }
+      if (modeLabel && info.modeNote) {
+        var mode = createElement("details", "lesson-mode");
+        mode.appendChild(createElement("summary", "", modeLabel));
+        var note = createElement("p", "", info.modeNote + " ");
+        var more = createElement("a", "", "How AI is used here");
+        more.href = resolveSitePath("/curriculum/policies.html");
+        note.appendChild(more);
+        mode.appendChild(note);
+        today.appendChild(mode);
+      }
+      if (today.children.length > 1) head.appendChild(today);
+    }
+    if (week) head.appendChild(week);
+    article.insertBefore(head, article.firstChild);
 
     wrapLessonSections(article);
     enhanceResourceLinks(article);
 
-    // The topbar and rail are driven by the catalog, so they only ever point
-    // at days that actually exist — no broken links to unpublished days.
-    fetchCatalog().then(function (catalog) {
-      buildLessonChrome(article, sidebar, catalog, courseId, dayNumber);
+    // The question to carry is the statement of the day.
+    Array.from(article.querySelectorAll(".lesson-section")).forEach(function (section) {
+      var h2 = section.querySelector("h2");
+      if (!h2 || !/^carry the question/i.test(h2.textContent.trim())) return;
+      section.classList.add("is-question");
+      Array.from(section.querySelectorAll("p")).forEach(function (p) {
+        var strong = p.children.length === 1 && p.children[0].tagName === "STRONG" ? p.children[0] : null;
+        if (strong && p.textContent.trim() === strong.textContent.trim()) p.classList.add("lesson-question");
+      });
     });
-  }
-
-  function buildLessonChrome(article, sidebar, catalog, courseId, dayNumber) {
-    var course  = (catalog.courses || {})[courseId] || {};
-    var days    = course.days || [];                 // published: [{n, path, title}]
-    var planned = course.plannedDays || (days.length || 1);
-    var pub = {};
-    days.forEach(function (d) { pub[d.n] = d; });
-    var plan = {};
-    (course.planned || []).forEach(function (d) { plan[d.n] = d; });
-    function shortDate(iso) {
-      if (!iso) return "";
-      var d = new Date(iso + "T12:00:00");
-      return d.toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-    }
-    var lastN = Math.max(planned, days.length ? days[days.length - 1].n : 0);
-
-    function dayHref(n) { return resolveSitePath("/courses/" + courseId + "/day-" + pad(n) + ".html"); }
-    function overviewHref() { return resolveSitePath("/courses/" + courseId + "/"); }
-
-    // Nearest published neighbours (skip any gaps)
-    var prevN = null, nextN = null;
-    for (var p = dayNumber - 1; p >= 1; p--) { if (pub[p]) { prevN = p; break; } }
-    for (var x = dayNumber + 1; x <= lastN; x++) { if (pub[x]) { nextN = x; break; } }
-
-    // ── Topbar ──
-    var topbar = createElement("div", "lesson-topbar");
-    topbar.appendChild(createElement("span", "lesson-pos",
-      courseId + " · Day " + dayNumber + " of " + planned));
-    var topNav = createElement("div", "lesson-nav");
-    if (prevN) {
-      var pa = createElement("a", "", "← Day " + prevN);
-      pa.href = dayHref(prevN);
-      topNav.appendChild(pa);
-    }
-    var cLink = createElement("a", "", "Overview");
-    cLink.href = overviewHref();
-    topNav.appendChild(cLink);
-    if (nextN) {
-      var na = createElement("a", "", "Day " + nextN + " →");
-      na.href = dayHref(nextN);
-      topNav.appendChild(na);
-    }
-    topbar.appendChild(topNav);
-    article.insertBefore(topbar, article.firstChild);
-
-    // ── Day rail: published days are links; planned-but-unpublished are locked ──
-    var rail = createElement("section", "day-rail");
-    rail.appendChild(createElement("p", "day-rail-label", courseId));
-    var railGrid = createElement("div", "day-rail-grid");
-    for (var i = 1; i <= lastN; i++) {
-      if (pub[i]) {
-        var a = createElement("a", i === dayNumber ? "is-current" : "", String(i));
-        a.href = dayHref(i);
-        a.setAttribute("aria-label", "Day " + i + (pub[i].title ? " — " + pub[i].title : ""));
-        railGrid.appendChild(a);
-      } else {
-        var s = createElement("span", "is-locked", String(i));
-        var p = plan[i] || {};
-        var label = "Day " + i + (p.title ? " — " + p.title : "") +
-          (p.publishes ? " — publishes " + shortDate(p.publishes) : " — being written");
-        s.setAttribute("aria-label", label);
-        s.setAttribute("title", label);
-        railGrid.appendChild(s);
-      }
-    }
-    rail.appendChild(railGrid);
-    // Name the next unpublished day and when it arrives, so a locked day is a
-    // promise with a date rather than a dead end.
-    for (var u = dayNumber + 1; u <= lastN; u++) {
-      if (!pub[u] && plan[u]) {
-        var next = createElement("p", "day-rail-next",
-          "Day " + u + (plan[u].title ? " · " + plan[u].title : "") +
-          (plan[u].publishes ? " · publishes " + shortDate(plan[u].publishes) : ""));
-        rail.appendChild(next);
-        break;
-      }
-    }
-    var railLinks = createElement("div", "lesson-nav");
-    var overviewLink = createElement("a", "", "Course overview");
-    overviewLink.href = overviewHref();
-    railLinks.appendChild(overviewLink);
-    var pathLink = createElement("a", "", "The Path");
-    pathLink.href = resolveSitePath("/curriculum/day-by-day.html");
-    railLinks.appendChild(pathLink);
-    rail.appendChild(railLinks);
-    sidebar.appendChild(rail);
   }
 
   function enhanceLessonPage() {

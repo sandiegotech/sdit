@@ -49,7 +49,7 @@ For the rest of today, carry this one:
 
 **What did the last anger you felt actually protect?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -61,7 +61,7 @@ That's it. **Day 5 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** Book 1 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). Watch for the moment Athena catches Achilles by the hair. Even the goddess does not ask him to stop being angry. She asks him to put the sword back.
+**Read the real thing.** Book 1 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/book-1/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). Watch for the moment Athena catches Achilles by the hair. Even the goddess does not ask him to stop being angry. She asks him to put the sword back.
 
 **Watch the other half.** [*The Thin Red Line*](https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)) (Terrence Malick, 1998), the film this unit pairs with the *Iliad*. It is a war film that keeps the camera on the soldiers' faces instead of the battle map. Rent or borrow it, and notice who the men are angry at.
 

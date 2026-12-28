@@ -46,7 +46,7 @@ For the rest of today, carry this one:
 
 **Find a decision you make every day that is a maximum or a minimum, and ask what you are trading off.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

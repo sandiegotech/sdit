@@ -38,9 +38,9 @@ Today the modeling of your motion study starts. Take the motion you chose on Day
 
 Find the velocity twice. First from the numbers: the gap between two neighbouring frames, divided by the time between them. That is an average, and the theorem promises it was the true velocity at some instant between those frames. Do the same to the velocities and you have acceleration.
 
-Then fit a function you know to the points: a parabola for a throw, a sine for a swing, a dying exponential for a fade. Adjust its numbers by hand until the curve runs through your data. Differentiate it with the rules.
+Then fit a function you know to the points: a parabola for a throw, a sine for a swing, a dying exponential for a fade. Adjust its numbers by hand until the curve runs close to your points. It will not touch them all. Note the point it misses by most. Differentiate it with the rules.
 
-Last, mark three instants, on the data and on the graph: the greatest speed, the turning point, and the inflection Day 11 promised.
+Last, mark what your motion has, on the data and on the graph: the greatest speed, the turning point, and the inflection Day 11 promised. Check both ends of your recording; the greatest speed is often there. A throw has no inflection, and a fade never turns. Where one is missing, say why.
 
 ---
 
@@ -50,7 +50,7 @@ For the rest of today, carry this one:
 
 **Predict something one hour ahead using only how fast it is changing now, and check.**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

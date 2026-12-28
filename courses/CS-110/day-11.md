@@ -30,7 +30,7 @@ Direction is saying what you want so exactly that a stranger can build it withou
 
 The assistant is that stranger. It cannot see your files or your reasons. Where your words stop, it does not stop. It guesses, and builds the guess.
 
-On Day 10 you made a first version. Today you say in writing what the finished thing is. Write one paragraph, by hand, and call it the brief. It answers three questions. What goes in: which file, with one real line copied from it. What comes out: exactly what is printed, with an example. What counts as wrong: the cases where the program must not guess. Here is one:
+On Day 10 you made a first version. Today you say in writing what the finished thing is. Write one paragraph, by hand, and call it the brief. It answers three questions. What goes in: which file, with one line in its shape, the details invented. What comes out: exactly what is printed, with an example. What counts as wrong: the cases where the program must not guess. Here is one:
 
 > Read `bank.csv`. Each line is a date, a shop and an amount, like `2027-03-02,Corner Market,41.17`. Print one line for each month: the month, then the total spent at the shops in my food list. If a line has no amount, skip it, and print how many lines were skipped.
 
@@ -48,7 +48,7 @@ For the rest of today, carry this one:
 
 **Write down one thing you want done this week in a way that could not be misunderstood. How long did it take?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

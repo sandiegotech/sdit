@@ -56,7 +56,7 @@ For the rest of today, carry this one:
 
 **Who would you have to sit across from to end the longest fight you are in?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -68,7 +68,7 @@ That's it. **Day 7 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** Book 24 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). After the supper, the two men sit and look at each other in wonder. Then read the three laments that close the poem. The last one is Helen's.
+**Read the real thing.** Book 24 in the [Lectio edition of the *Iliad*](https://books.sandiegotech.org/iliad/book-24/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/2199). After the supper, the two men sit and look at each other in wonder. Then read the three laments that close the poem. The last one is Helen's.
 
 **Watch the other half.** [*The Thin Red Line*](https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)) (Terrence Malick, 1998). Watch the scenes between Private Witt and Sergeant Welsh, two men on the same side who cannot agree on what the world is. The film asks where the great evil comes from. Decide whether Homer answers it.
 

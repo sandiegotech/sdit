@@ -53,7 +53,7 @@ For the rest of today, carry this one:
 
 **What is the smallest version of your build that would still be the thing?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

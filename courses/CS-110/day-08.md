@@ -66,7 +66,7 @@ For the rest of today, carry this one:
 
 **Did your prediction match? Where exactly did your reading of the program differ from the machine's?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
