@@ -34,6 +34,7 @@ import yaml
 import arcs
 import catalog as catalog_mod
 import frontmatter
+import mathml
 
 ROOT = Path(__file__).resolve().parents[1]
 KNOWLEDGE = ROOT / "knowledge"
@@ -106,6 +107,7 @@ def validate_day_text(meta: dict, body: str, n: int, course_dir: str) -> list[st
     for ph in PLACEHOLDERS:
         if ph in body:
             out.append(f"still contains the scaffold placeholder {ph!r}")
+    out.extend(mathml.check(body))
     if str(meta.get("standard", "2")) == "1":
         return out
 

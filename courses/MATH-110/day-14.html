@@ -1,0 +1,71 @@
+
+<!doctype html>
+<!-- Generated from day-14.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes. One cliff, one wing, two different best speeds. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 14 — The Glide — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=22676c6683" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/MATH-110/day-14" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=ebe3a7edb4"></div>
+  <main id="main">
+  <h1 id="day-14-the-glide">Day 14 — The Glide</h1>
+<p>Ten minutes. One cliff, one wing, two different best speeds. Mode 0: hands only.</p>
+<hr />
+<h2 id="look">Look</h2>
+<figure class="day-figure">
+  <img referrerpolicy="no-referrer" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Torrey_Pines_Glider_Port_074.jpg/1280px-Torrey_Pines_Glider_Port_074.jpg" alt="A view along a coast from the top of high sandstone cliffs. On the left the sea breaks in long white lines on a wide beach dotted with small figures. On the right the pale cliffs rise steeply and run into the distance. In the sky at the upper right two curved yellow and white fabric wings hang in the air, each with a pilot suspended beneath it" loading="lazy" />
+  <figcaption><strong>Two wings over the cliffs at Torrey Pines.</strong> Photograph by Dirk DBQ, 24 May 2009, CC BY 2.0. Each wing is a paraglider: a fabric wing with no engine, and a pilot hanging under it on lines.</figcaption>
+</figure>
+
+<p>Wind from the sea meets the cliff and is turned upward. The pilots stay in that rising air. Away from it a glider only comes down, and the pilot chooses how.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>A glider trades height for distance. The pilot&rsquo;s main control is airspeed. Fly slowly and the wing has to work hard to hold you up. Fly fast and the air drags on everything. Both cost height.</p>
+<p>Set it up from nothing. The variable is the airspeed <math><mrow><mi>v</mi></mrow></math>, in metres a second. The thing it controls is the sink rate <math><mrow><mi>w</mi></mrow></math>, the height lost each second. A simple model of one wing:</p>
+<p><math display="block"><mrow><mi>w</mi><mo>=</mo><mfrac><mrow><mn>6</mn></mrow><mrow><mi>v</mi></mrow></mfrac><mo>+</mo><mfrac><mrow><msup><mi>v</mi><mn>3</mn></msup></mrow><mrow><mn>2048</mn></mrow></mfrac></mrow></math></p>
+<p>The first term is large when you are slow. The second is large when you are fast.</p>
+<p>Now the pilot wants the most. The most of what?</p>
+<p>The most time in the air means the least sink. Set the derivative of <math><mrow><mi>w</mi></mrow></math> to zero: <math><mrow><mo form="prefix">−</mo><mn>6</mn><mo>/</mo><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mn>3</mn><msup><mi>v</mi><mn>2</mn></msup><mo>/</mo><mn>2048</mn><mo>=</mo><mn>0</mn></mrow></math>. That gives <math><mrow><mi>v</mi><mo>=</mo><mn>8</mn></mrow></math>, sinking 1.0 metre a second.</p>
+<p>The most distance is a different function. Each metre of height buys <math><mrow><mi>v</mi><mo>/</mo><mi>w</mi></mrow></math> metres forward. That is greatest where <math><mrow><mi>w</mi><mo>/</mo><mi>v</mi><mo>=</mo><mn>6</mn><mo>/</mo><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><msup><mi>v</mi><mn>2</mn></msup><mo>/</mo><mn>2048</mn></mrow></math> is least. Its derivative is zero at <math><mrow><mi>v</mi><mo>≈</mo><mn>10.5</mn></mrow></math>. There each metre of height buys 9.2 metres forward. At 8 it buys only 8.</p>
+<p>So there are two best speeds, about 2.5 metres a second apart. They are different maxima of different functions. Pilots call them minimum sink and best glide.</p>
+<p>One step is left. This wing cannot fly below 6 or above 15. That is the constraint, and the ends of the range are candidates too. At 6 a metre of height buys 5.4 metres forward. At 15 it buys 7.3. Both are worse than 9.2, so the answer stands. Sometimes an end wins.</p>
+<p>The catalog for Calculus I calls this applied optimization. It is five moves: the variable, the constraint, the function, the derivative set to zero, the ends checked. Day 10 gave you the fourth. The other four are judgment.</p>
+<p>The second unassisted sitting follows this day. Tools closed. One optimization problem and one related-rates problem, each given in words. You set each one up, solve it, and check the ends. Setup is examined unaided because it is the judgment this course is for.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Pick one thing you want the most of and ask: the most of what, exactly, and against what constraint?</strong></p>
+<p>Answer in a line or a page. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Pick one thing you want the most of and ask: the most of what, exactly, and against what constraint?"></div>
+
+<p>That&rsquo;s it. <strong>Day 14 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> <a href="https://www.gutenberg.org/ebooks/33283"><em>Calculus Made Easy</em></a>, chapter 11, &ldquo;Maxima and Minima,&rdquo; again and slowly. Start at &ldquo;Further Examples,&rdquo; where one curve has both a maximum and a minimum. Then work the exercises at the end of the chapter with the book closed. That is the sitting, rehearsed.</p>
+<p><strong>Watch the other half.</strong> Go to the <a href="https://www.flytorrey.com/">Torrey Pines Gliderport</a> on an afternoon when the wind comes from the west. Follow one wing for ten minutes. Watch where it flies slowly and where it speeds up. Slow is for staying in the rising air. Faster is for going somewhere.</p>
+<p><strong>Ask someone.</strong> Ask a pilot: <em>&ldquo;What is best glide, and how do you feel it?&rdquo;</em> Listen for the wind in the ears and the pull in the hands. Few of them will give you a number.</p>
+<nav class="lesson-week" aria-label="This week" data-week="14" data-weeks="15" data-semester="1" data-weekday="Tuesday" data-prev-href="/courses/HUM-101/day-14.html" data-prev="Monday · HUM 101" data-next-href="/courses/PHYS-110/day-14.html" data-next="Wednesday · PHYS 110" data-mode="Mode 0" data-mode-note="Hands only. No AI tools today: the work comes from your own head and hands."><p class="lesson-week-label">Semester 1 · Week 14</p><ol><li><a href="/courses/HUM-101/day-14.html" title="Monday · HUM 101 — What the Music Does to the City"><span class="lesson-week-day">Mon</span><span class="lesson-week-code">HUM 101</span></a></li><li><a class="is-current" aria-current="page" href="/courses/MATH-110/day-14.html" title="Tuesday · MATH 110 — The Glide"><span class="lesson-week-day">Tue</span><span class="lesson-week-code">MATH 110</span></a></li><li><a href="/courses/PHYS-110/day-14.html" title="Wednesday · PHYS 110 — Predicted and Observed"><span class="lesson-week-day">Wed</span><span class="lesson-week-code">PHYS 110</span></a></li><li><a href="/courses/CS-110/day-14.html" title="Thursday · CS 110 — Tools Closed, Again"><span class="lesson-week-day">Thu</span><span class="lesson-week-code">CS 110</span></a></li><li><a href="/courses/WKSP-101/day-14.html" title="Friday · WKSP 101 — Say It in Two Minutes"><span class="lesson-week-day">Fri</span><span class="lesson-week-code">WKSP 101</span></a></li></ol></nav><aside class="lesson-journey">
+<p class="lesson-journey-meta">Week 14 of 15 in MATH 110</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/PHYS-110/day-14.html"><span class="lesson-tomorrow-eyebrow">Next · Wednesday</span><strong>Predicted and Observed</strong><span class="lesson-tomorrow-sub">PHYS 110 · How Things Move</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">MATH 110 comes back next week: <a href="/courses/MATH-110/day-15.html">The Motion Study</a>. One course a day; this page opens the week's work in MATH 110. <a href="index.html">The course</a> · <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

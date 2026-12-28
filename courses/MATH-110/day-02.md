@@ -40,7 +40,7 @@ For the rest of today, carry this one:
 
 **Watch anything move and ask: how close would two photographs have to be before I could call it “now”?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 

@@ -16,6 +16,20 @@
   <url><loc>https://learn.sandiegotech.org/courses/CAP-402/public-artifact.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/CS-110/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-01.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-02.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-03.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-04.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-05.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-06.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-07.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-08.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-09.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-10.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-11.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-12.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-13.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-14.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/CS-110/day-15.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/CS-120/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/CS-210/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/CS-220/</loc></url>
@@ -29,6 +43,20 @@
   <url><loc>https://learn.sandiegotech.org/courses/FLD-301/public-artifact.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/HUM-101/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-01.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-02.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-03.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-04.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-05.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-06.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-07.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-08.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-09.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-10.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-11.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-12.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-13.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-14.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/HUM-101/day-15.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/HUM-102/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/HUM-201/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/HUM-202/</loc></url>
@@ -38,11 +66,39 @@
   <url><loc>https://learn.sandiegotech.org/courses/HUM-402/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/MATH-110/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-01.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-02.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-03.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-04.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-05.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-06.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-07.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-08.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-09.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-10.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-11.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-12.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-13.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-14.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/MATH-110/day-15.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/MATH-120/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/MATH-210/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/MATH-220/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-01.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-02.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-03.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-04.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-05.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-06.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-07.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-08.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-09.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-10.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-11.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-12.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-13.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-14.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/PHYS-110/day-15.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/PHYS-120/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/RHET-110/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/RHET-210/</loc></url>
@@ -52,6 +108,20 @@
   <url><loc>https://learn.sandiegotech.org/courses/SIG-401/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-01.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-02.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-03.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-04.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-05.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-06.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-07.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-08.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-09.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-10.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-11.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-12.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-13.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-14.html</loc></url>
+  <url><loc>https://learn.sandiegotech.org/courses/WKSP-101/day-15.html</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/WKSP-102/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/WKSP-201/</loc></url>
   <url><loc>https://learn.sandiegotech.org/courses/WKSP-202/</loc></url>

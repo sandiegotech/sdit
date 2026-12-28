@@ -19,9 +19,10 @@ import test_publishing
 import test_degree_path
 import test_fundamentals
 import test_profile
+import test_mathml
 
 passed = failed = 0
-for module in (test_frontmatter, test_catalog, test_validate, test_arcs, test_publishing, test_degree_path, test_fundamentals, test_profile):
+for module in (test_frontmatter, test_catalog, test_validate, test_arcs, test_publishing, test_degree_path, test_fundamentals, test_profile, test_mathml):
     for name in sorted(dir(module)):
         if not name.startswith("test_"):
             continue

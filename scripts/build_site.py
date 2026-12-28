@@ -48,7 +48,11 @@ def md_to_html(md_text: str) -> str:
         "fenced_code",
         "codehilite",
         "smarty",
-    ])
+    ], extension_configs={
+        # Plain code blocks whether or not Pygments happens to be installed
+        # (pytest pulls it in on CI), so the build is the same everywhere.
+        "codehilite": {"use_pygments": False},
+    })
 
 
 ANSWER_MARKER = "<!-- sdit:answer -->"
@@ -156,7 +160,18 @@ def render_markdown_tree(src: Path, dest: Path) -> list[tuple[str, Path]]:
             continue
         md = path.read_text(encoding="utf-8")
         body, meta = strip_front_matter(md)
+        # Day pages may carry math ($...$, $$...$$); it becomes MathML here,
+        # so the page needs no script to show an equation (scripts/mathml.py).
+        math_found: dict[str, str] = {}
+        if re.fullmatch(r"day-\d+\.md", path.name):
+            import mathml
+            try:
+                body, math_found = mathml.render(body)
+            except mathml.MathError as e:
+                raise SystemExit(f"{path.relative_to(ROOT)}: {e}")
         html = md_to_html(body)
+        if math_found:
+            html = mathml.restore(html, math_found)
         # Prefer title from front matter
         title = meta.get("title") if isinstance(meta, dict) else None
         if not title:
@@ -202,7 +217,9 @@ def render_markdown_tree(src: Path, dest: Path) -> list[tuple[str, Path]]:
         if day_match:
             course_dir, day_num = day_match.group(1), int(day_match.group(2))
             canonical = f"/courses/{course_dir}/day-{day_num:02d}"
-            html += lesson_footer_html(course_dir, day_num, meta if isinstance(meta, dict) else {})
+            day_meta = meta if isinstance(meta, dict) else {}
+            html += lesson_week_html(course_dir, day_num, day_meta)
+            html += lesson_footer_html(course_dir, day_num, day_meta)
 
         # Prepare template and asset path
         page = tmpl_page(title, html)
@@ -239,39 +256,120 @@ def _step_card(eyebrow: str, step) -> str:
                      step.href if step.published else None,
                      "Continue →" if step.published else "Opens at the end of the semester")
     c = step.course or {}
-    sub = f"{step.label} · {c.get('code', '')} · {c.get('display') or c.get('name', '')}".strip(" ·")
+    sub = f"{c.get('code', '')} · {c.get('display') or c.get('name', '')}".strip(" ·")
     if step.published:
         return _card(eyebrow, step.title, sub, step.href, "Continue the practice →")
     when = f"Publishes {publishing.long_date(step.publishes)}" if step.publishes else "Being written"
     return _card(eyebrow, step.title, sub, None, when)
 
 
+WEEKDAYS = {"Mon": "Monday", "Tue": "Tuesday", "Wed": "Wednesday", "Thu": "Thursday",
+            "Fri": "Friday", "Sat": "Saturday", "Sun": "Sunday"}
+MODES = {
+    "mode-0": ("Mode 0", "Hands only. No AI tools today: the work comes from your own head and hands."),
+    "mode-1": ("Mode 1", "AI may question, explain or critique. It may not write the work you hand in."),
+    "mode-2": ("Mode 2", "Tools open. Say what you used, check what it made, and be ready to explain every line."),
+}
+
+
+def _step_name(step) -> str:
+    """'Tuesday · MATH 110', or the step's own title for Begin and the gates."""
+    if step.kind != "day":
+        return step.title
+    c = step.course or {}
+    return f"{WEEKDAYS.get(step.label, step.label)} · {c.get('code', '')}".strip(" ·")
+
+
+def _path_neighbours(course_dir: str, n: int):
+    """The live steps just before and after this day, in walking order."""
+    import degree_path
+    seq = degree_path.sequence()
+    at = next((i for i, s in enumerate(seq) if s.kind == "day" and s.key == (course_dir, n)), None)
+    if at is None:
+        return None, None
+
+    def live(s):
+        return s.published and not s.studio
+
+    prev = next((s for s in reversed(seq[:at]) if live(s)), None)
+    nxt = next((s for s in seq[at + 1:] if live(s)), None)
+    return prev, nxt
+
+
+def lesson_week_html(course_dir: str, n: int, meta: dict) -> str:
+    """Where this page sits: the week's days in order, one course a day. A course
+    has one page a week, so its 'Day n' is week n of the semester; this block says
+    so in the reader's terms (Week 1 · Monday) and lists the other four days."""
+    import html as _html
+    import degree_path
+
+    here = degree_path.day_step(course_dir, n)
+    if not here:
+        return ""
+    week = [s for s in degree_path.sequence()
+            if s.kind == "day" and s.semester == here.semester and s.week == here.week
+            and (not s.studio or s.key == here.key)]
+    items = []
+    for s in week:
+        c = s.course or {}
+        inner = (f'<span class="lesson-week-day">{_html.escape(s.label)}</span>'
+                 f'<span class="lesson-week-code">{_html.escape(c.get("code", ""))}</span>')
+        name = _html.escape(f"{_step_name(s)} — {s.title}")
+        if s.key == here.key:
+            items.append(f'<li><a class="is-current" aria-current="page" href="{_html.escape(s.href)}" title="{name}">{inner}</a></li>')
+        elif s.published:
+            items.append(f'<li><a href="{_html.escape(s.href)}" title="{name}">{inner}</a></li>')
+        else:
+            items.append(f'<li><span class="is-locked" title="{name}">{inner}</span></li>')
+    prev, nxt = _path_neighbours(course_dir, n)
+    attrs = {
+        "data-week": here.week,
+        "data-weeks": course_planned_days(course_dir),
+        "data-semester": here.semester,
+        "data-weekday": WEEKDAYS.get(here.label, here.label),
+    }
+    if prev:
+        attrs["data-prev-href"], attrs["data-prev"] = prev.href, _step_name(prev)
+    if nxt:
+        attrs["data-next-href"], attrs["data-next"] = nxt.href, _step_name(nxt)
+    mode = MODES.get(str((meta or {}).get("ai_mode", "")).strip())
+    if mode:
+        attrs["data-mode"], attrs["data-mode-note"] = mode
+    attr = "".join(f' {k}="{_html.escape(str(v))}"' for k, v in attrs.items())
+    return (f'\n<nav class="lesson-week" aria-label="This week"{attr}>'
+            f'<p class="lesson-week-label">Semester {here.semester} · Week {here.week}</p>'
+            f'<ol>{"".join(items)}</ol></nav>')
+
+
 def lesson_footer_html(course_dir: str, n: int, meta: dict) -> str:
-    """The end-of-day chrome: where you are on the Path, and what comes next."""
+    """The end-of-day chrome: where you are on the Path, and the one thing that
+    comes next. The Path crosses courses in the weekly rhythm, so after Monday's
+    page the next step is Tuesday's course, not this course's next week."""
     import html as _html
     import degree_path
 
     here = degree_path.day_step(course_dir, n)
     planned = course_planned_days(course_dir)
-    where = f"Day {n} of {planned} in this course"
-    if here:
-        where += f" · Semester {here.semester}, Week {here.week}"
-    cards = []
+    code = ((here.course or {}).get("code") if here else "") or course_dir.replace("-", " ")
+    where = f"Week {n} of {planned} in {code}"
+    on_path = degree_path.next_on_path(course_dir, n)
+    if on_path:
+        day = WEEKDAYS.get(on_path.label) if on_path.kind == "day" else ""
+        card = _step_card("Next · " + day if day else "Next", on_path)
+    else:
+        card = _card("This course is complete", "Back to the course",
+                     "The made thing is what remains.", "index.html", "Course overview →")
+    later = ""
     if n < planned:
         nxt = degree_path.day_step(course_dir, n + 1)
-        if nxt:
-            cards.append(_step_card("Next in this course", nxt))
-    else:
-        cards.append(_card("This course is complete", "Back to the course",
-                           "The made thing is what remains.", "index.html", "Course overview →"))
-    on_path = degree_path.next_on_path(course_dir, n)
-    if on_path and on_path.key != (course_dir, n + 1):
-        cards.append(_step_card("Next on the Path", on_path))
+        if nxt and nxt.published:
+            later = (f'{_html.escape(code)} comes back next week: '
+                     f'<a href="{_html.escape(nxt.href)}">{_html.escape(nxt.title)}</a>. ')
     parts = ['<aside class="lesson-journey">',
              f'<p class="lesson-journey-meta">{_html.escape(where)}</p>',
-             '<div class="lesson-next">', *cards, '</div>',
-             '<p class="lesson-selfpace">The next day is there whenever you come back; the dates on the Path are the full-time pace. '
-             '<a href="/curriculum/day-by-day.html">The whole Path →</a></p>',
+             '<div class="lesson-next">', card, '</div>',
+             f'<p class="lesson-selfpace">{later}One course a day; this page opens the week\'s work in {_html.escape(code)}. '
+             '<a href="index.html">The course</a> · <a href="/curriculum/day-by-day.html">The whole Path →</a></p>',
              '</aside>']
     return "\n".join(parts)
 

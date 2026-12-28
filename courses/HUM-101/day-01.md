@@ -35,7 +35,7 @@ For the rest of today, carry this one:
 
 **What's the Siren in your life — and what would tying yourself to the mast look like?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -45,7 +45,7 @@ That's it. **Day 1 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** [The Odyssey, free on Project Gutenberg](https://www.gutenberg.org/ebooks/1727) — the Samuel Butler translation quoted above. Read Book One. It's short, and it starts in the middle of everything.
+**Read the real thing.** [Book 1 of the *Odyssey*, in the Lectio edition](https://books.sandiegotech.org/odyssey/book-1/). The lines quoted above are from [Samuel Butler's translation](https://www.gutenberg.org/ebooks/1727), also free. Read Book One. It's short, and it starts in the middle of everything.
 
 **Meet the film half of the pairing.** This course pairs the Odyssey with [*The Endless Summer*](https://en.wikipedia.org/wiki/The_Endless_Summer) (1966) — two perfect strangers circling the globe chasing something they can't quite name. Same story, warmer water.
 

@@ -1,0 +1,71 @@
+
+<!doctype html>
+<!-- Generated from day-14.md — edit the .md file, not this file -->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Ten minutes on the page. One tide gauge, three readings, one honest number. Mode 0: hands only.">
+  <!-- sdit:head -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#101C2C" />
+  <script>try{var d=document.documentElement;if(document.visibilityState==="visible"){d.classList.add("sdit-animate");setTimeout(function(){d.classList.add("sdit-settled")},1200)}}catch(e){}</script>
+  <title>Day 14 — Predicted and Observed — SDIT</title>
+  <link rel="stylesheet" href="../../assets/site.css?v=22676c6683" />
+  <script src="../../assets/js/site-paths.js?v=9dfed823ff" defer></script>
+  <script src="../../assets/js/includes.js?v=2783b50173" defer></script>
+  <meta name="sdit-lesson" content="/courses/PHYS-110/day-14" />
+</head>
+<body>
+  <div data-include="/partials/header.html?v=ebe3a7edb4"></div>
+  <main id="main">
+  <h1 id="day-14-predicted-and-observed">Day 14 — Predicted and Observed</h1>
+<p>Ten minutes on the page. One tide gauge, three readings, one honest number. Mode 0: hands only.</p>
+<hr />
+<h2 id="read">Read</h2>
+<p>A gauge on Scripps Pier in La Jolla measures the height of the sea every six minutes. NOAA publishes each reading beside the height it predicted in advance. These are three rows from Christmas Day, 2026.</p>
+<blockquote>
+<p>NOAA station 9410230, La Jolla, 25 December 2026. Heights in meters above the average of the lowest daily tides. Preliminary data.</p>
+<p>02:48, low tide: predicted 0.593, observed 0.885, scatter 0.044</p>
+<p>09:06, high tide: predicted 2.118, observed 2.385, scatter 0.045</p>
+<p>23:06, high tide: predicted 1.189, observed 1.431, scatter 0.094</p>
+</blockquote>
+<p>Read across one row. The prediction is a single clean number. The observation is a different number, and it comes with a third: how much the water moved while the gauge watched. That third number is today&rsquo;s subject.</p>
+<hr />
+<h2 id="one-idea">One idea</h2>
+<p>Every measured number has an uncertainty, and it comes from somewhere you can name.</p>
+<p>Start with the scatter. The gauge samples the surface once a second and averages. Waves pass, so the samples disagree, and the gauge reports how far they spread. At 09:06 the spread was 0.045 meters. The gauge still prints 2.385. The third decimal is finer than the sea was. An honest reading is 2.39, give or take 0.05.</p>
+<p>Now the gap. Observed minus predicted is 0.29, 0.27 and 0.24 meters. All three are high, and all three are well beyond the scatter. Scatter falls on both sides of a true value. This does not. It is an offset, and an offset has a cause. The prediction is built from the Moon and the Sun alone. It knows nothing of wind, air pressure or warm water, and for three days every reading stood 0.16 to 0.30 meters above it.</p>
+<p>So a difference between predicted and observed can be two things. If it is inside the scatter, the data cannot tell it from zero. If it is outside, something real is pushing, and you go and find it. The catalog lists this as measurement and uncertainty, the laboratory half of the course.</p>
+<p>Today is the replication lab. Do one of two things. Open the station&rsquo;s plot for the last two days and repeat the table above with your own rows. Or drop a ball from a measured 2 meters and time it ten times. The fall should take <math><mrow><msqrt><mrow><mn>2</mn><mi>h</mi><mo>/</mo><mi>g</mi></mrow></msqrt></mrow></math>, about 0.63 seconds. Your ten times will not agree. Write</p>
+<p><math display="block"><mrow><mi>t</mi><mo>=</mo><mtext>mean</mtext><mo>±</mo><mtext>spread</mtext></mrow></math></p>
+<p>with the spread as the typical distance of a reading from the mean. Then say whether 0.63 lies inside it. If not, look for the offset. A thumb on a stopwatch is late.</p>
+<p>Then audit your own analysis. Beside every measured number in the notebook, write how far off it could be and why: the tape, the blur of one frame, the time between frames, a guessed mass. Cut each result back to the digits that survive.</p>
+<p>The second unassisted sitting follows this day. Tools closed. A momentum problem, a torque and angular-momentum problem, and one measurement to read with its uncertainty.</p>
+<hr />
+<h2 id="carry-the-question">Carry the question</h2>
+<p>For the rest of today, carry this one:</p>
+<p><strong>Measure one thing ten times today and ask why the answers differ.</strong></p>
+<p>Answer in a line or a page. What you write is kept in your Notebook.</p>
+<div class="answer-slot" data-sdit-answer="answer" data-question="Measure one thing ten times today and ask why the answers differ."></div>
+
+<p>That&rsquo;s it. <strong>Day 14 is done.</strong></p>
+<hr />
+<h2 id="if-youre-still-curious">If you&rsquo;re still curious</h2>
+<p>Three doors. Open one, or none — they&rsquo;ll be here tomorrow too.</p>
+<p><strong>Read the real thing.</strong> Barry Taylor and Chris Kuyatt, <a href="https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-1-introduction"><em>Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results</em>, section 1, Introduction</a> (NIST Technical Note 1297, 1994 edition; public domain). Four short paragraphs. In 1977 the international committee on weights and measures asked for one agreed way to state uncertainty. Laboratories had been stating it in different ways.</p>
+<p><strong>Watch the other half.</strong> <a href="https://www.youtube.com/watch?v=cy8r7WSuT1I">3Blue1Brown, &ldquo;Why π is in the normal distribution (beyond integral tricks)&rdquo;</a>. Ten timings pile up around their mean in a shape like a bell. This film asks why a circle&rsquo;s number appears in the formula for that shape. It is a preview of the statistics course, and you can stop when it gets ahead of you.</p>
+<p><strong>Ask someone.</strong> Ask a surveyor, a nurse or a machinist: <em>&ldquo;How do you know when a measurement is good enough?&rdquo;</em> Listen for a number with a tolerance attached, and for what they do when a reading falls outside it. Then open <a href="https://tidesandcurrents.noaa.gov/waterlevels.html?id=9410230">the live plot for the La Jolla gauge</a> and ask yourself the same thing.</p>
+<nav class="lesson-week" aria-label="This week" data-week="14" data-weeks="15" data-semester="1" data-weekday="Wednesday" data-prev-href="/courses/MATH-110/day-14.html" data-prev="Tuesday · MATH 110" data-next-href="/courses/CS-110/day-14.html" data-next="Thursday · CS 110" data-mode="Mode 0" data-mode-note="Hands only. No AI tools today: the work comes from your own head and hands."><p class="lesson-week-label">Semester 1 · Week 14</p><ol><li><a href="/courses/HUM-101/day-14.html" title="Monday · HUM 101 — What the Music Does to the City"><span class="lesson-week-day">Mon</span><span class="lesson-week-code">HUM 101</span></a></li><li><a href="/courses/MATH-110/day-14.html" title="Tuesday · MATH 110 — The Glide"><span class="lesson-week-day">Tue</span><span class="lesson-week-code">MATH 110</span></a></li><li><a class="is-current" aria-current="page" href="/courses/PHYS-110/day-14.html" title="Wednesday · PHYS 110 — Predicted and Observed"><span class="lesson-week-day">Wed</span><span class="lesson-week-code">PHYS 110</span></a></li><li><a href="/courses/CS-110/day-14.html" title="Thursday · CS 110 — Tools Closed, Again"><span class="lesson-week-day">Thu</span><span class="lesson-week-code">CS 110</span></a></li><li><a href="/courses/WKSP-101/day-14.html" title="Friday · WKSP 101 — Say It in Two Minutes"><span class="lesson-week-day">Fri</span><span class="lesson-week-code">WKSP 101</span></a></li></ol></nav><aside class="lesson-journey">
+<p class="lesson-journey-meta">Week 14 of 15 in PHYS 110</p>
+<div class="lesson-next">
+<a class="lesson-tomorrow-card" href="/courses/CS-110/day-14.html"><span class="lesson-tomorrow-eyebrow">Next · Thursday</span><strong>Tools Closed, Again</strong><span class="lesson-tomorrow-sub">CS 110 · Speaking to Machines</span><span class="lesson-tomorrow-cta">Continue the practice →</span></a>
+</div>
+<p class="lesson-selfpace">PHYS 110 comes back next week: <a href="/courses/PHYS-110/day-15.html">The Maneuver</a>. One course a day; this page opens the week's work in PHYS 110. <a href="index.html">The course</a> · <a href="/curriculum/day-by-day.html">The whole Path →</a></p>
+</aside>
+  </main>
+  <div data-include="/partials/footer.html?v=83a97a821a"></div>
+</body>
+</html>

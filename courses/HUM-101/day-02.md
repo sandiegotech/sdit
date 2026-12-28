@@ -48,7 +48,7 @@ For the rest of today, carry this one:
 
 **When did needing credit for something cost you more than the thing was worth?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
@@ -60,7 +60,7 @@ That's it. **Day 2 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**Read the real thing.** Book 9 in full, in the Lectio edition on the Lectio app, or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/1727). The Lotus-eaters come first, and they are the same lesson from the other side: forgetting who you are is not the cure for needing everyone to know.
+**Read the real thing.** Book 9 in full, in the [Lectio edition of the *Odyssey*](https://books.sandiegotech.org/odyssey/book-9/), or free in [Samuel Butler's translation on Project Gutenberg](https://www.gutenberg.org/ebooks/1727). The Lotus-eaters come first, and they are the same lesson from the other side: forgetting who you are is not the cure for needing everyone to know.
 
 **Watch the other half.** [*The Endless Summer*](https://www.brucebrownfilms.com/) (1966), the film this course pairs with the *Odyssey*. Two surfers cross the world looking for a wave nobody has ridden, and the film's quietest moment is the one where they decide not to say where it is.
 

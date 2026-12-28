@@ -29,6 +29,8 @@
   "use strict";
 
   var SAVE_DELAY = 1200;
+  // A request sent as the page closes is only allowed a small body.
+  var KEEPALIVE_MAX = 12000;
 
   // ── Store ──────────────────────────────────────────────────────────────────
 
@@ -110,6 +112,7 @@
     if (isLocalhost()) {
       return fetch("/api/save", {
         method: "POST",
+        keepalive: value.length < KEEPALIVE_MAX,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ file: lesson, heading: heading, content: value }),
       }).then(function (r) { return r.json(); })
@@ -121,14 +124,33 @@
 
   // ── Small helpers ──────────────────────────────────────────────────────────
 
+  // A save waits for a pause in typing. If the page is left before the pause
+  // ends, the waiting save runs at once (flushPending, below), so the last
+  // words typed before tapping Next are not lost.
+  var _pending = [];
   function debounce(fn, delay) {
-    var t;
-    return function () {
-      var a = arguments;
+    var t = null;
+    function run() {
+      if (t === null) return;
       clearTimeout(t);
-      t = setTimeout(function () { fn.apply(null, a); }, delay);
-    };
+      t = null;
+      fn();
+    }
+    function queue() {
+      clearTimeout(t);
+      t = setTimeout(run, delay);
+    }
+    queue.flush = run;
+    _pending.push(queue);
+    return queue;
   }
+  function flushPending() {
+    _pending.forEach(function (q) { q.flush(); });
+  }
+  window.addEventListener("pagehide", flushPending);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden") flushPending();
+  });
 
   function longDate(iso) {
     var d = new Date(iso + "T12:00:00");
@@ -192,7 +214,11 @@
       save(lesson, heading, ta.value).then(function (state) { setStatus(status, state); },
                                            function () { setStatus(status, "error"); });
     }, SAVE_DELAY);
-    ta.addEventListener("input", function () { resize(); debounced(); });
+    ta.addEventListener("input", function () {
+      resize();
+      writeLocal(lesson, heading, ta.value);
+      debounced();
+    });
   }
 
   // ── The highlight (course pages) ───────────────────────────────────────────
@@ -261,7 +287,21 @@
     var course = (lesson.match(/^\/courses\/([^/]+)\//) || [])[1] || "";
     var record = { title: "", form: "essay", link: "", words: "", applied: "", date: "", level: "", files: [] };
 
-    slot.appendChild(el("p", "made-head", "The highlight of this course, for your Portfolio"));
+    // The form stays folded on the overview until it is asked for; the line
+    // that opens it names what is already there.
+    var entry = el("details", "made-entry");
+    var entryLabel = el("span", "made-entry-label", "Add yours to your Portfolio");
+    var summary = el("summary");
+    summary.appendChild(entryLabel);
+    entry.appendChild(summary);
+    slot.appendChild(entry);
+    slot = el("div", "made-body");
+    entry.appendChild(slot);
+    function nameEntry() {
+      var has = record.title || record.words || record.files.length;
+      entryLabel.textContent = has ? "In your Portfolio: " + (record.title || "untitled") : "Add yours to your Portfolio";
+    }
+
     slot.appendChild(el("p", "made-intro",
       "One piece that shows what the course taught you and where it went. Photos, a film, a deck, an essay, a recording: whatever the thing actually is. " +
       "Your Portfolio opens each course with it; everything else you wrote here sits behind it."));
@@ -402,7 +442,9 @@
       words.value = record.words; applied.value = record.applied; date.value = record.date; level.value = record.level;
       renderFiles();
       refreshUrls();
+      nameEntry();
     });
+    title.addEventListener("input", function () { record.title = title.value; nameEntry(); });
     [title, form, link, words, applied, date, level].forEach(function (x) {
       x.addEventListener("input", debounced);
       x.addEventListener("change", debounced);

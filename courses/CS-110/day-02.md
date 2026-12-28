@@ -30,7 +30,7 @@ A program exists before it runs. It is written by a person who has to see the wh
 
 That is the discipline this course grades, and the catalog name for it is programming fundamentals. Not typing. Seeing what the machine will do before it does it, line by line, and knowing what you meant well enough to notice when the result differs.
 
-Today you write your first program, and you do it the way 2026 does it: with the assistant open. Ask it for three lines of Python that print something about today's date. Run them. Then read every line and say to yourself what each one does, in words, before you trust it. If you cannot say it, you do not have a program yet; you have a result.
+Today you write your first program, and you do it the way 2026 does it: with the assistant open. Ask it for three lines of Python that print something about today's date. Run them in your browser: the [Pyodide console](https://pyodide.org/en/stable/console.html) runs Python on the page, with nothing to install. Paste the lines in and press Enter. Then read every line and say to yourself what each one does, in words, before you trust it. If you cannot say it, you do not have a program yet; you have a result.
 
 Then open a plain text file, name it the verification log, and write entry one: what you asked for, what came back, and whether it was what you meant. That log is where this course lives. By Day 15 it is the record of a person learning to direct a machine and check it, which is the only kind of programming left.
 
@@ -42,7 +42,7 @@ For the rest of today, carry this one:
 
 **What is the smallest useful thing you could tell a machine to do for you every day?**
 
-Answer in a line or a page, or not at all. What you write is kept in your Notebook.
+Answer in a line or a page. What you write is kept in your Notebook.
 
 <!-- sdit:answer -->
 
