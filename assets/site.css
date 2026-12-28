@@ -130,55 +130,56 @@ main:not(.home-main) {
 }
 
 /* ─── Lesson page ────────────────────────────────────────────────────────────── */
-.lesson-page main { padding-top: 1.75rem; }
-.lesson-shell { display: grid; grid-template-columns: minmax(0,1fr) 290px; gap: 1.1rem; align-items: start; }
-.lesson-content, .lesson-sidebar { display: grid; gap: 0.9rem; }
-.lesson-content { display: grid; gap: 0.85rem; }
-.lesson-sidebar { position: sticky; top: 5rem; }
-.day-rail {
-  padding: 1rem 1.1rem; border: 1px solid var(--border);
-  border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow);
-}
+.lesson-page main { max-width: 960px; padding-top: 3rem; }
+.lesson-content { display: block; }
+
+/* The head: where you are, the title, the days of the course */
+.lesson-head { margin-bottom: 2.5rem; }
 .lesson-topbar {
   display: flex; align-items: center; justify-content: space-between;
-  flex-wrap: wrap; gap: 0.5rem;
-  padding-bottom: 0.85rem; margin-bottom: 0.2rem;
-  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap; gap: 0.5rem 1.5rem;
+  margin-bottom: 0.9rem;
 }
-.lesson-pos {
-  font-size: 0.82rem; font-weight: 700; color: var(--muted);
-  letter-spacing: 0.02em;
-}
-.lesson-nav { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.lesson-topbar .course-eyebrow { margin: 0; }
+a.course-code-badge { text-decoration: none; }
+a.course-code-badge:hover { border-color: var(--marine); }
+.lesson-nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
 .lesson-nav a {
-  display: inline-flex; align-items: center;
-  padding: 0.35rem 0.65rem;
-  border: 1px solid var(--border); border-radius: var(--r-sm);
-  background: var(--surface); color: var(--ink-soft); text-decoration: none;
-  font-size: 0.82rem; font-weight: 700;
-  transition: background 110ms, border-color 110ms, color 110ms;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none;
+  padding: 0.2rem 0; border-bottom: 1px solid transparent;
 }
-.lesson-nav a:hover { background: var(--accent-soft); border-color: var(--hairline); color: var(--accent); }
-.day-rail-grid { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-.day-rail-grid .is-locked {
+.lesson-nav a:hover { color: var(--marine); border-bottom-color: var(--marine); }
+.lesson-head h1 {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.2rem, 5.5vw, 3.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  margin: 0 0 0.9rem;
+  max-width: 22ch;
+}
+.lesson-lede {
+  font-size: 1rem; line-height: 1.6; color: var(--muted);
+  margin: 0; max-width: 60ch;
+}
+.lesson-days {
+  display: flex; flex-wrap: wrap; gap: 0.15rem;
+  margin-top: 2rem; min-height: 2.2rem;
+}
+.lesson-days a,
+.lesson-days span {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 2.1rem; height: 2.1rem;
-  border: 1px dashed var(--border); border-radius: var(--r-sm);
-  background: transparent; color: var(--muted); opacity: 0.4;
-  font-size: 0.82rem; font-weight: 700;
+  min-width: 2.2rem; height: 2.2rem; padding: 0 0.3rem;
+  font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem;
+  color: var(--muted); text-decoration: none;
+  border-bottom: 2px solid var(--hairline);
 }
-.day-rail-grid a {
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 2.1rem; height: 2.1rem;
-  border: 1px solid var(--border); border-radius: var(--r-sm);
-  background: var(--surface); color: var(--muted); text-decoration: none;
-  font-size: 0.82rem; font-weight: 700;
-  transition: background 110ms, border-color 110ms, color 110ms;
-}
-.day-rail-grid a:hover { background: var(--accent-soft); border-color: var(--hairline); color: var(--accent); }
-.day-rail-grid a.is-current { background: var(--accent); border-color: var(--accent); color: #fff; }
-.day-rail-label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); margin: 0 0 0.5rem; }
-.lesson-content h1 { font-size: clamp(1.7rem, 3.5vw, 2.6rem); margin: 0 0 0.2rem; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; }
+.lesson-days a:hover { color: var(--marine); border-bottom-color: var(--marine); background: var(--accent-soft); }
+.lesson-days a.is-current { color: var(--ink); font-weight: 500; border-bottom-color: var(--gold); }
+.lesson-days .is-locked { color: var(--border-strong); border-bottom-style: dotted; }
+.lesson-days a:focus-visible, .lesson-nav a:focus-visible { outline: 2px solid var(--marine); outline-offset: 2px; }
 
 /* ─── Lesson sections ───────────────── */
 .lesson-section {
@@ -227,24 +228,79 @@ main:not(.home-main) {
 .lesson-section.is-notes ul { color: var(--muted); font-size: 0.9rem; }
 .lesson-section.is-flow, .lesson-section.is-practice { gap: 0.65rem; }
 
-/* Simple "ten minutes a day" lessons: clean prose, not academic cards.
-   Named sections (focus/quote/flow/practice/challenge) keep their treatment. */
+/* The day's parts: a rule, the label on the left, the matter on the right,
+   as on the course overview. Named sections (focus/quote/flow/practice/
+   challenge) keep their own treatment. */
 .lesson-section.is-default {
-  padding: 0; border: 0; border-radius: 0;
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 0 2.5rem;
+  padding: 2.5rem 0;
+  border: 0; border-top: 1px solid var(--hairline); border-radius: 0;
   background: transparent; box-shadow: none;
-  gap: 0.7rem;
 }
 .lesson-section.is-default > h2 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.68rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: 0.14em; line-height: 1.6;
+  color: var(--gold);
+  border-bottom: 0; padding: 0.4rem 0 0; margin: 0;
+}
+.lesson-section-body { max-width: 40rem; min-width: 0; }
+.lesson-section-body > :last-child { margin-bottom: 0; }
+.lesson-section-body p,
+.lesson-section-body li { font-size: 1.05rem; line-height: 1.75; color: var(--ink-soft); }
+.lesson-section-body p { margin: 0 0 1.1rem; }
+.lesson-section-body a { color: var(--marine); text-underline-offset: 0.18em; }
+.lesson-section-body strong { color: var(--ink); }
+.lesson-section-body blockquote {
+  margin: 1.5rem 0; padding: 0 0 0 1.25rem;
+  border-left: 2px solid var(--gold);
   font-family: 'EB Garamond', Georgia, serif;
-  font-size: 1.5rem; font-weight: 400;
-  text-transform: none; letter-spacing: 0;
+  font-size: 1.3rem; line-height: 1.5; color: var(--ink);
+}
+.lesson-section-body blockquote p { font-size: inherit; line-height: inherit; color: inherit; }
+
+/* Code: a ruled block that scrolls sideways before the page does */
+.lesson-section-body pre {
+  margin: 1.5rem 0;
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  background: var(--surface-soft);
+  border: 1px solid var(--hairline);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
   color: var(--ink);
-  border-bottom: 0; padding-bottom: 0; margin: 0.7rem 0 0;
 }
-.lesson-content hr {
-  border: 0; height: 1px; background: var(--hairline);
-  margin: 0.4rem 0; opacity: 0.55;
+.lesson-section-body code { font-family: 'IBM Plex Mono', monospace; font-size: 0.9em; }
+.lesson-section-body pre code { font-size: inherit; }
+.lesson-section-body :not(pre) > code { background: var(--surface-soft); padding: 0.08em 0.3em; }
+.lesson-section.is-question .lesson-section-body pre,
+.lesson-section.is-question .lesson-section-body :not(pre) > code { background: var(--surface); }
+
+/* The first part opens the day: its first paragraph is the lead. */
+.lesson-head + .lesson-section.is-default .lesson-section-body > p:first-child {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: clamp(1.3rem, 2.4vw, 1.55rem);
+  line-height: 1.45;
+  color: var(--ink);
 }
+
+/* The question to carry: the statement of the day */
+.lesson-section.is-question {
+  background: var(--surface-soft);
+  border-top-color: transparent;
+  margin: 0 -2rem; padding-left: 2rem; padding-right: 2rem;
+}
+.lesson-section.is-question + .lesson-section { border-top-color: transparent; }
+.lesson-section-body .lesson-question {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: clamp(1.35rem, 2.6vw, 1.7rem);
+  line-height: 1.4;
+  color: var(--ink);
+}
+.lesson-section-body .lesson-question strong { font-weight: 400; }
 
 /* Flow steps */
 .flow-step {
@@ -276,8 +332,9 @@ main:not(.home-main) {
 /* YouTube embeds */
 .lesson-embed {
   position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;
-  border-radius: var(--r-lg); background: #0a0f1c;
+  background: #0a0f1c;
   border: 1px solid var(--border);
+  margin: 1.5rem 0;
 }
 .lesson-embed iframe {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -360,13 +417,12 @@ main:not(.home-main) {
 
 /* ─── Responsive ────────────────────────────────────────────────────────────── */
 @media (max-width: 1024px) {
-  .hero.hero-split, .split-callout, .lesson-shell,
+  .hero.hero-split, .split-callout,
   .lesson-spotlight, .lesson-workbench { grid-template-columns: 1fr; }
-  .lesson-sidebar { position: static; }
 }@media (max-width: 760px) {
 
   .hero-copy, .hero-panel, .hero > :only-child,
-  .section-panel, .lesson-content { padding: 1.25rem; }
+  .section-panel { padding: 1.25rem; }
   .hero h1, .hero h2 { font-size: clamp(1.75rem, 8vw, 2.5rem); max-width: none; }
   .btn, .btn.secondary, .btn.ghost { width: 100%; }
 }
@@ -786,64 +842,87 @@ a.course-day:focus-visible { outline: 2px solid var(--marine); outline-offset: -
    tomorrow. Generated by scripts/build_site.py. */
 
 .lesson-journey {
-  margin: 3rem auto 1rem;
-  max-width: 720px;
-  padding: 1.5rem 0 0;
-  border-top: 1px solid var(--border);
+  margin: 0;
+  padding: 2.5rem 0 0;
+  border-top: 1px solid var(--hairline);
 }
+.lesson-page .lesson-journey {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  gap: 0 2.5rem;
+}
+.lesson-page .lesson-journey > * { grid-column: 2; max-width: 40rem; }
+.lesson-page .lesson-journey > .lesson-journey-meta { grid-column: 1; grid-row: 1 / span 3; }
 .lesson-journey-meta {
-  font-size: 0.85rem;
-  letter-spacing: 0.02em;
-  color: var(--muted);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.6;
+  color: var(--gold);
   margin: 0 0 1rem;
+  padding-top: 0.4rem;
 }
 .lesson-tomorrow-card {
   display: block;
-  padding: 1.25rem 1.5rem;
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: 0;
-  background: var(--accent-soft);
+  padding: 0 0.25rem 1rem;
   text-decoration: none;
   color: inherit;
-  transition: border-color 150ms;
 }
-.lesson-tomorrow-card:hover {
-  border-color: var(--accent);
-  text-decoration: none;
+.lesson-next { border-bottom: 1px solid var(--hairline); }
+@media (max-width: 719px) {
+  .lesson-next > .lesson-tomorrow-card + .lesson-tomorrow-card { border-top: 1px solid var(--hairline); padding-top: 1rem; }
 }
+a.lesson-tomorrow-card:hover { background: var(--gold-soft); text-decoration: none; }
+a.lesson-tomorrow-card:hover strong { color: var(--marine); }
 .lesson-tomorrow-eyebrow {
   display: block;
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent);
-  margin-bottom: 0.35rem;
+  color: var(--muted);
+  margin-bottom: 0.3rem;
 }
 .lesson-tomorrow-card strong {
   display: block;
-  font-size: 1.15rem;
-  line-height: 1.4;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--ink);
 }
 .lesson-tomorrow-sub {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--muted);
-  margin-top: 0.25rem;
+  margin-top: 0.2rem;
 }
 .lesson-tomorrow-cta {
   display: inline-block;
-  margin-top: 0.75rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--accent);
+  margin-top: 0.5rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--marine);
 }
 .lesson-selfpace {
-  margin: 0.85rem 0 0;
-  font-size: 0.8rem;
-  font-style: italic;
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
   color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .lesson-page main { padding-top: 2rem; }
+  .lesson-head { margin-bottom: 2rem; }
+  .lesson-days { margin-top: 1.5rem; flex-wrap: nowrap; }
+  .lesson-days a, .lesson-days span { min-width: 0; flex: 1 1 0; padding: 0; font-size: 0.7rem; }
+  .lesson-section.is-default { grid-template-columns: 1fr; padding: 2rem 0; }
+  .lesson-section.is-default > h2 { padding-top: 0; margin-bottom: 1rem; }
+  .lesson-section.is-question { margin: 0 -1.5rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+  .lesson-page .lesson-journey { grid-template-columns: 1fr; padding-top: 2rem; }
+  .lesson-page .lesson-journey > *, .lesson-page .lesson-journey > .lesson-journey-meta { grid-column: 1; grid-row: auto; }
 }
 
 /* ── Day media (full-width lesson figures with captions) ────────────────── */
