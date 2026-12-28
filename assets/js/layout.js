@@ -447,6 +447,25 @@
     var meta = h1.nextElementSibling;
     if (meta && meta.tagName === "P") meta.classList.add("course-meta");
 
+    // The course's emblem sits beside the title on the overview (the same
+    // drawing the catalog and the Portfolio use). Other course pages have none.
+    if (main.querySelector("h2#overview")) {
+      var head = createElement("div", "course-head");
+      var headText = createElement("div", "course-head-text");
+      main.insertBefore(head, eyebrow);
+      headText.appendChild(eyebrow);
+      headText.appendChild(h1);
+      if (meta && meta.classList.contains("course-meta")) headText.appendChild(meta);
+      head.appendChild(headText);
+      var emblem = createElement("img", "course-head-emblem");
+      emblem.setAttribute("alt", "");
+      emblem.setAttribute("width", "400");
+      emblem.setAttribute("height", "300");
+      emblem.onerror = function () { emblem.remove(); head.classList.add("no-emblem"); };
+      emblem.setAttribute("src", "/assets/emblems/" + code + ".svg");
+      head.appendChild(emblem);
+    }
+
     // Group the page by its H2s. Each group is a ruled section: the heading
     // is the label on the left, everything under it is the body on the right.
     // A trailing rule and the line after it are the page's closing note.
@@ -455,7 +474,7 @@
     var current = null;
     var closing = null;
     Array.from(main.children).forEach(function (child) {
-      if (child === eyebrow || child === h1 || child === meta) return;
+      if (child === eyebrow || child === h1 || child === meta || child.classList.contains("course-head")) return;
       if (child.tagName === "HR") {
         closing = createElement("div", "course-closing");
         main.insertBefore(closing, child);
@@ -563,11 +582,11 @@
         intro.appendChild(dl);
       }
       if (firstDay) {
-        var begin = createElement("a", "btn course-begin", "Begin Day " + firstDay.n + " →");
+        var begin = createElement("a", "lbtn lbtn--ink course-begin", "Begin Day " + firstDay.n + " →");
         begin.setAttribute("href", firstDay.href);
         intro.appendChild(begin);
       }
-      var afterTitle = meta && meta.classList.contains("course-meta") ? meta : h1;
+      var afterTitle = main.querySelector(".course-head") || (meta && meta.classList.contains("course-meta") ? meta : h1);
       afterTitle.parentNode.insertBefore(intro, afterTitle.nextSibling);
     }
 

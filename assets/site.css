@@ -412,11 +412,28 @@ body.course-page main {
 /* Course title */
 body.course-page h1 {
   font-family: 'EB Garamond', Georgia, serif;
-  font-weight: 400;
-  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 500;
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
   line-height: 1.05;
   letter-spacing: -0.015em;
   margin: 0 0 0.9rem;
+}
+
+/* Title beside the course's emblem */
+.course-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17rem;
+  gap: 2.5rem;
+  align-items: end;
+  margin-bottom: 2.25rem;
+}
+.course-head.no-emblem { grid-template-columns: 1fr; }
+.course-head .course-meta { margin-bottom: 0; }
+.course-head-emblem {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border: 1px solid var(--hairline);
 }
 
 /* The facts line under the title */
@@ -461,7 +478,7 @@ body.course-page h1 {
 }
 /* A prerequisite that is a sentence, not a number, sets smaller. */
 .course-fact dd:not(:empty) { overflow-wrap: anywhere; }
-.course-begin { white-space: nowrap; }
+.course-begin { white-space: nowrap; text-align: center; }
 
 /* Sections: a rule, the label on the left, the matter on the right */
 .course-section {
@@ -698,6 +715,8 @@ a.course-day:focus-visible { outline: 2px solid var(--marine); outline-offset: -
 @media (max-width: 760px) {
   body.course-page main { padding-top: 2rem; }
   .course-meta { margin-bottom: 1.75rem; }
+  .course-head { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 1.75rem; }
+  .course-head-emblem { order: -1; }
   .course-intro { margin-bottom: 2.25rem; }
   .course-facts { gap: 1rem 2rem; }
   .course-fact dd { font-size: 1.7rem; }
