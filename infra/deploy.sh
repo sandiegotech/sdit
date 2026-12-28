@@ -106,6 +106,20 @@ while read -r _sha _bytes key; do
 done < media-manifest.txt
 if [ "$MISSING" = 1 ]; then echo "Run ./infra/upload-media.sh, then redeploy." >&2; exit 1; fi
 
+# Every image, stylesheet and script a page asks for must be a file this sync
+# is about to upload: present in the tree, not in a folder excluded below, and
+# not held back by the release gate. Stops the deploy (set -e) and names each
+# bad reference. --skip mirrors the folder excludes of the sync below; media/
+# exists only in the bucket and is covered by the manifest check above.
+echo "→ Checking image, stylesheet and script references"
+HELD_BACK=$(mktemp)
+(cd "$SITE_ROOT" && python3 scripts/publishing.py --unreleased-paths) > "$HELD_BACK"
+python3 ./check_assets.py --root "$SITE_ROOT" \
+  --skip account infra scripts dist knowledge my-work \
+  --elsewhere media \
+  --held-back "$HELD_BACK"
+rm -f "$HELD_BACK"
+
 echo "→ Syncing site to s3://$BUCKET"
 # --delete keeps the bucket an exact mirror of the repo, so a file removed here
 # disappears from the site. Everything excluded below is source, not site:
