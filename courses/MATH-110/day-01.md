@@ -19,7 +19,7 @@ Ten minutes. One skate ramp, one trick, one question. No equations today. Mode 0
     <source src="/media/week-01/math-110-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/math-110.vtt" />
   </video>
-  <figcaption><strong>How steep is it here?</strong> A skateboard on a ramp, and one edge seen at three scales. Zoom in far enough and the curve is nearly straight. 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+  <figcaption><strong>How steep is it here?</strong> A skateboard on a ramp, and one edge seen at three scales. Zoom in far enough and the curve is nearly straight. 44 seconds, with English captions.</figcaption>
 </figure>
 
 ---

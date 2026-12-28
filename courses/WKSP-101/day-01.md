@@ -19,7 +19,7 @@ Ten minutes — and for once, only two of them are reading. This is the Workshop
     <source src="/media/week-01/wksp-101-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/wksp-101.vtt" />
   </video>
-  <figcaption><strong>Just ten minutes.</strong> One sheet of paper and one test: clear the table. The first flight dives. The log records what the second one took. 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+  <figcaption><strong>Just ten minutes.</strong> One sheet of paper and one test: clear the table. The first flight dives. The log records what the second one took. 44 seconds, with English captions.</figcaption>
 </figure>
 
 Every other course this semester moves through your eyes and ears. This one moves through your hands — and it rests on one claim the whole institution is built on: **understanding is only completed in the making.** You don't fully know a thing until you've built it, and it has pushed back, and you've changed your plan.
