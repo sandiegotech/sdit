@@ -990,6 +990,10 @@ math[display="block"] { margin-block: 1.25rem; }
   border-radius: var(--r-lg);
   border: 1px solid var(--border);
 }
+.day-figure video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  background: var(--marine, #101C2C);
+}
 .day-figure figcaption {
   margin-top: 0.65rem;
   font-size: 0.85rem;

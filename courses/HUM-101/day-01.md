@@ -12,6 +12,16 @@ ai_mode: mode-0
 
 Ten minutes. One painted cup, eight lines of poetry, one question. Mode 0: hands only.
 
+## This week
+
+<figure class="day-figure day-video">
+  <video controls preload="metadata" playsinline poster="/assets/video/week-01/hum-101.jpg" aria-label="HUM 101, Week 1: The Oldest Story Is About You. A 44-second introduction.">
+    <source src="/assets/video/week-01/hum-101.mp4" type="video/mp4" />
+    <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/hum-101.vtt" />
+  </video>
+  <figcaption><strong>HUM 101, Week 1, in 44 seconds.</strong> Narrated, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+</figure>
+
 ## Look
 
 <figure class="day-figure">

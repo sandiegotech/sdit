@@ -12,6 +12,16 @@ ai_mode: mode-0
 
 Ten minutes. One woodblock print, one physicist with a flower, one question. Mode 0: hands only.
 
+## This week
+
+<figure class="day-figure day-video">
+  <video controls preload="metadata" playsinline poster="/assets/video/week-01/phys-110.jpg" aria-label="PHYS 110, Week 1: The Wave Is a Lecture. A 44-second introduction.">
+    <source src="/assets/video/week-01/phys-110.mp4" type="video/mp4" />
+    <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/phys-110.vtt" />
+  </video>
+  <figcaption><strong>PHYS 110, Week 1, in 44 seconds.</strong> Narrated, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+</figure>
+
 ---
 
 ## Look
