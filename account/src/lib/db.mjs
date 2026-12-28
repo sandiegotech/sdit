@@ -1,7 +1,7 @@
 /**
  * DynamoDB access. One table, keyed by (pk, sk):
  *
- *   USER#<email> / PROFILE              → the Card: email, role, tester, daily
+ *   USER#<email> / PROFILE              → the Card: email, role, tester, daily, name, publicProfile
  *   USER#<email> / WORK#<lesson>#<head> → one saved response
  *   AUTH#<email> / CODE                 → pending sign-in code (TTL-expired)
  *   USER#<email> / HANDLE               → the learner's public handle
@@ -83,6 +83,26 @@ export async function signIn(email) {
     ExpressionAttributeValues: { ':role': role, ':u': ts },
   }));
   return { ...existing, role, updatedAt: ts };
+}
+
+/** Set the Card's own details (name, publicProfile). Returns the new profile. */
+export async function updateProfile(email, changes) {
+  const names = { '#u': 'updatedAt' }, values = { ':u': now() }, sets = ['#u = :u'];
+  for (const key of ['name', 'publicProfile']) {
+    if (changes[key] === undefined) continue;
+    names[`#${key}`] = key;
+    values[`:${key}`] = changes[key];
+    sets.push(`#${key} = :${key}`);
+  }
+  const r = await doc.send(new UpdateCommand({
+    TableName: TABLE,
+    Key: { pk: userPk(email), sk: 'PROFILE' },
+    UpdateExpression: 'SET ' + sets.join(', '),
+    ExpressionAttributeNames: names,
+    ExpressionAttributeValues: values,
+    ReturnValues: 'ALL_NEW',
+  }));
+  return r.Attributes;
 }
 
 // ── Sign-in codes ────────────────────────────────────────────────────────────

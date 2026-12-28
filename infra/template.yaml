@@ -118,6 +118,23 @@ Resources:
             return request;
           }
 
+          // A learner's public profile, /<handle>, is one static page that
+          // reads the handle from the address. Anything at the site's own
+          // root keeps its meaning: ROOT lists every page and folder there
+          // that could be mistaken for a handle, and the account API refuses
+          // those names (RESERVED in account/src/index.mjs).
+          // scripts/tests/test_profile.py fails if either list falls behind.
+          var ROOT = ['404', 'accreditation', 'index', 'account', 'assets', 'begin', 'beta',
+                      'courses', 'curriculum', 'dist', 'docs', 'downloads', 'gates', 'infra',
+                      'institute', 'knowledge', 'notebook', 'partials', 'portfolio', 'profile',
+                      'programs', 'scripts', 'api', 'work', 'robots', 'sitemap', 'favicon',
+                      'apple-touch-icon', 'serve', 'site', 'wrangler'];
+          var hm = uri.match(/^\/([a-z0-9][a-z0-9-]{1,28}[a-z0-9])\/?$/);
+          if (hm && ROOT.indexOf(hm[1]) === -1) {
+            request.uri = '/profile/view.html';
+            return request;
+          }
+
           if (uri.endsWith('/')) {
             request.uri = uri + 'index.html';
             return request;
