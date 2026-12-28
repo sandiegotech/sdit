@@ -127,7 +127,7 @@ Resources:
           var ROOT = ['404', 'accreditation', 'index', 'account', 'assets', 'begin', 'beta',
                       'courses', 'curriculum', 'dist', 'docs', 'downloads', 'gates', 'infra',
                       'institute', 'knowledge', 'notebook', 'partials', 'portfolio', 'profile',
-                      'programs', 'scripts', 'api', 'work', 'robots', 'sitemap', 'favicon',
+                      'programs', 'scripts', 'api', 'work', 'media', 'robots', 'sitemap', 'favicon',
                       'apple-touch-icon', 'serve', 'site', 'wrangler'];
           var hm = uri.match(/^\/([a-z0-9][a-z0-9-]{1,28}[a-z0-9])\/?$/);
           if (hm && ROOT.indexOf(hm[1]) === -1) {

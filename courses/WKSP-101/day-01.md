@@ -16,7 +16,7 @@ Ten minutes — and for once, only two of them are reading. This is the Workshop
 
 <figure class="day-figure day-video">
   <video controls preload="metadata" playsinline poster="/assets/video/week-01/wksp-101-coastal.jpg" aria-label="WKSP 101, Week 1: Make Anything. A 44-second introduction.">
-    <source src="/assets/video/week-01/wksp-101-coastal.mp4" type="video/mp4" />
+    <source src="/media/week-01/wksp-101-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/wksp-101.vtt" />
   </video>
   <figcaption><strong>Just ten minutes.</strong> One sheet of paper and one test: clear the table. The first flight dives. The log records what the second one took. 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>

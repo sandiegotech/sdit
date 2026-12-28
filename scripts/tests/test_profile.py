@@ -20,8 +20,9 @@ def root_names() -> set[str]:
         name = p.name if p.is_dir() else p.stem
         if HANDLE.match(name):
             names.add(name)
-    # Mounted by the distribution, not in the repo.
-    return names | {"api", "work", "profile"}
+    # Mounted by the distribution, not in the repo. media/ holds lesson video,
+    # uploaded straight to the bucket and gitignored, so it is absent in CI.
+    return names | {"api", "work", "profile", "media"}
 
 
 def quoted(text: str, start: str, end: str) -> set[str]:
