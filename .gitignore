@@ -24,3 +24,7 @@ PLAN.md
 
 # Internal documents — never published
 private/
+
+# Lesson video. Too large for git: kept here locally and uploaded to the site
+# bucket by infra/upload-media.sh. infra/media-manifest.txt lists what must exist.
+media/

@@ -10,7 +10,17 @@ ai_mode: mode-0
 
 # Day 01 — The Very Fast, Very Literal Apprentice
 
-Ten minutes. One machine made of junk, one idea, one question. You will not install anything today. Mode 0: hands only.
+Ten minutes. One automatic door, one idea, one question. You will not install anything today. Mode 0: hands only.
+
+## Look
+
+<figure class="day-figure day-video">
+  <video controls preload="metadata" playsinline poster="/assets/video/week-01/cs-110-coastal.jpg" aria-label="CS 110, Week 1: The Very Fast, Very Literal Apprentice. A 44-second introduction.">
+    <source src="/media/week-01/cs-110-coastal-720.mp4" type="video/mp4" />
+    <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/cs-110.vtt" />
+  </video>
+  <figcaption><strong>Open the door.</strong> An automatic door follows three steps: sense, signal, slide. It opens for someone who is only passing by, because that is exactly what it was told to do. 44 seconds, with English captions.</figcaption>
+</figure>
 
 ---
 
@@ -21,16 +31,6 @@ A computer program is a set of instructions for an apprentice with two strange p
 Every bug in history is the gap between those two things. Programming is the practice of closing that gap, and it teaches you something no other subject does: how imprecise your own thinking was before something honest pushed back.
 
 One more thing, because it's 2026: machines now write code too. That doesn't make this course obsolete — it makes it the whole point. When an AI writes the code, *someone* still has to say exactly what's wanted and check that what came back is right. **Direction and verification.** That's the skill this course grades, with the AI tools open on the table from day one.
-
----
-
-## Watch
-
-Four minutes. This is a program — written in dominoes, paint cans, and pianos. One instruction triggers the next, exactly as built, no mercy for what the builders *meant*:
-
-<div class="lesson-embed"><iframe src="https://www.youtube-nocookie.com/embed/qybUFnY7Y8w" title="OK Go — This Too Shall Pass (Rube Goldberg Machine)" allowfullscreen loading="lazy"></iframe></div>
-
-*It took them months and dozens of failed takes. Every failure was a bug: the machine did what they built, not what they wanted. Watch it once for fun, then once as a debugger.*
 
 ---
 
@@ -54,7 +54,7 @@ That's it. **Day 1 is done.**
 
 Three doors. Open one, or none — they'll be here tomorrow too.
 
-**See the family tree.** [Rube Goldberg machines](https://en.wikipedia.org/wiki/Rube_Goldberg_machine) — a century of intentionally absurd programs built out of physical stuff, long before software.
+**Watch a program made of junk.** [OK Go — This Too Shall Pass](https://www.youtube.com/watch?v=qybUFnY7Y8w), four minutes. A program written in dominoes, paint cans, and pianos: one instruction triggers the next, exactly as built. It took months and dozens of failed takes, and every failure was a bug. Watch it once for fun, then once as a debugger. It belongs to a long family of [Rube Goldberg machines](https://en.wikipedia.org/wiki/Rube_Goldberg_machine).
 
 **Hear the question carried in music.** Put on [Max Richter — On the Nature of Daylight](https://www.youtube.com/watch?v=rVN1B-tUpgs) and think about your one automated thing for its full length. Slow thinking about precise things is the actual job.
 

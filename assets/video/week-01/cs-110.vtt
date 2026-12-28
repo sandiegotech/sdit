@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00.700 --> 00:03.150
+How do you tell a machine to open a door?
+
+00:04.355 --> 00:06.255
+Start with three events.
+
+00:06.255 --> 00:08.235
+A sensor detects motion.
+
+00:08.235 --> 00:10.115
+A signal reaches the motor.
+
+00:10.855 --> 00:13.115
+The motor slides the door open.
+
+00:13.115 --> 00:15.415
+Each step triggers the next.
+
+00:16.251 --> 00:19.911
+But what if someone walks past the door
+without trying to enter?
+
+00:20.818 --> 00:24.248
+A perfectly literal machine might open it
+anyway.
+
+00:24.248 --> 00:26.148
+Where would you change the rule?
+
+00:27.080 --> 00:29.760
+Choose a second device, like a doorbell.
+
+00:29.760 --> 00:32.480
+Write its instructions in plain language.
+
+00:33.494 --> 00:36.494
+Ask someone to follow only your words.
+
+00:36.494 --> 00:39.064
+Circle the first place they have to guess.
+
+00:40.300 --> 00:42.770
+That’s where your next instruction
+belongs.

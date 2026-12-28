@@ -148,7 +148,7 @@ The fifteen days below are the course's spine: one page a week, about ten minute
 
 ### Day 01 — The Oldest Story Is About You
 
-Ten minutes. One painted cup, eight lines of poetry, one question. Mode 0: hands only.
+Ten minutes. One painted jar, one sentence of Homer, one question. Mode 0: hands only.
 
 [Begin Day 01 →](day-01.html)
 

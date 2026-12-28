@@ -93,10 +93,39 @@ echo "→ Holding back ${#UNRELEASED[@]} unreleased path exclusion(s)"
 # error. The ${arr[@]+...} form below expands to nothing when every written
 # day is released, so the sync still runs.
 
+# Lesson video lives in the bucket under media/, outside git (see
+# upload-media.sh). A page that points at a video nobody uploaded fails
+# silently, so check every file the manifest names before publishing.
+MISSING=0
+while read -r _sha _bytes key; do
+  [ -n "${key:-}" ] || continue
+  if ! aws s3api head-object --bucket "$BUCKET" --key "$key" >/dev/null 2>&1; then
+    echo "error: $key is in media-manifest.txt but not in the bucket" >&2
+    MISSING=1
+  fi
+done < media-manifest.txt
+if [ "$MISSING" = 1 ]; then echo "Run ./infra/upload-media.sh, then redeploy." >&2; exit 1; fi
+
+# Every image, stylesheet and script a page asks for must be a file this sync
+# is about to upload: present in the tree, not in a folder excluded below, and
+# not held back by the release gate. Stops the deploy (set -e) and names each
+# bad reference. --skip mirrors the folder excludes of the sync below; media/
+# exists only in the bucket and is covered by the manifest check above.
+echo "→ Checking image, stylesheet and script references"
+HELD_BACK=$(mktemp)
+(cd "$SITE_ROOT" && python3 scripts/publishing.py --unreleased-paths) > "$HELD_BACK"
+python3 ./check_assets.py --root "$SITE_ROOT" \
+  --skip account infra scripts dist knowledge my-work \
+  --elsewhere media \
+  --held-back "$HELD_BACK"
+rm -f "$HELD_BACK"
+
 echo "→ Syncing site to s3://$BUCKET"
 # --delete keeps the bucket an exact mirror of the repo, so a file removed here
 # disappears from the site. Everything excluded below is source, not site:
 # account/ and infra/ are deploy code, scripts/ is the Python build tooling.
+# media/ is the exception in the other direction: it exists only in the bucket,
+# so it is excluded to keep --delete from removing it.
 aws s3 sync "$SITE_ROOT" "s3://$BUCKET" \
   --delete \
   --exclude ".git/*" \
@@ -107,6 +136,7 @@ aws s3 sync "$SITE_ROOT" "s3://$BUCKET" \
   --exclude "infra/*" \
   --exclude "scripts/*" \
   --exclude "dist/*" \
+  --exclude "media/*" \
   --exclude "knowledge/*" \
   --exclude "PLAN.md" \
   --exclude "AUTHORING.md" \
