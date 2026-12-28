@@ -19,7 +19,7 @@ Ten minutes. One painted jar, one sentence of Homer, one question. Mode 0: hands
     <source src="/media/week-01/hum-101-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/hum-101.vtt" />
   </video>
-  <figcaption><strong>Odysseus and the Sirens.</strong> Painted on a jar in Athens about 2,500 years ago. He wants to hear the song that wrecks every sailor who hears it — so he has his crew plug their ears and tie him to the mast. He gets the experience <em>and</em> survives it, because he engineered the situation in advance. <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg">See the whole jar.</a> 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+  <figcaption><strong>Odysseus and the Sirens.</strong> Painted on a jar in Athens about 2,500 years ago. He wants to hear the song that wrecks every sailor who hears it — so he has his crew plug their ears and tie him to the mast. He gets the experience <em>and</em> survives it, because he engineered the situation in advance. <a href="https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440_n2.jpg">See the whole jar.</a> 44 seconds, with English captions.</figcaption>
 </figure>
 
 That's not a story about boats. That's a story about you and your phone.

@@ -19,7 +19,7 @@ Ten minutes. One automatic door, one idea, one question. You will not install an
     <source src="/media/week-01/cs-110-coastal-720.mp4" type="video/mp4" />
     <track kind="captions" srclang="en" label="English" src="/assets/video/week-01/cs-110.vtt" />
   </video>
-  <figcaption><strong>Open the door.</strong> An automatic door follows three steps: sense, signal, slide. It opens for someone who is only passing by, because that is exactly what it was told to do. 44 seconds, with English captions. Voice by Bella (ElevenLabs). Music from <em>Five Bars</em> by SALTON.</figcaption>
+  <figcaption><strong>Open the door.</strong> An automatic door follows three steps: sense, signal, slide. It opens for someone who is only passing by, because that is exactly what it was told to do. 44 seconds, with English captions.</figcaption>
 </figure>
 
 ---
